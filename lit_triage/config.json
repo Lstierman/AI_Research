@@ -1,0 +1,62 @@
+{
+  "per_page": 100,
+  "snowball_top": 50,
+  "stall_rounds": 2,
+  "budget": 300,
+  "mailto": "hynkinglin@gmail.com",
+  "corpus_dir": "papers/human-ai-interaction/Pitch3_data_ref/papers_all",
+  "tracks": {
+    "H1_correct_content": {
+      "question": "When the AI content is CORRECT, do text / voice / face lead to similar decisions?",
+      "queries": [
+        "text voice visual modality decision making human",
+        "anthropomorphic avatar accuracy decision trust",
+        "human-like interface correct advice decision accuracy"
+      ],
+      "seeds": [
+        "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+        "When combinations of humans and AI are useful"
+      ],
+      "include": [
+        ["text", "voice", "audio", "visual", "face", "avatar", "anthropomorphic", "modality", "medium", "channel"],
+        ["decision", "accuracy", "performance", "judgment", "choice", "reliance"]
+      ],
+      "exclude": [],
+      "dv": ["accuracy", "performance", "decision", "judgment", "choice", "correct"]
+    },
+    "H2_wrong_content": {
+      "question": "When the AI content is WRONG, does a more human-like delivery make people follow the mistake more?",
+      "queries": [
+        "incorrect AI advice error adoption experiment",
+        "automation bias faulty advice human reliance",
+        "overreliance wrong AI answer human behavior"
+      ],
+      "seeds": [
+        "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making"
+      ],
+      "include": [
+        ["AI", "chatbot", "LLM", "automat", "algorithm", "machine", "agent", "voice", "face", "avatar"],
+        ["error", "wrong", "incorrect", "faulty", "mistake", "bias"]
+      ],
+      "exclude": [],
+      "dv": ["adoption", "follow", "reliance", "overreliance", "automation bias", "accept", "comply"]
+    },
+    "H3_detection": {
+      "question": "Afterwards, do people in voice/face conditions report or detect the AI's error LESS often than text readers?",
+      "queries": [
+        "AI error detection notice human report",
+        "noticing AI mistakes explanation trust",
+        "override incorrect AI advice post-hoc"
+      ],
+      "seeds": [
+        "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making"
+      ],
+      "include": [
+        ["error", "wrong", "incorrect", "mistake", "hallucination"],
+        ["detect", "notice", "recognize", "identify", "report", "debrief", "discard", "override", "reject"]
+      ],
+      "exclude": [],
+      "dv": ["detect", "notice", "recognize", "identify", "report", "debrief", "override", "reject", "discard"]
+    }
+  }
+}
