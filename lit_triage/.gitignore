@@ -1,2 +1,5 @@
 lit_triage/cache/
 *.csv
+venv/
+tools/
+smoke/
