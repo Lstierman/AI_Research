@@ -1,5 +1,5 @@
 lit_triage/cache/
 *.csv
 venv/
-tools/
+tools/ReviewAid/
 smoke/

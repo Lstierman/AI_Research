@@ -1,0 +1,53 @@
+{
+  "_comment": "Seed set for COCI snowballing (start.md v2, 6 papers). identifiers: DOIs as indexed by COCI; arxiv ids for cross-reference. coverage_probe 2026-12-10: CHI-2026/SSRN/new-arXiv seeds not yet in COCI (0 records); bucinca+cscw and steyvers-nmi are rich.",
+  "seeds": [
+    {
+      "n": 1, "key": "shaw_nave_2026",
+      "title": "Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender",
+      "authors": "Shaw & Nave", "year": 2026,
+      "identifiers": {"ssrn_doi": "10.2139/ssrn.6097646", "osf_doi": "10.31234/osf.io/yk25n_v1"},
+      "source_file": "papers/human-ai-interaction/Pitch3_data_ref/papers_all/t2_01_cognitive_surrender_shaw_nave.pdf",
+      "coci_coverage": "none (0 records at probe)"
+    },
+    {
+      "n": 2, "key": "puppart_aru_2025",
+      "title": "A Brief AI Literacy Intervention Does Not Significantly Reduce Over-Reliance and Increases Under-Reliance on ChatGPT: A Randomized Study",
+      "authors": "Puppart & Aru", "year": 2025,
+      "identifiers": {"arxiv": "2503.10556"},
+      "source_file": "papers/human-ai-interaction/Pitch3_data_ref/papers_all/puppart_aru_2025.pdf",
+      "coci_coverage": "none (0 records at probe)"
+    },
+    {
+      "n": 3, "key": "fernandez_looking_glass_2026",
+      "title": "Through the Looking-Glass: AI-Mediated Video Communication Reduces Interpersonal Trust and Confidence in Judgments",
+      "authors": "Navajas Fernández, Hancock, Jakesch", "year": 2026,
+      "identifiers": {"doi": "10.1145/3772318.3790845", "arxiv": "2603.18868"},
+      "source_file": "papers/human-ai-interaction/Pitch3_data_ref/papers_all/looking_glass_2026.pdf",
+      "coci_coverage": "none (0 records at probe; CHI 2026 too new)"
+    },
+    {
+      "n": 4, "key": "liu_behavioral_overreliance_2026",
+      "title": "Behavioral Indicators of Overreliance During Interaction with Conversational Language Models",
+      "authors": "Liu et al.", "year": 2026,
+      "identifiers": {"arxiv": "2602.11567", "doi": "10.1145/3772318.3790332"},
+      "source_file": "papers/human-ai-interaction/Pitch3_data_ref/papers_all/t2_11_behavioral_overreliance_2602.11567.pdf",
+      "coci_coverage": "none (0 records at probe; CHI 2026 too new)"
+    },
+    {
+      "n": 5, "key": "bucinca_2021",
+      "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+      "authors": "Buçinca, Malaya, Gajos", "year": 2021,
+      "identifiers": {"doi": "10.1145/3449287", "arxiv": "2102.09692"},
+      "source_file": "papers/human-ai-interaction/2021_Bucinca_Cognitive-Forcing-Functions-Reduce-Overreliance.pdf",
+      "coci_coverage": "rich (684 citing records at probe)"
+    },
+    {
+      "n": 6, "key": "steyvers_2025",
+      "title": "What Large Language Models Know and What People Think They Know",
+      "authors": "Steyvers et al.", "year": 2025,
+      "identifiers": {"doi": "10.1038/s42256-024-00976-7", "arxiv": "2401.13835"},
+      "source_file": "papers/human-ai-interaction/2025_Steyvers_What-LLMs-Know-and-What-People-Think-They-Know.pdf",
+      "coci_coverage": "rich (96 citing records, Nature MI version)"
+    }
+  ]
+}

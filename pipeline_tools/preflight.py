@@ -28,7 +28,16 @@ if os.path.exists(db):
     add("sqlite_schema_complete", 0, need <= have, True, "re-run init_db.py")
 # L1 discovery
 add("beam_env", 1, os.path.exists(os.path.join(LIT, ".env")), True, "create lit_triage/.env with OPENCODE_CONSOLE_TOKEN (UI-only, never commit)")
-add("coci_dump", 1, any(os.path.exists(os.path.join(LIT, d, f)) for d in ["coci","data"] for f in os.listdir(os.path.join(LIT,d)) if "coci" in f.lower()) if os.path.isdir(os.path.join(LIT,"coci")) else False, False, "V1: download COCI dump before enabling snowball (non-blocking: arXiv-only mode allowed)")
+def coci_ok():
+    """P1-3 fix: API snowball stored in coci_citations (full dump 83-160GB infeasible)."""
+    if not os.path.exists(db):
+        return False
+    con = sqlite3.connect(db)
+    tables = {r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    if "coci_citations" not in tables:
+        return False
+    return con.execute("SELECT COUNT(*) FROM coci_citations").fetchone()[0] > 0
+add("coci_snowball", 1, coci_ok(), False, "V1: run lit_triage/tools/coci_client.py --depth 1 (API snowball; full dump 83-160GB infeasible)")
 def arxiv_ok():
     import urllib.request
     try:
