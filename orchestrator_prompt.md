@@ -83,3 +83,14 @@ HUMAN_REQUEST: <仅 await_human/blocked 时>
 - 状态机加入 V 门槛规则(V1/V4/V5 未过时对应能力禁用或降速)。
 - payload 规格化:每层明确输入输出与要读的文件。
 - direction/auxiliary 约定写入硬约束。
+
+---
+
+## 工具预检门(编排器派发前必跑)
+
+执行器在派发任何层之前,先跑 `pipeline_tools/preflight.py`:
+- exit 0 → 该层工具就绪,正常派发。
+- exit 1 → 存在 BLOCK 缺口 → DECISION=blocked,HUMAN_REQUEST 列出缺口与修复命令;编排器**不得**派发缺工具的层。
+- warn 级缺口不阻塞,但写入 snapshot 供人知悉(如 COCI 未下载→arXiv-only 模式)。
+
+工具框架位置:`pipeline_tools/`(schema.sql 状态库模式、init_db.py 建库、preflight.py 逐层预检)。状态库为唯一事实源;decisions 表记录每轮决策块,可审计复跑。
