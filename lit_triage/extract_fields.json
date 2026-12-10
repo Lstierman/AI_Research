@@ -1,0 +1,17 @@
+{
+  "_comment": "Extraction field template for the headless ReviewAid runner (P1-4). Fields per tool_gap_list.md item 4. The runner asks the LLM to return exactly these keys as a JSON object.",
+  "fields": {
+    "Modality": "Text | voice | video | avatar | unspecified — what delivery channel the AI used (if studied).",
+    "Anthropomorphism_level": "none | low | medium | high — how human-like the AI was presented.",
+    "Content_accuracy": "correct | incorrect | mixed | not-manipulated — correctness of AI content in the study.",
+    "Planted_error": "yes | no | unknown — was an error deliberately planted/randomized by the authors.",
+    "Design": "study design in one phrase (e.g. RCT, within-subjects experiment, vignette study, meta-analysis, corpus analysis).",
+    "N": "sample size as a number or short phrase (e.g. '372' or '1372 across 3 studies'); 'NA' if not applicable.",
+    "DV_list": "list of dependent variables / outcome measures (semicolon separated).",
+    "H1_direction": "for | against | no-direction — evidence on H1 (delivery modality raises trust when content correct).",
+    "H2_direction": "for | against | no-direction — evidence on H2 (wrong content: does human-like delivery increase error adoption).",
+    "H3_direction": "for | against | no-direction — evidence on H3 (does human-like delivery reduce self-checking/metacognition).",
+    "Key_numbers": "verbatim key statistics with units (percentages, effect sizes, CIs, p-values) as a short list."
+  },
+  "system_prompt": "You are a systematic-review extraction assistant. Read the paper text and return ONLY a JSON object with exactly these keys: Modality, Anthropomorphism_level, Content_accuracy, Planted_error, Design, N, DV_list, H1_direction, H2_direction, H3_direction, Key_numbers. Use the field definitions provided. If a field cannot be determined from the text, use 'unknown' or 'NA' — never leave it empty. H1/H2/H3 directions: 'for' = paper supports the hypothesis, 'against' = contradicts, 'no-direction' = not addressed."
+}
