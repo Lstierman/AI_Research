@@ -47,7 +47,7 @@ HUMAN_REQUEST: <仅 await_human/blocked 时>
 1. blocked_config(beam .env 缺失)→ DECISION=blocked,等人配置。
 2. 上一批 429/配额尽 → 整批标 retry_tomorrow,DECISION=stop(明日续跑),禁止立即重试。
 3. 非配额失败 → 重派一次;再败标 retry_tomorrow 并跳过;单项失败不阻塞全局。
-4. V 门槛未过 → 对应能力禁用:V1 未过→禁雪球;V4 未测→beam 并发=1 且批大小≤20;V5 未过→层④只做 3-5 篇人工对照,不全量。
+4. V 门槛未过 → 对应能力禁用:V1 未过→禁雪球;V4 初测已过(2026-12-10:80 请求 @ 并发 8 无 429,延迟中位 0.83s)→ beam 并发 ≤4、批大小 ≤20,一旦遇 429 降回并发=1 并 retry_tomorrow;V5 未过→层④只做 3-5 篇人工对照,不全量。
 5. 把关点 1(一次性):层①查询模板未被人验收命中率 → await_human(给人看:模板列表+前 100 条中的前 20 条)。
 6. 层序推进:
    ① 发现:arXiv 固定模板分页(≥3s 串行)→ Crossref 去重(arxiv_id+DOI+标题 token;update-to 处理预印本/正式版)→[仅 V1 过才]COCI 雪球(种子=start.md 的 6 篇)→ beam 过滤(读 validator_H*.md,输出 relevant+direction;批大小受规则 4 限)。

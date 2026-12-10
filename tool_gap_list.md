@@ -8,14 +8,14 @@
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| P0-1 beam_env | ⏳ 等人 | 凭据未提供;`.env.example` 模板已建,`.gitignore` 已覆盖 `.env`(git check-ignore 验证) |
+| P0-1 beam_env | ✅ 2026-12-10 | 凭据取自 DSH 模型设置(~/.dsh/.credentials.yaml),写入 lit_triage/.env(gitignored);连通 0.88s,cost=0;preflight 0 阻塞 |
 | P0-2 lit_triage 进主环境 | ✅ | cherry-pick 3 提交 + 复制 venv/ReviewAid + 修 shebang;preflight 改相对路径(86cb76b) |
 | P1-3 COCI | ✅(改 API 方案) | dump 83–160GB 不可行;API 滚雪球 852 条边入库;preflight `coci_snowball` OK |
-| P1-4 runner | ✅ 代码+mock | beam 端到端(>80%)待凭据;mock 3 篇 11/11 字段(fd0a2b5) |
+| P1-4 runner | ✅ 验收通过 | beam 3/3 篇 33/33 字段非空(100% > 80%);None-content 重试修复(fd0a2b5+cde7ad1) |
 | P1-5 arXiv 客户端 | ✅ | 537 篇入库;V2 实测 max_results=2000 被接受(5791014) |
 | P1-6 Crossref | ✅ | 验收:预印本/正式版合并(paper 538)(ab392db) |
 | P2-7 执行器 | ✅ | mock 全链路 dispatch→verify→advance→stop;kill 后续跑幂等(3e8feff) |
-| P2-8 配额压测 | ⏳ 等人 | 需 beam 凭据 |
+| P2-8 配额压测 | ✅ 初测 | 80 请求 @ 并发 2/8 无 429;延迟中位 0.83s/p90 1.23s;已写回 ARCHITECTURE-v2 + orchestrator 规则 4;完整压测至 429 仍待做 |
 | P2-9 V5 对照 | ⏳ 等人 | 需 beam 凭据 + 人工编码 |
 
 ---

@@ -78,7 +78,7 @@ few-shot 样板 = validator_H1/H2/H3(已建,英文,按假设分片)。
 | arXiv API | 无配额,礼貌 ≥3s/次 | 串行分页即可,无需并发 |
 | OpenCitations | 无(API 免费) | 本地 SQLite,无并发问题 |
 | Crossref | polite pool 3 rps | 串行 + mailto |
-| **beam/OpenCode** | **日配额未知(V4)** | **先单并发压测到 429 定阈值,再并发**;失败退避 + retry_tomorrow |
+| **beam/OpenCode** | **V4 初测(2026-12-10,quota_probe.py):80 请求 @ 并发 2/8 全部成功无 429;延迟中位 0.83s、p90 1.23s、max 2.56s;cost=0(Go 订阅);日配额上限未触及** | **暂定并发 ≤4、批 ≤20;完整压测至 429 仍待做;429 时退避 + retry_tomorrow** |
 | Unpaywall(可选) | 未知(V6) | 同上 |
 
 ## 待验证清单(更新版,新增项标 ★)
@@ -86,7 +86,7 @@ few-shot 样板 = validator_H1/H2/H3(已建,英文,按假设分片)。
 | # | 项 | 影响 |
 |---|---|---|
 | V1 | COCI dump 体积/格式/更新 | 滚雪球可行性 |
-| V4 | beam 日配额上限 | ①④并发数 |
+| V4 | beam 日配额上限(初测 2026-12-10:80 请求无 429;完整压测待做) | ①④并发数 |
 | V5 | beam 抽取质量(3–5 篇人工对照) | ④字段是否成立 |
 | V7 | ReviewAid 无头 runner | ④批量化 |
 | V8 | Ollama 降级 | ④备份 |
