@@ -94,12 +94,18 @@ def beam_extract(text, template):
     fields_desc = "\n".join(f"- {k}: {v}" for k, v in template["fields"].items())
     system = template["system_prompt"] + "\n\nField definitions:\n" + "\n".join(
         f"- {k}: {v}" for k, v in template["fields"].items())
-    resp = client.chat.completions.create(
-        model=model,
-        messages=[{"role": "system", "content": system},
-                  {"role": "user", "content": text}],
-        temperature=0.1, max_tokens=2048)
-    out = resp.choices[0].message.content
+    out = None
+    for mt in (4096, 8192):  # retry once with larger budget if reasoning eats the first
+        resp = client.chat.completions.create(
+            model=model,
+            messages=[{"role": "system", "content": system},
+                      {"role": "user", "content": text}],
+            temperature=0.1, max_tokens=mt)
+        out = resp.choices[0].message.content
+        if out is not None:
+            break
+    if out is None:
+        raise ValueError("model returned no content after retries (reasoning token exhaustion)")
     # strip code fences / extract first JSON object
     m = re.search(r"\{.*\}", out, re.S)
     if not m:
@@ -134,7 +140,9 @@ def main():
             print(f"EXTRACT FAILED {path}: {e}", file=sys.stderr)
             fields = {k: f"ERROR: {e}" for k in FIELD_KEYS}
             source = "error"
-        missing = [k for k, v in fields.items() if not v or str(v).strip() in ("", "NA", "unknown")]
+        missing = [k for k, v in fields.items()
+                   if not v or str(v).strip() in ("", "NA", "unknown")
+                   or str(v).startswith("ERROR:")]
         rec = {"file": os.path.basename(path), "source": source,
                "chars": len(text), "fields": fields,
                "non_empty": len(FIELD_KEYS) - len(missing), "total_fields": len(FIELD_KEYS)}
