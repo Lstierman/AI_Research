@@ -3,8 +3,8 @@
 Exit 0 = all ready; exit 1 = blocking gaps (orchestrator must set blocked_tools)."""
 import os, sqlite3, sys, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
-LIT = "/home/lkj/data/GitProject/UGent/AI_Research/.agents/worktrees/dsh-82e862a8-cb85/lit_triage"
 ROOT = os.path.dirname(HERE)
+LIT = os.path.join(ROOT, "lit_triage")  # main-env relative path (P0-2 fix, 2026-12-10)
 VENV_PY = os.path.join(LIT, "venv", "bin", "python")
 rows = []  # (tool, layer, status, blocking, fix)
 
