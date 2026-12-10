@@ -1,0 +1,43 @@
+{
+  "_comment": "V-gate status registry (HANDOFF-quota-free §definitions). The orchestrator reads this via snapshot.py; update a gate's status here when verified, with date and evidence.",
+  "V1": {
+    "name": "COCI dump feasibility / snowball",
+    "status": "partial",
+    "note": "Full dump 83-160GB infeasible -> replaced by OpenCitations REST API snowball (lit_triage/tools/coci_client.py). Seed coverage: bucinca 684 cited_by/46 refs, steyvers 96/26; CHI-2026/SSRN/new-arXiv seeds not yet in COCI. Snowball enable still needs formal gate approval (orchestrator rule 4)."
+  },
+  "V2": {
+    "name": "arXiv max_results cap",
+    "status": "done",
+    "note": "2026-12-10 probe: max_results=2000 accepted in one call (no error). Safe page size still 100 with >=3s spacing."
+  },
+  "V3": {
+    "name": "Crossref long-run rate test",
+    "status": "pending",
+    "note": "3 rps polite pool; long-run (10min) stress not yet done."
+  },
+  "V4": {
+    "name": "beam/OpenCode Go daily quota",
+    "status": "initial_probe_done",
+    "note": "2026-12-10 quota_probe.py: 80 requests @ concurrency 2/8, no 429; latency med 0.83s p90 1.23s max 2.56s; cost=0. Full stress-to-429 pending. Working rule: concurrency <=4, batch <=20; on 429 -> concurrency=1 + retry_tomorrow."
+  },
+  "V5": {
+    "name": "beam extraction quality vs human coding",
+    "status": "pending",
+    "note": "Runner produces 11-field JSON (33/33 non-empty on 3 seeds); human coding comparison of 3-5 papers still required before full-scale layer 4."
+  },
+  "V6": {
+    "name": "Unpaywall quota",
+    "status": "pending",
+    "note": "Only needed for no_arxiv fulltext exploration path."
+  },
+  "V7": {
+    "name": "ReviewAid headless runner",
+    "status": "done",
+    "note": "2026-12-10: lit_triage/tools/runner.py, beam end-to-end 3/3 papers 33/33 fields non-empty (100% > 80% acceptance)."
+  },
+  "V8": {
+    "name": "Ollama local fallback",
+    "status": "pending",
+    "note": "ollama package present in venv; memory feasibility (~1.7G) untested. Optional fallback only."
+  }
+}

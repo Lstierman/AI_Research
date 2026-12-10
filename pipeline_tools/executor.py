@@ -123,6 +123,13 @@ def execute(con, d):
                 [(int(layer) if layer.isdigit() else 0, i) for i in ids])
             con.commit()
             print(f"dispatch: activated {len(ids)} paper(s) for layer {layer}")
+            # TASK BRIEF for subagent workers (pipeline_tools/dispatch_contract.md)
+            print("TASK BRIEF")
+            print(f"layer: {layer}")
+            print(f"paper_ids: {','.join(map(str, ids[:20]))}")
+            print("tools: see pipeline_tools/dispatch_contract.md layer playbook")
+            print("constraints: batch<=20; arxiv>=3s; crossref<=3rps; on-429->retry_tomorrow")
+            print("writeback: UPDATE papers SET status='done', layer_reached=<layer> WHERE id IN (...)")
         else:
             print("dispatch: no paper ids in payload (nothing to activate)")
     elif dec == "verify":

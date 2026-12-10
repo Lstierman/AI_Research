@@ -16,6 +16,9 @@
 | 管线资产 | `lit_triage/`(仓库根,2026-12-10 起在主环境) | pipeline.py(旧存档)、venv、tools/ReviewAid、tools/{arxiv_client,coci_client,crossref_client,runner}.py、ASReview | 层①–④调工具时 |
 | 交接文档 | `lit_triage/HANDOFF-quota-free.md` | V1–V8 待验证项原始定义 | 查门槛时 |
 | SQLite 队列 | `pipeline_tools/pipeline_state.db` | 唯一事实源(papers/h_verdicts/retries/checkpoints/tool_gaps/decisions/coci_citations) | 每轮快照来源 |
+| 快照脚本 | `pipeline_tools/snapshot.py` | 每轮把 SQLite+V门槛+预检聚合成紧凑 JSON | 每轮输入生成 |
+| 派单契约 | `pipeline_tools/dispatch_contract.md` | dispatch 时生成 TASK BRIEF 派给 subagent worker;写回契约 | dispatch 时 |
+| V 门槛登记 | `pipeline_tools/vgate_status.json` | V1–V8 状态(验证后更新) | 查门槛时 |
 | 外层执行器 | `pipeline_tools/executor.py` | 快照→beam→决策块解析→执行;`--mock` 可离线演练 | 每轮由它驱动 |
 
 **已知缺口(编排器必须显式处理,不得假设存在)**:
