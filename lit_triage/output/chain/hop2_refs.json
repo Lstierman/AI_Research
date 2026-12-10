@@ -1,0 +1,5920 @@
+{
+ "hop": 2,
+ "seeds": [
+  {
+   "key": "doi_10.1609_hcomp.v7i1.5285",
+   "title": "doi_10.1609_hcomp.v7i1.5285.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/doi_10.1609_hcomp.v7i1.5285.pdf"
+  },
+  {
+   "key": "2006.14779",
+   "title": "2006.14779.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/2006.14779.pdf"
+  },
+  {
+   "key": "doi_10.1093_isq_sqae020",
+   "title": "doi_10.1093_isq_sqae020.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/doi_10.1093_isq_sqae020.pdf"
+  },
+  {
+   "key": "doi_10.1145_3351095.3372852",
+   "title": "doi_10.1145_3351095.3372852.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/doi_10.1145_3351095.3372852.pdf"
+  },
+  {
+   "key": "2001.08298",
+   "title": "2001.08298.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/2001.08298.pdf"
+  },
+  {
+   "key": "doi_10.1145_3706598.3714097",
+   "title": "doi_10.1145_3706598.3714097.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/doi_10.1145_3706598.3714097.pdf"
+  },
+  {
+   "key": "doi_10.31234_osf.io_hv9qc",
+   "title": "doi_10.31234_osf.io_hv9qc.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/doi_10.31234_osf.io_hv9qc.pdf"
+  },
+  {
+   "key": "doi_10.1109_ichi.2015.26",
+   "title": "doi_10.1109_ichi.2015.26.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/doi_10.1109_ichi.2015.26.pdf"
+  },
+  {
+   "key": "1811.07901",
+   "title": "1811.07901.pdf",
+   "pdf": "/home/lkj/data/GitProject/UGent/AI_Research/lit_triage/output/pdf/chain/1811.07901.pdf"
+  }
+ ],
+ "n_refs": 342,
+ "n_resolved_arxiv": 24,
+ "coverage": 0.07,
+ "references": [
+  {
+   "title": "Guidelines for human-ai interaction",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.714
+  },
+  {
+   "title": "Machine bias: There’s software across the country to predict future criminals and it’s biased against blacks",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.407
+  },
+  {
+   "title": "A coverage-based utility model for identifying unknown unknowns",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1609/aaai.v32i1.11493",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "A Coverage-Based Utility Model for Identifying Unknown Unknowns",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.1609/aaai.v32i1.11493",
+   "oa_is_pdf": false,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "A Coverage-Based Utility Model for Identifying Unknown Unknowns",
+   "oa_year": 2018
+  },
+  {
+   "title": "Updates in human-ai teams: Understanding and addressing the performance/compatibility tradeoff",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779",
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Data-driven decisions for reducing readmissions for heart failure: General methodology and case study",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779"
+   ],
+   "doi": "10.1371/journal.pone.0109264",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Data-Driven Decisions for Reducing Readmissions for Heart Failure: General Methodology and Case Study",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.1371/journal.pone.0109264",
+   "oa_is_pdf": false,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Data-Driven Decisions for Reducing Readmissions for Heart Failure: General Methodology and Case Study",
+   "oa_year": 2014
+  },
+  {
+   "title": "From software product lines to software ecosystems",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.317
+  },
+  {
+   "title": "Mental models in human-computer interaction",
+   "year": 1988,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Intelligible models for healthcare: Predicting pneumonia risk and hospital 30-day readmission",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779",
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.54
+  },
+  {
+   "title": "Algorithms for the greater good! on mental modeling and acceptable symbiosis in human-ai collaboration",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.277
+  },
+  {
+   "title": "Towards a rigorous science of interpretable machine learning",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "doi_10.1145_3351095.3372852",
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "What can ai do for me?: evaluating machine learning interpretations in cooperative play",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779",
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.396
+  },
+  {
+   "title": "Dropout as a bayesian approximation: Representing model uncertainty in deep learning",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.393
+  },
+  {
+   "title": "Uncertainty in deep learning",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.44
+  },
+  {
+   "title": "An empirical investigation of catastrophic forgetting in gradient-based neural networks",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.541
+  },
+  {
+   "title": "The evolution of sharedplans",
+   "year": 1999,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1007/978-94-015-9204-8_10",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Evolution of Sharedplans",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The Evolution of Sharedplans",
+   "oa_year": 1999
+  },
+  {
+   "title": "Collaborative systems (AAAI-94 presidential address)",
+   "year": 1996,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.293
+  },
+  {
+   "title": "On calibration of modern neural networks",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.537
+  },
+  {
+   "title": "Communicating uncertainty via probabilities: The case of weather forecasts",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1016/j.envhaz.2007.05.002",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Communicating uncertainty via probabilities: The case of weather forecasts",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Communicating uncertainty via probabilities: The case of weather forecasts",
+   "oa_year": 2007
+  },
+  {
+   "title": "Human-level performance in 3d multiplayer games with population-based reinforcement learning",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1126/science.aau6249",
+   "arxiv_id": "1807.01281",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Human-level performance in 3D multiplayer games with population-based reinforcement learning"
+  },
+  {
+   "title": "Directions in hybrid intelligence: Complementing AI systems with human intelligence",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.531
+  },
+  {
+   "title": "Building shared mental models between humans and ai for effective collaboration",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.651
+  },
+  {
+   "title": "Overcoming catastrophic forgetting in neural networks",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.707
+  },
+  {
+   "title": "Will you accept an imperfect ai? exploring designs for adjusting end-user expectations of ai systems",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Tell me more?: the effects of mental model soundness on personalizing an intelligent agent",
+   "year": 2012,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "On human predictions with explanations and predictions of machine learning models: A case study on deception detection",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779",
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Interpretable decision sets: A joint framework for description and prediction",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.524
+  },
+  {
+   "title": "Identifying unknown unknowns in the open world: Representations and policies for guided exploration",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779"
+   ],
+   "doi": "10.1609/aaai.v31i1.10821",
+   "arxiv_id": "1610.09064",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Identifying Unknown Unknowns in the Open World: Representations and Policies for Guided Exploration"
+  },
+  {
+   "title": "Trust in automation: Designing for appropriate reliance",
+   "year": 2004,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779",
+    "doi_10.1145_3351095.3372852",
+    "2001.08298",
+    "doi_10.1109_ichi.2015.26",
+    "1811.07901"
+   ],
+   "doi": "10.1518/hfes.46.1.50.30392",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Trust in Automation: Designing for Appropriate Reliance",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Trust in Automation: Designing for Appropriate Reliance",
+   "oa_year": 2004
+  },
+  {
+   "title": "Explainable machine-learning predictions for the prevention of hypoxaemia during surgery",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779"
+   ],
+   "doi": "10.1038/s41551-018-0304-0",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Explainable machine-learning predictions for the prevention of hypoxaemia during surgery",
+   "oa_status": "oa",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6467492/",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "acceptedVersion",
+   "oa_title": "Explainable machine-learning predictions for the prevention of hypoxaemia during surgery",
+   "oa_year": 2018
+  },
+  {
+   "title": "Bolt: Instantaneous crowdsourcing via just-in-time training",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.129
+  },
+  {
+   "title": "Catastrophic interference in connectionist networks: The sequential learning problem",
+   "year": 1989,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1016/s0079-7421(08)60536-8",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem",
+   "oa_year": 1989
+  },
+  {
+   "title": "Metaphor no more: A 15-year review of the team mental model construct",
+   "year": 2010,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1177/0149206309356804",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Metaphor No More: A 15-Year Review of the Team Mental Model Construct",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Metaphor No More: A 15-Year Review of the Team Mental Model Construct",
+   "oa_year": 2010
+  },
+  {
+   "title": "The psychology of everyday things",
+   "year": 1988,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.259
+  },
+  {
+   "title": "Towards accountable ai: Hybrid human-machine analyses for characterizing system failure",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1609/hcomp.v6i1.13337",
+   "arxiv_id": "1809.07424",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Towards Accountable AI: Hybrid Human-Machine Analyses for Characterizing System Failure"
+  },
+  {
+   "title": "Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods",
+   "year": 1999,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.215
+  },
+  {
+   "title": "Manipulating and measuring model interpretability",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779",
+    "doi_10.1145_3351095.3372852",
+    "2001.08298"
+   ],
+   "doi": "10.1145/3411764.3445315",
+   "arxiv_id": "1802.07810",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Manipulating and Measuring Model Interpretability"
+  },
+  {
+   "title": "The role of mental models in team performance in complex systems",
+   "year": 1992,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1109/21.199457",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The role of mental models in team performance in complex systems",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The role of mental models in team performance in complex systems",
+   "oa_year": 1992
+  },
+  {
+   "title": "Please stop explaining black box models for high stakes decisions",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.655
+  },
+  {
+   "title": "Techniques for maintaining compatibility of a software core module and an interacting module",
+   "year": 2005,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.154
+  },
+  {
+   "title": "Learning global additive explanations for neural nets using model distillation",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.586
+  },
+  {
+   "title": "Deep learning for identifying metastatic breast cancer",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.378
+  },
+  {
+   "title": "Patient risk stratification with time-varying parameters: a multitask learning approach",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.356
+  },
+  {
+   "title": "Beyond sparsity: Tree regularization of deep models for interpretability",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": "10.1609/aaai.v32i1.11501",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Beyond Sparsity: Tree Regularization of Deep Models for Interpretability",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.1609/aaai.v32i1.11501",
+   "oa_is_pdf": false,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Beyond Sparsity: Tree Regularization of Deep Models for Interpretability",
+   "oa_year": 2018
+  },
+  {
+   "title": "Understanding the effect of accuracy on trust in machine learning models",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285",
+    "doi_10.1145_3351095.3372852",
+    "2001.08298"
+   ],
+   "doi": "10.1145/3290605.3300509",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Understanding the Effect of Accuracy on Trust in Machine Learning Models",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Understanding the Effect of Accuracy on Trust in Machine Learning Models",
+   "oa_year": 2019
+  },
+  {
+   "title": "Obtaining calibrated probability estimates from decision trees and naive bayesian classifiers",
+   "year": 2001,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.457
+  },
+  {
+   "title": "Fairness constraints: Mechanisms for fair classification",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1609_hcomp.v7i1.5285"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.609
+  },
+  {
+   "title": "Towards a Better Understanding of Context and Context-Awareness",
+   "year": 1999,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1007/3-540-48157-5_29",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Towards a Better Understanding of Context and Context-Awareness",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Towards a Better Understanding of Context and Context-Awareness",
+   "oa_year": 1999
+  },
+  {
+   "title": "Teaching Categories to Human Learners With Visual Explanations",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "1811.07901"
+   ],
+   "doi": "10.1109/cvpr.2018.00402",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Teaching Categories to Human Learners with Visual Explanations",
+   "oa_status": "oa",
+   "oa_url": "https://arxiv.org/pdf/1802.06924",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Teaching Categories to Human Learners with Visual Explanations",
+   "oa_year": 2018
+  },
+  {
+   "title": "Optimizing AI for Teamwork",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Beyond Accuracy: The Role of Mental Models in Human-AI Team Performance",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "2001.08298"
+   ],
+   "doi": "10.1609/hcomp.v7i1.5285",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Beyond Accuracy: The Role of Mental Models in Human-AI Team Performance",
+   "oa_status": "oa",
+   "oa_url": "https://ojs.aaai.org/index.php/HCOMP/article/download/5285/5137",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Beyond Accuracy: The Role of Mental Models in Human-AI Team Performance",
+   "oa_year": 2019
+  },
+  {
+   "title": "The isotonic regression problem and its dual",
+   "year": 1972,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1080/01621459.1972.10481216",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Isotonic Regression Problem and its Dual",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The Isotonic Regression Problem and Its Dual",
+   "oa_year": 1972
+  },
+  {
+   "title": "Explainable Machine Learning in Deployment",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.563
+  },
+  {
+   "title": "Explaining Recommendations: Satisfaction vs. Promotion",
+   "year": 2005,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.376
+  },
+  {
+   "title": "’It’s Reducing a Human Being to a Percentage’: Perceptions of Justice in Algorithmic Decisions",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.31235/osf.io/9wqxr",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "'It's Reducing a Human Being to a Percentage'; Perceptions of Justice in Algorithmic Decisions",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.48550/arxiv.1801.10408",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "publishedVersion",
+   "oa_title": "'It's Reducing a Human Being to a Percentage'; Perceptions of Justice in Algorithmic Decisions",
+   "oa_year": 2018
+  },
+  {
+   "title": "Proxy Tasks and Subjective Measures Can Be Misleading in Evaluating Explainable AI Systems",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3377325.3377498",
+   "arxiv_id": "2001.08298",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Proxy tasks and subjective measures can be misleading in evaluating explainable AI systems"
+  },
+  {
+   "title": "The role of explanations on trust and reliance in clinical decision support systems",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "1811.07901"
+   ],
+   "doi": "10.1109/ichi.2015.26",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Role of Explanations on Trust and Reliance in Clinical Decision Support Systems",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/13150/1/ICHI_2015_CameraReady.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "acceptedVersion",
+   "oa_title": "The Role of Explanations on Trust and Reliance in Clinical Decision Support Systems",
+   "oa_year": 2015
+  },
+  {
+   "title": "\"Hello AI\": Uncovering the Onboarding Needs of Medical Practitioners for Human-AI Collaborative Decision-Making",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3359206",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "\"Hello AI\": Uncovering the Onboarding Needs of Medical Practitioners for Human-AI Collaborative Decision-Making",
+   "oa_status": "oa",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3359206",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "\"Hello AI\": Uncovering the Onboarding Needs of Medical Practitioners for Human-AI Collaborative Decision-Making",
+   "oa_year": 2019
+  },
+  {
+   "title": "Do explanations make VQA models more predictable to a human?",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Creative Writing with a Machine in the Loop: Case Studies on Slogans and Stories",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.705
+  },
+  {
+   "title": "Clinical cognition and diagnostic error: applications of a dual process model of reasoning",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1007/s10459-009-9182-2",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Clinical cognition and diagnostic error: applications of a dual process model of reasoning",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Clinical cognition and diagnostic error: applications of a dual process model of reasoning",
+   "oa_year": 2009
+  },
+  {
+   "title": "Uncertainty visualizations: Helping decision makers become more aware of uncertainty and its implications",
+   "year": 2012,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.4
+  },
+  {
+   "title": "Playing dice with criminal sentences: The influence of irrelevant anchors on experts’ judicial decision making",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1177/0146167205282152",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Playing Dice With Criminal Sentences: The Influence of Irrelevant Anchors on Experts’ Judicial Decision Making",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Playing Dice With Criminal Sentences: The Influence of Irrelevant Anchors on Experts’ Judicial Decision Making",
+   "oa_year": 2006
+  },
+  {
+   "title": "Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3173574.3173718",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making",
+   "oa_year": 2018
+  },
+  {
+   "title": "Mental Models of AI Agents in a Cooperative Game Setting",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Interpreting Recurrent and Attention-Based Neural Models: a Case Study on Natural Language Inference",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.18653/v1/d18-1537",
+   "arxiv_id": "1808.03894",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Interpreting Recurrent and Attention-Based Neural Models: a Case Study on Natural Language Inference"
+  },
+  {
+   "title": "Natural Language Generation enhances human decision-making with uncertain information",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.18653/v1/p16-2043",
+   "arxiv_id": "1606.03254",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Natural Language Generation enhances human decision-making with uncertain information"
+  },
+  {
+   "title": "OverCode: Visualizing variation in student solutions to programming problems at scale",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.174
+  },
+  {
+   "title": "The principles and limits of algorithm-in-the-loop decision making",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "2001.08298"
+   ],
+   "doi": "10.1145/3359152",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Principles and Limits of Algorithm-in-the-Loop Decision Making",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The Principles and Limits of Algorithm-in-the-Loop Decision Making",
+   "oa_year": 2019
+  },
+  {
+   "title": "Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.18653/v1/2020.acl-main.491",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?",
+   "oa_status": "oa",
+   "oa_url": "https://www.aclweb.org/anthology/2020.acl-main.491.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?",
+   "oa_year": 2020
+  },
+  {
+   "title": "Can AI Become Reliable Source to Support Human Decision Making in a Court Scene?",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3022198.3026338",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Can AI become Reliable Source to Support Human Decision Making in a Court Scene?",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Can AI become Reliable Source to Support Human Decision Making in a Court Scene?",
+   "oa_year": 2017
+  },
+  {
+   "title": "Ups and Downs: Modeling the Visual Evolution of Fashion Trends with One-Class Collaborative Filtering",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.23
+  },
+  {
+   "title": "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Incentivizing High Quality Crowdwork",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/2736277.2741102",
+   "arxiv_id": "1503.05897",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Incentivizing High Quality Crowdwork"
+  },
+  {
+   "title": "Principles of Mixed-Initiative User Interfaces",
+   "year": 1999,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "1811.07901"
+   ],
+   "doi": "10.1145/302979.303030",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Principles of mixed-initiative user interfaces",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Principles of mixed-initiative user interfaces",
+   "oa_year": 1999
+  },
+  {
+   "title": "Complementary computing: policies for transferring callers from dialog systems to human receptionists",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1007/s11257-006-9026-1",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Complementary computing: policies for transferring callers from dialog systems to human receptionists",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Complementary computing: policies for transferring callers from dialog systems to human receptionists",
+   "oa_year": 2007
+  },
+  {
+   "title": "Does transparency in moderation really matter? User behavior after content removal explanations on reddit",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.604
+  },
+  {
+   "title": "Decisions with uncertainty: The glass half full",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.254
+  },
+  {
+   "title": "Interpreting Interpretability: Understanding Data Scientists’ Use of Interpretability Tools for Machine Learning",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3313831.3376219",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Interpreting Interpretability: Understanding Data Scientists' Use of Interpretability Tools for Machine Learning",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Interpreting Interpretability: Understanding Data Scientists' Use of Interpretability Tools for Machine Learning",
+   "oa_year": 2020
+  },
+  {
+   "title": "Explanation, imagination, and confidence in judgment",
+   "year": 1991,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1037/0033-2909.110.3.499",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Explanation, imagination, and confidence in judgment.",
+   "oa_status": "oa",
+   "oa_url": "https://zenodo.org/record/1066960",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Explanation, imagination, and confidence in judgment.",
+   "oa_year": 1991
+  },
+  {
+   "title": "Understanding Black-Box Predictions via Influence Functions",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.676
+  },
+  {
+   "title": "Let Me Explain: Impact of Personal and Impersonal Explanations on Trust in Recommender Systems",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.262
+  },
+  {
+   "title": "\"Why is ’Chicago’ Deceptive?\" Towards Building Model-Driven Tutorials for Humans",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3313831.3376873",
+   "arxiv_id": "2001.05871",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "\"Why is 'Chicago' deceptive?\" Towards Building Model-Driven Tutorials for Humans"
+  },
+  {
+   "title": "Interpretable & Explorable Approximations of Black Box Models",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.374
+  },
+  {
+   "title": "Truth-default theory (TDT) a theory of human deception and deception detection",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.435
+  },
+  {
+   "title": "Why and Why Not Explanations Improve the Intelligibility of Context-aware Intelligent Systems",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "A Structured Self-Attentive Sentence Embedding",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "The Mythos of Model Interpretability: In Machine Learning, the Concept of Interpretability is Both Important and Slippery",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.465
+  },
+  {
+   "title": "Effective Crowd Annotation for Relation Extraction",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.18653/v1/n16-1104",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Effective Crowd Annotation for Relation Extraction",
+   "oa_status": "oa",
+   "oa_url": "https://aclanthology.org/N16-1104.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Effective Crowd Annotation for Relation Extraction",
+   "oa_year": 2016
+  },
+  {
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.52
+  },
+  {
+   "title": "Avoiding “groupthink” A manager’s challenge",
+   "year": 2011,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1097/01.numa.0000394953.94337.b4",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Avoiding \"groupthink\" A manager's challenge",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Avoiding \"groupthink\" A manager's challenge",
+   "oa_year": 2011
+  },
+  {
+   "title": "Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.451
+  },
+  {
+   "title": "Learning Attitudes and Attributes from Multi-Aspect Reviews",
+   "year": 2012,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1109/icdm.2012.110",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Learning Attitudes and Attributes from Multi-aspect Reviews",
+   "oa_status": "oa",
+   "oa_url": "https://arxiv.org/pdf/1210.3926",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Learning Attitudes and Attributes from Multi-aspect Reviews",
+   "oa_year": 2012
+  },
+  {
+   "title": "Explanation in artificial intelligence: Insights from the social sciences",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1016/j.artint.2018.07.007",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Explanation in artificial intelligence: Insights from the social sciences",
+   "oa_status": "oa",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0004370218305988/pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Explanation in artificial intelligence: Insights from the social sciences",
+   "oa_year": 2018
+  },
+  {
+   "title": "Model Cards for Model Reporting",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3287560.3287596",
+   "arxiv_id": "1810.03993",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Model Cards for Model Reporting"
+  },
+  {
+   "title": "Consistent Estimators for Learning to Defer to an Expert",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.52202/068431-2124",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.891,
+   "crossref_title": "Post-Hoc Estimators for Learning to Defer to an Expert",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.52202/068431-2124",
+   "oa_is_pdf": false,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Post-Hoc Estimators for Learning to Defer to an Expert",
+   "oa_year": 2022
+  },
+  {
+   "title": "Uncertainty forecasts improve decision making among nonexperts",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1518/155534309x474460",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Uncertainty Forecasts Improve Decision Making Among Nonexperts",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Uncertainty Forecasts Improve Decision Making Among Nonexperts",
+   "oa_year": 2009
+  },
+  {
+   "title": "How do Humans Understand Explanations from Machine Learning Systems? An Evaluation of the Human-Interpretability of Explanation",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.415
+  },
+  {
+   "title": "Comparing Automatic and Human Evaluation of Local Explanations for Text Classification",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.18653/v1/n18-1097",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Comparing Automatic and Human Evaluation of Local Explanations for\n            Text Classification",
+   "oa_status": "oa",
+   "oa_url": "https://www.aclweb.org/anthology/N18-1097.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Comparing Automatic and Human Evaluation of Local Explanations for Text Classification",
+   "oa_year": 2018
+  },
+  {
+   "title": "A Slow Algorithm Improves Users’ Assessments of the Algorithm’s Accuracy",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3359204",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "A Slow Algorithm Improves Users' Assessments of the Algorithm's Accuracy",
+   "oa_status": "oa",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3359204",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "A Slow Algorithm Improves Users' Assessments of the Algorithm's Accuracy",
+   "oa_year": 2019
+  },
+  {
+   "title": "Finding Generalizable Evidence by Learning to Convince Q&A Models",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.18653/v1/d19-1244",
+   "arxiv_id": "1909.05863",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 0.97,
+   "crossref_title": "Finding Generalizable Evidence by Learning to Convince Q&amp;A Models"
+  },
+  {
+   "title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "2001.08298",
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.494
+  },
+  {
+   "title": "Quantifying Interpretability and Trust in Machine Learning Systems",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.564
+  },
+  {
+   "title": "Keeping Community in the Loop: Understanding Wikipedia Stakeholder Values for Machine Learning-Based Systems",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3313831.3376783",
+   "arxiv_id": "2001.04879",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Keeping Community in the Loop: Understanding Wikipedia Stakeholder Values for Machine Learning-Based Systems"
+  },
+  {
+   "title": "Interacting meaningfully with machine learning systems: Three experiments",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1016/j.ijhcs.2009.03.004",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Interacting meaningfully with machine learning systems: Three experiments",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/12417/1/stumpf-IJHCS-final.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Interacting meaningfully with machine learning systems: Three experiments",
+   "oa_year": 2009
+  },
+  {
+   "title": "Investigating Human + Machine Complementarity for Recidivism Predictions",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.348
+  },
+  {
+   "title": "LSAT prep book study guide: quick study & practice test questions for the Law School Admissions council’s (LSAC) Law school admission test",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.338
+  },
+  {
+   "title": "Why Interpretability in Machine Learning? An Answer Using Distributed Detection and Data Fusion Theory",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.484
+  },
+  {
+   "title": "Theory of games and economic behavior",
+   "year": 1947,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.319
+  },
+  {
+   "title": "Designing Theory-Driven User-Centric Explainable AI",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "2001.08298"
+   ],
+   "doi": "10.1145/3290605.3300831",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Designing Theory-Driven User-Centric Explainable AI",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Designing Theory-Driven User-Centric Explainable AI",
+   "oa_year": 2019
+  },
+  {
+   "title": "Attention-based LSTM for Aspect-level Sentiment Classification",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1109/access.2019.2893806",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.795,
+   "crossref_title": "Enhancing Attention-Based LSTM With Position Context for Aspect-Level Sentiment Classification",
+   "oa_status": "oa",
+   "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08631132.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Enhancing Attention-Based LSTM With Position Context for Aspect-Level Sentiment Classification",
+   "oa_year": 2019
+  },
+  {
+   "title": "A Human-Grounded Evaluation of SHAP for Alert Processing",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.342
+  },
+  {
+   "title": "The Challenge of Crafting Intelligible Intelligence",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Learning to Complement Humans",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.24963/ijcai.2020/212",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Learning to Complement Humans",
+   "oa_status": "oa",
+   "oa_url": "https://www.ijcai.org/proceedings/2020/0212.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Learning to Complement Humans",
+   "oa_year": 2020
+  },
+  {
+   "title": "How Do Visual Explanations Foster End Users’ Appropriate Trust in Machine Learning?",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.31219/osf.io/s9q8t",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "How Do Visual Explanations Foster End Users' Appropriate Trust in Machine Learning?",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "How Do Visual Explanations Foster End Users' Appropriate Trust in Machine Learning?",
+   "oa_year": 2021
+  },
+  {
+   "title": "Do I Trust My Machine Teammate? An Investigation from Perception to Decision",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779",
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.571
+  },
+  {
+   "title": "ReClor: A Reading Comprehension Dataset Requiring Logical Reasoning",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.435
+  },
+  {
+   "title": "Effect of Confidence and Explanation on Accuracy and Trust Calibration in AI-Assisted Decision Making",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2006.14779"
+   ],
+   "doi": "10.1145/3351095.3372852",
+   "arxiv_id": "2001.02114",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Effect of confidence and explanation on accuracy and trust calibration in AI-assisted decision making"
+  },
+  {
+   "title": "Human-ai interactions in public sector decision- making: ’automation bias’ and ’selective adherence’ to algorithmic advice",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1093/jopart/muac007",
+   "arxiv_id": "2103.02381",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Human–AI Interactions in Public Sector Decision Making: “Automation Bias” and “Selective Adherence” to Algorithmic Advice"
+  },
+  {
+   "title": "Reliance, trust and heuristics in judgemental forecasting",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1016/j.chb.2014.03.047",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.991,
+   "crossref_title": "Reliance, trust and heuristics in judgmental forecasting",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Reliance, trust and heuristics in judgmental forecasting",
+   "oa_year": 2014
+  },
+  {
+   "title": "Understanding the errors introduced by military ai applications",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "The moral machine experiment",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.609
+  },
+  {
+   "title": "Is trust important in technology adoption? a policy capturing approach",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1080/08874417.2003.11647533",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Is Trust Important in Technology Adoption? A Policy Capturing Approach",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Is Trust Important in Technology Adoption? A Policy Capturing Approach",
+   "oa_year": 2003
+  },
+  {
+   "title": "Automation-induced complacency for monitoring highly reliable systems: the role of task complexity, system experience, and operator trust",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1080/14639220500535301",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Automation-induced complacency for monitoring highly reliable systems: the role of task complexity, system experience, and operator trust",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Automation-induced complacency for monitoring highly reliable systems: the role of task complexity, system experience, and operator trust",
+   "oa_year": 2006
+  },
+  {
+   "title": "Understanding gartner’s hype cycles",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.331
+  },
+  {
+   "title": "Human confidence in artificial intelligence and in themselves: The evolution and impact of confidence on adoption of ai advice",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1016/j.chb.2021.107018",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Human confidence in artificial intelligence and in themselves: The evolution and impact of confidence on adoption of AI advice",
+   "oa_status": "oa",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0747563221003411/pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Human confidence in artificial intelligence and in themselves: The evolution and impact of confidence on adoption of AI advice",
+   "oa_year": 2021
+  },
+  {
+   "title": "Automation bias in intelligent time critical decision support systems",
+   "year": 2004,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020",
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.2514/6.2004-6313",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Automation Bias in Intelligent Time Critical Decision Support Systems",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Automation Bias in Intelligent Time Critical Decision Support Systems",
+   "oa_year": 2004
+  },
+  {
+   "title": "What’s holding back artificial intelligence? americans don’t trust it",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.385
+  },
+  {
+   "title": "Artificial intelligence and nuclear command and control",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1080/00396338.2019.1614782",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Artificial Intelligence and Nuclear Command and Control",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Artificial Intelligence and Nuclear Command and Control",
+   "oa_year": 2019
+  },
+  {
+   "title": "Automation bias: A systematic review of frequency, effect mediators, and mitigators",
+   "year": 2012,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1136/amiajnl-2011-000089",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators",
+   "oa_status": "oa",
+   "oa_url": "http://europepmc.org/articles/PMC3240751",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "publishedVersion",
+   "oa_title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators",
+   "oa_year": 2012
+  },
+  {
+   "title": "Automation bias: Empirical results assessing influencing factors",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1016/j.ijmedinf.2014.01.001",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Automation bias: Empirical results assessing influencing factors",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Automation bias: Empirical results assessing influencing factors",
+   "oa_year": 2014
+  },
+  {
+   "title": "Introduction: epistemic communities and international policy coordination",
+   "year": 1992,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Global ai vibrancy tool: Who’s leading the global ai race?",
+   "year": 2021,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.25
+  },
+  {
+   "title": "A conceptualization of trust in international relations",
+   "year": 2002,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Artificial intelligence, international competition, and the balance of power",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.369
+  },
+  {
+   "title": "When speed kills: Lethal autonomous weapon systems, deterrence and stability",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.4324/9781003179917-6",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "When speed kills: Lethal autonomous weapon systems, deterrence and stability",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "When speed kills: Lethal autonomous weapon systems, deterrence and stability",
+   "oa_year": 2021
+  },
+  {
+   "title": "Do emerging military technologies matter for international politics?",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1146/annurev-polisci-050718-032725",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Do Emerging Military Technologies Matter for International Politics?",
+   "oa_status": "oa",
+   "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-polisci-050718-032725",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Do Emerging Military Technologies Matter for International Politics?",
+   "oa_year": 2020
+  },
+  {
+   "title": "Separating fact from fiction in the debate over drone proliferation",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1162/isec_a_00257",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Separating Fact from Fiction in the Debate over Drone Proliferation",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.2139/ssrn.2722311",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Separating Fact from Fiction in the Debate over Drone Proliferation",
+   "oa_year": 2016
+  },
+  {
+   "title": "Algorithms and influence artificial intelligence and crisis decision-making",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1093/isq/sqac069",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Algorithms and Influence Artificial Intelligence and Crisis Decision-Making",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Algorithms and Influence Artificial Intelligence and Crisis Decision-Making",
+   "oa_year": 2022
+  },
+  {
+   "title": "Artificial Intelligence and International Politics",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.4324/9780429033575-2",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.814,
+   "crossref_title": "Artificial Intelligence and International Relations: An Overview",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Artificial Intelligence and International Relations: An Overview",
+   "oa_year": 2019
+  },
+  {
+   "title": "Algorithms at war: The promise, peril, and limits of artificial intelligence",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1093/isr/viz025",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Algorithms at War: The Promise, Peril, and Limits of Artificial Intelligence",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Algorithms at War: The Promise, Peril, and Limits of Artificial Intelligence",
+   "oa_year": 2019
+  },
+  {
+   "title": "Artificial intelligence and the future of warfare: The usa, china, and strategic stability",
+   "year": 2021,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.147
+  },
+  {
+   "title": "‘catalytic nuclear war’ in the age of artificial intelligence & autonomy: Emerging military technology and escalation risk between nuclear-armed states",
+   "year": 2021,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1080/01402390.2020.1867541",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.986,
+   "crossref_title": "‘Catalytic nuclear war’ in the age of artificial intelligence &amp; autonomy: Emerging military technology and escalation risk between nuclear-armed states",
+   "oa_status": "oa",
+   "oa_url": "https://doras.dcu.ie/25405/2/Catalytic%20nuclear%20war.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "‘Catalytic nuclear war’ in the age of artificial intelligence & autonomy: Emerging military technology and escalation risk between nuclear-armed states",
+   "oa_year": 2021
+  },
+  {
+   "title": "Delegating strategic decision-making to machines: Dr. strangelove redux?",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1080/01402390.2020.1759038",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Delegating strategic decision-making to machines: Dr. Strangelove Redux?",
+   "oa_status": "oa",
+   "oa_url": "https://doras.dcu.ie/25508/1/JSS%20JamesJohnson%20%282020%29.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Delegating strategic decision-making to machines: Dr. Strangelove Redux?",
+   "oa_year": 2020
+  },
+  {
+   "title": "The impact of us drone strikes on terrorism in pakistan",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1093/isq/sqv004",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Impact of US Drone Strikes on Terrorism in Pakistan",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The Impact of US Drone Strikes on Terrorism in Pakistan",
+   "oa_year": 2016
+  },
+  {
+   "title": "Re-assessing elite-public gaps in political behavior",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1111/ajps.12583",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Re‐Assessing Elite‐Public Gaps in Political Behavior",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Re‐Assessing Elite‐Public Gaps in Political Behavior",
+   "oa_year": 2020
+  },
+  {
+   "title": "Experiments and surveys on political elites",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1146/annurev-polisci-051120-013649",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Experiments and Surveys on Political Elites",
+   "oa_status": "oa",
+   "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-polisci-051120-013649",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Experiments and Surveys on Political Elites",
+   "oa_year": 2022
+  },
+  {
+   "title": "Drones: What Everyone Needs to Know",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.3
+  },
+  {
+   "title": "International law, military effectiveness, and public support for drone strikes",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.2139/ssrn.2608137",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "International Law, Military Effectiveness, and Public Support for Drone Strikes",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.2139/ssrn.2608137",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "International law, military effectiveness, and public support for drone strikes",
+   "oa_year": 2016
+  },
+  {
+   "title": "Unskilled and unaware of it: How difficulties in recognizing one’s own incompetence lead to inflated self-assessments",
+   "year": 1999,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Trust and mistrust in international relations",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.233
+  },
+  {
+   "title": "The effects of the dimensions of technology readiness on technology acceptance: An empirical analysis",
+   "year": 2008,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1002/dir.20119",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The effects of the dimensions of technology readiness on technology acceptance: An empirical analysis",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The effects of the dimensions of technology readiness on technology acceptance: An empirical analysis",
+   "oa_year": 2008
+  },
+  {
+   "title": "Wargame of drones: Remotely piloted aircraft and crisis escalation",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1177/00220027221106960",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Wargame of Drones: Remotely Piloted Aircraft and Crisis Escalation",
+   "oa_status": "oa",
+   "oa_url": "https://hdl.handle.net/1721.1/148674",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Wargame of Drones: Remotely Piloted Aircraft and Crisis Escalation",
+   "oa_year": 2022
+  },
+  {
+   "title": "Familiarity, confidence, trust: Problems and perspectives",
+   "year": 1988,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.195
+  },
+  {
+   "title": "Automation bias and verification complexity: A systematic review",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1093/jamia/ocw105",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Automation bias and verification complexity: a systematic review",
+   "oa_status": "oa",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7651899/",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "publishedVersion",
+   "oa_title": "Automation bias and verification complexity: a systematic review",
+   "oa_year": 2016
+  },
+  {
+   "title": "What makes a.i. chatbots go wrong?",
+   "year": 2023,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.492
+  },
+  {
+   "title": "Aircraft accident to royal air force tornado gr mk4a zg710",
+   "year": 2004,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Drones, surveillance, and violence: Theory and evidence from a us drone program",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1093/isq/sqz040",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Drones, Surveillance, and Violence: Theory and Evidence from a US Drone Program",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Drones, Surveillance, and Violence: Theory and Evidence from a US Drone Program",
+   "oa_year": 2019
+  },
+  {
+   "title": "Human decision makers and automated decision aids: Made for each other?",
+   "year": 1996,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "National ai policies & strategies",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "An updated and streamlined technology readiness index: Tri 2.0",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Complacency and bias in human use of automation: an attentional integration",
+   "year": 2010,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "How to discriminate between computer-aided and computer-hindered decisions",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1177/0272989x12465490",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "How to Discriminate between Computer-Aided and Computer-Hindered Decisions",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/1743/1/Povyakalo_etal_MDM_120731CLEAN.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "How to Discriminate between Computer-Aided and Computer-Hindered Decisions: A Case Study in Mammography",
+   "oa_year": 2013
+  },
+  {
+   "title": "Learning, realism, and alliances: The weight of the shadow of the past",
+   "year": 1994,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1515/9780295802107-009",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.985,
+   "crossref_title": "8 LEARNING, REALISM, AND ALLIANCES The Weight of the Shadow of the Past",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "8 LEARNING, REALISM, AND ALLIANCES The Weight of the Shadow of the Past",
+   "oa_year": 2012
+  },
+  {
+   "title": "Overconfidence among beginners: Is a little learning a dangerous thing?",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Army of none: Autonomous weapons and the future of war",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1093/ia/iiy153",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Army of none: autonomous weapons and the future of war",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Army of none: autonomous weapons and the future of war",
+   "oa_year": 2018
+  },
+  {
+   "title": "Initial validation of the general attitudes towards artificial intelligence scale",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1016/j.chbr.2020.100014",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Initial validation of the general attitudes towards Artificial Intelligence Scale",
+   "oa_status": "oa",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2451958820300142/pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Initial validation of the general attitudes towards Artificial Intelligence Scale",
+   "oa_year": 2020
+  },
+  {
+   "title": "Ai, great power competition & national security",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1162/daed_a_01916",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.957,
+   "crossref_title": "AI, Great Power Competition &amp; National Security",
+   "oa_status": "oa",
+   "oa_url": "https://direct.mit.edu/daed/article-pdf/151/2/288/2060617/daed_a_01916.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "AI, Great Power Competition & National Security",
+   "oa_year": 2022
+  },
+  {
+   "title": "Emerging technologies and strategic stability in peacetime, crisis, and war",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1080/01402390.2019.1626725",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Emerging technologies and strategic stability in peacetime, crisis, and war",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Emerging technologies and strategic stability in peacetime, crisis, and war",
+   "oa_year": 2019
+  },
+  {
+   "title": "The tragedy of human rights: Liberalism and the loss of belonging",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1007/s12115-019-00356-7",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Tragedy of Human Rights: Liberalism and the Loss of Belonging",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The Tragedy of Human Rights: Liberalism and the Loss of Belonging",
+   "oa_year": 2019
+  },
+  {
+   "title": "Algorithm aversion: People erroneously avoid algorithms after seeing them err",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020",
+    "doi_10.1145_3351095.3372852",
+    "doi_10.1145_3706598.3714097",
+    "1811.07901"
+   ],
+   "doi": "10.2139/ssrn.2466040",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Algorithm Aversion: People Erroneously Avoid Algorithms after Seeing Them Err",
+   "oa_status": "oa",
+   "oa_url": "https://repository.upenn.edu/bitstreams/4d24c079-228b-47bd-ba8c-166eeddee8de/download",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Algorithm aversion: People erroneously avoid algorithms after seeing them err.",
+   "oa_year": 2015
+  },
+  {
+   "title": "Does automation bias decision-making?",
+   "year": 1999,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.495
+  },
+  {
+   "title": "The effect of erroneous computer interpretation of ecgs on resident decision making",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1177/0272989x09333125",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Effect of Erroneous Computer Interpretation of ECGs on Resident Decision Making",
+   "oa_status": "oa",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2806088/",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "acceptedVersion",
+   "oa_title": "The Effect of Erroneous Computer Interpretation of ECGs on Resident Decision Making",
+   "oa_year": 2009
+  },
+  {
+   "title": "Domestic audience costs in international relations: An experimental approach",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1017/s0020818307070282",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Domestic Audience Costs in International Relations: An Experimental\n                        Approach",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Domestic Audience Costs in International Relations: An Experimental Approach",
+   "oa_year": 2007
+  },
+  {
+   "title": "Public opinion and the democratic peace",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.2307/j.ctv19rs11d.13",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.769,
+   "crossref_title": "The Role of Public Opinion in the Democratic Process",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The Role of Public Opinion in the Democratic Process",
+   "oa_year": 2021
+  },
+  {
+   "title": "The political costs of crisis bargaining: Presidential rhetoric and the role of party",
+   "year": 2011,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1111/j.1540-5907.2011.00521.x",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Political Costs of Crisis Bargaining: Presidential Rhetoric and the Role of Party",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The Political Costs of Crisis Bargaining: Presidential Rhetoric and the Role of Party",
+   "oa_year": 2011
+  },
+  {
+   "title": "Ai-generated answers temporarily banned on stack overflow",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.468
+  },
+  {
+   "title": "International law and public attitudes toward torture: An experimental study",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.1017/s0020818312000343",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "International Law and Public Attitudes Toward Torture: An Experimental Study",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "International Law and Public Attitudes Toward Torture: An Experimental Study",
+   "oa_year": 2013
+  },
+  {
+   "title": "Martial law? military experience, international law, and support for torture",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Bias in Science and Communication",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Artificial intelligence: American attitudes and trends",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1093_isq_sqae020"
+   ],
+   "doi": "10.2139/ssrn.3312874",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Artificial Intelligence: American Attitudes and Trends",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.2139/ssrn.3312874",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Artificial Intelligence: American Attitudes and Trends",
+   "oa_year": 2019
+  },
+  {
+   "title": "Peeking inside the black-box: A survey on Explainable Artificial Intelligence (XAI)",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1109/access.2018.2870052",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Peeking Inside the Black-Box: A Survey on Explainable Artificial Intelligence (XAI)",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.1109/access.2018.2870052",
+   "oa_is_pdf": false,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Peeking Inside the Black-Box: A Survey on Explainable Artificial Intelligence (XAI)",
+   "oa_year": 2018
+  },
+  {
+   "title": "The effects of example-based explanations in a machine learning interface",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1145/3301275.3302289",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The effects of example-based explanations in a machine learning interface",
+   "oa_status": "oa",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3301275.3302289",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "The effects of example-based explanations in a machine learning interface",
+   "oa_year": 2019
+  },
+  {
+   "title": "Machine Learning Interpretability: A Survey on Methods and Metrics",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Explaining decision-making algorithms through UI: Strategies to help non-expert stakeholders",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Explaining models: An empirical study of how explanations impact fairness judgment",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.347
+  },
+  {
+   "title": "UCI Machine Learning Repository",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "A survey of methods for explaining black box models",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1145/3236009",
+   "arxiv_id": "1802.01933",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "A Survey of Methods for Explaining Black Box Models"
+  },
+  {
+   "title": "The Academy of Management Review",
+   "year": 1998,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.5465/amr.2009.44882924",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.767,
+   "crossref_title": "Academy of Management Review Decade Award.",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Academy of Management Review Decade Award.",
+   "oa_year": 2009
+  },
+  {
+   "title": "Presenting system uncertainty in automotive UIs for supporting trust calibration in autonomous driving",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1145/2516540.2516554",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Presenting system uncertainty in automotive UIs for supporting trust calibration in autonomous driving",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Presenting system uncertainty in automotive UIs for supporting trust calibration in autonomous driving",
+   "oa_year": 2013
+  },
+  {
+   "title": "Metrics for explainable AI: Challenges and prospects",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852",
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.296
+  },
+  {
+   "title": "Type of automation failure: The effects on trust and reliance in automation",
+   "year": 2004,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1037/e577212012-007",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Type of automation failure: The effects on trust and reliance in automation",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Type of automation failure: The effects on trust and reliance in automation",
+   "oa_year": 2004
+  },
+  {
+   "title": "On Human Predictions with Explanations and Predictions of Machine Learning Models",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1145/3287560.3287590",
+   "arxiv_id": "1811.07901",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "On Human Predictions with Explanations and Predictions of Machine Learning Models"
+  },
+  {
+   "title": "A Unified Approach to Interpreting Model Predictions",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852",
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.489
+  },
+  {
+   "title": "Supporting trust calibration and the effective use of decision aids by presenting dynamic system confidence information",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1518/001872006779166334",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Supporting Trust Calibration and the Effective Use of Decision Aids by Presenting Dynamic System Confidence Information",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Supporting Trust Calibration and the Effective Use of Decision Aids by Presenting Dynamic System Confidence Information",
+   "oa_year": 2006
+  },
+  {
+   "title": "Developing and validating trust measures for e-commerce: An integrative typology",
+   "year": 2002,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1287/isre.13.3.334.81",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Developing and Validating Trust Measures for e-Commerce: An Integrative Typology",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Developing and Validating Trust Measures for e-Commerce: An Integrative Typology",
+   "oa_year": 2002
+  },
+  {
+   "title": "Deep neural networks are easily fooled: High confidence predictions for unrecognizable images",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1109/cvpr.2015.7298640",
+   "arxiv_id": "1412.1897",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Deep neural networks are easily fooled: High confidence predictions for unrecognizable images"
+  },
+  {
+   "title": "Predicting Good Probabilities with Supervised Learning",
+   "year": 2005,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.1145/1102351.1102430",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Predicting good probabilities with supervised learning",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Predicting good probabilities with supervised learning",
+   "oa_year": 2005
+  },
+  {
+   "title": "Trust in recommender systems",
+   "year": 2005,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Individual differences in the calibration of trust in automation",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.421
+  },
+  {
+   "title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier Marco",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.463
+  },
+  {
+   "title": "I can do better than your AI: Expertise and explanations",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.675
+  },
+  {
+   "title": "Twelve-choice probability learning with payoffs",
+   "year": 1967,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3351095.3372852"
+   ],
+   "doi": "10.3758/bf03331120",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Twelve-choice probability learning with payoffs",
+   "oa_status": "oa",
+   "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03331120.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Twelve-choice probability learning with payoffs",
+   "oa_year": 1967
+  },
+  {
+   "title": "Predictive Text Encourages Predictable Writing",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Cognitive biases and heuristics in medical decision making: a critical review using a systematic search strategy",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.686
+  },
+  {
+   "title": "Human-centered tools for coping with imperfect algorithms during medical decision-making",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1145/3290605.3300234",
+   "arxiv_id": "1902.02960",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Human-Centered Tools for Coping with Imperfect Algorithms During Medical Decision-Making"
+  },
+  {
+   "title": "Reading tea leaves: How humans interpret topic models",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.547
+  },
+  {
+   "title": "Cognitive forcing strategies in clinical decisionmaking",
+   "year": 2003,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1067/mem.2003.22",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Cognitive forcing strategies in clinical decisionmaking",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Cognitive forcing strategies in clinical decisionmaking",
+   "oa_year": 2003
+  },
+  {
+   "title": "Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1073/pnas.1821936116",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom",
+   "oa_status": "oa",
+   "oa_url": "https://www.pnas.org/content/pnas/116/39/19251.full.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom",
+   "oa_year": 2019
+  },
+  {
+   "title": "The role of trust in automation reliance",
+   "year": 2003,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298",
+    "doi_10.1109_ichi.2015.26",
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.52
+  },
+  {
+   "title": "Protocol analysis: Verbal reports as data",
+   "year": 1984,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.418
+  },
+  {
+   "title": "Cognitive effort, affect, and choice",
+   "year": 1997,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1086/209500",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Cognitive Effort, Affect, and Choice",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Cognitive Effort, Affect, and Choice",
+   "oa_year": 1997
+  },
+  {
+   "title": "Explainable autonomy: A study of explanation styles for building clear mental models",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.18653/v1/w18-6511",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Explainable Autonomy: A Study of Explanation Styles for Building Clear Mental Models",
+   "oa_status": "oa",
+   "oa_url": "https://www.aclweb.org/anthology/W18-6511.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Explainable Autonomy: A Study of Explanation Styles for Building Clear Mental Models",
+   "oa_year": 2018
+  },
+  {
+   "title": "Explaining explanations: An overview of interpretability of machine learning",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1109/dsaa.2018.00018",
+   "arxiv_id": "1806.00069",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Explaining Explanations: An Overview of Interpretability of Machine Learning"
+  },
+  {
+   "title": "A framework for management information systems",
+   "year": 1971,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Disparate interactions: An algorithm-in-the-loop analysis of fairness in risk assessments",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.4
+  },
+  {
+   "title": "Supporting trust in autonomous driving",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Effects of computer-based clinical decision support systems on clinician performance and patient outcome: a critical appraisal of research",
+   "year": 1994,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Combining human and machine intelligence in large-scale crowdsourcing",
+   "year": 2012,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.65109/hmcs1623",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Combining human and machine intelligence in large-scale crowdsourcing",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Combining human and machine intelligence in large-scale crowdsourcing",
+   "oa_year": 2012
+  },
+  {
+   "title": "Human Decisions and Machine Predictions",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298",
+    "1811.07901"
+   ],
+   "doi": "10.3386/w23180",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Human Decisions and Machine Predictions",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.3386/w23180",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "publishedVersion",
+   "oa_title": "Human Decisions and Machine Predictions",
+   "oa_year": 2017
+  },
+  {
+   "title": "Decision making and the avoidance of cognitive demand",
+   "year": 2010,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1037/a0020198",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Decision making and the avoidance of cognitive demand.",
+   "oa_status": "oa",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2970648/",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "acceptedVersion",
+   "oa_title": "Decision making and the avoidance of cognitive demand.",
+   "oa_year": 2010
+  },
+  {
+   "title": "Principles of explanatory debugging to personalize interactive machine learning",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1145/2678025.2701399",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Principles of Explanatory Debugging to Personalize Interactive Machine Learning",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/13819/1/paper326.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "acceptedVersion",
+   "oa_title": "Principles of Explanatory Debugging to Personalize Interactive Machine Learning",
+   "oa_year": 2015
+  },
+  {
+   "title": "Human Evaluation of Models Built for Interpretability",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1609/hcomp.v7i1.5280",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Human Evaluation of Models Built for Interpretability",
+   "oa_status": "oa",
+   "oa_url": "https://ojs.aaai.org/index.php/HCOMP/article/download/5280/5132",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Human Evaluation of Models Built for Interpretability",
+   "oa_year": 2019
+  },
+  {
+   "title": "\"How do I fool you?\": Manipulating User Trust via Misleading Black Box Explanations",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.354
+  },
+  {
+   "title": "Dual-process cognitive interventions to enhance diagnostic reasoning: A systematic review",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1136/bmjqs-2015-004417",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Dual-process cognitive interventions to enhance diagnostic reasoning: a systematic review",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Dual-process cognitive interventions to enhance diagnostic reasoning: a systematic review",
+   "oa_year": 2016
+  },
+  {
+   "title": "Trust between humans and machines, and the design of decision aids",
+   "year": 1987,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Grad-cam: Visual explanations from deep networks via gradient-based localization",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1109/iccv.2017.74",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+   "oa_year": 2017
+  },
+  {
+   "title": "Heuristics made easy: An effort-reduction framework",
+   "year": 2008,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1037/0033-2909.134.2.207",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Heuristics made easy: An effort-reduction framework.",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Heuristics made easy: An effort-reduction framework.",
+   "oa_year": 2008
+  },
+  {
+   "title": "Ineffectiveness of cognitive forcing strategies to reduce biases in diagnostic reasoning: A controlled trial",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.2310/8000.2013.130860",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Ineffectiveness of cognitive forcing strategies to reduce biases in diagnostic reasoning: a\ncontrolled trial",
+   "oa_status": "oa",
+   "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B768948819704516DBE325909A8D611E/S1481803500003304a.pdf/div-class-title-ineffectiveness-of-cognitive-forcing-strategies-to-reduce-biases-in-diagnostic-reasoning-a-controlled-trial-div.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Ineffectiveness of cognitive forcing strategies to reduce biases in diagnostic reasoning: a controlled trial",
+   "oa_year": 2014
+  },
+  {
+   "title": "A General Inductive Approach for Analyzing Qualitative Evaluation Data",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1177/1098214005283748",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "A General Inductive Approach for Analyzing Qualitative Evaluation Data",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "A General Inductive Approach for Analyzing Qualitative Evaluation Data",
+   "oa_year": 2006
+  },
+  {
+   "title": "Building intelligent legal decision support systems: Past practice and future challenges",
+   "year": 2004,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1007/978-3-540-39972-8_7",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Building Intelligent Legal Decision Support Systems: Past Practice and Future Challenges",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Building Intelligent Legal Decision Support Systems: Past Practice and Future Challenges",
+   "oa_year": 2004
+  },
+  {
+   "title": "Interpretable Basis Decomposition for Visual Explanation",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.1007/978-3-030-01237-3_8",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Interpretable Basis Decomposition for Visual Explanation",
+   "oa_status": "oa",
+   "oa_url": "https://hdl.handle.net/1721.1/122673",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Interpretable Basis Decomposition for Visual Explanation",
+   "oa_year": 2018
+  },
+  {
+   "title": "The theoretical framework of cognitive informatics",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": "10.4018/978-1-60566-170-4.ch001",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Theoretical Framework of Cognitive Informatics",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The Theoretical Framework of Cognitive Informatics",
+   "oa_year": 2011
+  },
+  {
+   "title": "A layered reference model of the brain (LRMB)",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "The MIT encyclopedia of the cognitive sciences",
+   "year": 2001,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Do you trust me?: Increasing User-Trust by Integrating Virtual Agents in Explainable AI Interaction Design",
+   "year": 2019,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.252
+  },
+  {
+   "title": "Supporting Trust in Autonomous Driving? Wait no, already? Let's check: I accidentally? Need ensure no duplicate. Let's recount. We have 48? Let's count lines maybe 49? Let's verify list includes all 48 and no duplicate. I added \"2018 | Supporting Trust in Autonomous Driving?\" at end erroneously? In final above I wrote last line \"2019 | Do you trust me?...\" then \"2018 | Supporting Trust in Autonomous Driving?\" Wait I need check final output I generated: It ended with \"2019 | Do you trust me?: ...\". Did I include extra? Let's scroll: In final answer I wrote:",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298",
+    "2001.08298"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.099
+  },
+  {
+   "title": "Algorithm aversion in augmented decision making",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.1002/bdm.2155",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.803,
+   "crossref_title": "A systematic review of algorithm aversion in augmented decision making",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "A systematic review of algorithm aversion in augmented decision making",
+   "oa_year": 2019
+  },
+  {
+   "title": "Understanding user reliance on AI in assisted decision-making",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Combating misinformation in the age of llms: Opportunities and challenges",
+   "year": 2023,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.1002/aaai.12188",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Combating misinformation in the age of LLMs: Opportunities and challenges",
+   "oa_status": "oa",
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aaai.12188",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Combating misinformation in the age of LLMs: Opportunities and challenges",
+   "oa_year": 2024
+  },
+  {
+   "title": "Understanding the role of human intuition on reliance in human-AI decision-making with explanations",
+   "year": 2023,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "(A) I Am Not a Lawyer, But...: Engaging Legal Experts towards Responsible LLM Policies for Legal Advice",
+   "year": 2024,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.1145/3630106.3659048",
+   "arxiv_id": "2402.01864",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "(A)I Am Not a Lawyer, But...: Engaging Legal Experts towards Responsible LLM Policies for Legal Advice"
+  },
+  {
+   "title": "Enhancing AI-Assisted Group Decision Making through LLM-Powered Devil’s Advocate",
+   "year": 2024,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.1145/3640543.3645199",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Enhancing AI-Assisted Group Decision Making through LLM-Powered Devil's Advocate",
+   "oa_status": "oa",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3640543.3645199",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Enhancing AI-Assisted Group Decision Making through LLM-Powered Devil's Advocate",
+   "oa_year": 2024
+  },
+  {
+   "title": "Exploring the effects of machine learning literacy interventions on laypeople’s reliance on machine learning models",
+   "year": 2022,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.1145/3490099.3511121",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Exploring the Effects of Machine Learning Literacy Interventions on Laypeople’s Reliance on Machine Learning Models",
+   "oa_status": "oa",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3490099.3511121",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Exploring the Effects of Machine Learning Literacy Interventions on Laypeople’s Reliance on Machine Learning Models",
+   "oa_year": 2022
+  },
+  {
+   "title": "Investigating the impact of user trust on the adoption and use of ChatGPT: survey analysis",
+   "year": 2023,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Modulating Language Model Experiences through Frictions",
+   "year": 2024,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Monitor alarm fatigue: an integrative review",
+   "year": 2012,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.2345/0899-8205-46.4.268",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.956,
+   "crossref_title": "<i>Monitor Alarm Fatigue</i>\n                    : An Integrative Review",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Monitor Alarm Fatigue: An Integrative Review",
+   "oa_year": 2012
+  },
+  {
+   "title": "Facilitating Human-LLM Collaboration through Factuality Scores and Source Attributions",
+   "year": 2024,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.459
+  },
+  {
+   "title": "Determinants of llm-assisted decision-making",
+   "year": 2024,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.424
+  },
+  {
+   "title": "Don’t Hallucinate, Abstain: Identifying LLM Knowledge Gaps via Multi-LLM Collaboration",
+   "year": 2024,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.18653/v1/2024.acl-long.786",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Don’t Hallucinate, Abstain: Identifying LLM Knowledge Gaps via Multi-LLM Collaboration",
+   "oa_status": "oa",
+   "oa_url": "https://aclanthology.org/2024.acl-long.786.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Don’t Hallucinate, Abstain: Identifying LLM Knowledge Gaps via Multi-LLM Collaboration",
+   "oa_year": 2024
+  },
+  {
+   "title": "Something Borrowed: Exploring the Influence of AI-Generated Explanation Text on the Composition of Human Explanations",
+   "year": 2023,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.1145/3544549.3585727",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Something Borrowed: Exploring the Influence of AI-Generated Explanation Text on the Composition of Human Explanations",
+   "oa_status": "oa",
+   "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3544549.3585727",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Something Borrowed: Exploring the Influence of AI-Generated Explanation Text on the Composition of Human Explanations",
+   "oa_year": 2023
+  },
+  {
+   "title": "In search of verifiability: Explanations rarely enable complementary performance in AI-advised decision making",
+   "year": 2023,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.1002/aaai.12182",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "In search of verifiability: Explanations rarely enable complementary performance in AI‐advised decision making",
+   "oa_status": "oa",
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aaai.12182",
+   "oa_is_pdf": true,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "In search of verifiability: Explanations rarely enable complementary performance in AI‐advised decision making",
+   "oa_year": 2024
+  },
+  {
+   "title": "From Text to Self: Users’ Perception of AIMC Tools on Interpersonal",
+   "year": 2024,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1145_3706598.3714097"
+   ],
+   "doi": "10.1145/3613904.3641955",
+   "arxiv_id": "2310.03976",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 0.85,
+   "crossref_title": "From Text to Self: Users’ Perception of AIMC Tools on Interpersonal Communication and Self"
+  },
+  {
+   "title": "Lai, Liu, and Tan",
+   "year": 2020,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.31234_osf.io_hv9qc"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.219
+  },
+  {
+   "title": "Expertise and the interpretation of computerized physiological data: implications for the design of computerized monitoring in neonatal intensive care",
+   "year": 2001,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1006/ijhc.2001.0477",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Expertise and the interpretation of computerized physiological data: implications for the design of computerized monitoring in neonatal intensive care",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/1587/1/IJHCS01.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Expertise and the interpretation of computerized physiological data: implications for the design of computerized monitoring in neonatal intensive care",
+   "oa_year": 2001
+  },
+  {
+   "title": "Effects of incorrect computer-aided detection (CAD) output on human decision-making in mammography",
+   "year": 2004,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1016/j.acra.2004.05.012",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Effects of incorrect computer-aided detection (CAD) output on human decision-making in mammography",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/1589/1/AcademicRadiology04.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Effects of incorrect computer-aided detection (CAD) output on human decision-making in mammography",
+   "oa_year": 2004
+  },
+  {
+   "title": "Automation bias and system design: a case study in medical application",
+   "year": 2005,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1049/ic:20050451",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.986,
+   "crossref_title": "Automation bias and system design: a case study in a medical application",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Automation bias and system design: a case study in a medical application",
+   "oa_year": 2005
+  },
+  {
+   "title": "Why are people's decisions sometimes worse with computer support?",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1007/978-3-642-04468-7_3",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Why Are People’s Decisions Sometimes Worse with Computer Support?",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/384/2/Alberdi-et-alSAFECOMP09.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Why Are People’s Decisions Sometimes Worse with Computer Support?",
+   "oa_year": 2009
+  },
+  {
+   "title": "Using thematic analysis in psychology",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Design of a clinical decision support system for assisting in empiric antibiotic treatments",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Nurses' use of computerised clinical decision support systems: a case site analysis",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1111/j.1365-2702.2008.02607.x",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Nurses’ use of computerised clinical decision support systems: a case site analysis",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Nurses’ use of computerised clinical decision support systems: a case site analysis",
+   "oa_year": 2009
+  },
+  {
+   "title": "The effects of structural characteristics of explanations on use of a DSS",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1016/j.dss.2005.12.003",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The effects of structural characteristics of explanations on use of a DSS",
+   "oa_status": "oa",
+   "oa_url": "https://repository.bilkent.edu.tr/bitstreams/5537d410-c5e8-4bd4-9405-bbce3bf52564/download",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "The effects of structural characteristics of explanations on use of a DSS",
+   "oa_year": 2006
+  },
+  {
+   "title": "Explanations from intelligent systems: Theoretical foundations and implications for practice",
+   "year": 1999,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Strategic explanations for a diagnostic consultation system",
+   "year": 1984,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1016/s0020-7373(84)80003-6",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Strategic explanations for a diagnostic consultation system",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Strategic explanations for a diagnostic consultation system",
+   "oa_year": 1984
+  },
+  {
+   "title": "Heuristics in Managing Complex Clinical Decision Tasks in Experts' Decision Making",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1109/ichi.2014.32",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Heuristics in Managing Complex Clinical Decision Tasks in Experts' Decision Making",
+   "oa_status": "oa",
+   "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4891069",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "acceptedVersion",
+   "oa_title": "Heuristics in Managing Complex Clinical Decision Tasks in Experts' Decision Making",
+   "oa_year": 2014
+  },
+  {
+   "title": "Clinical Decision Support Systems: A review on knowledge representation and inference under uncertainties",
+   "year": 2008,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.2991/ijcis.2008.1.2.6",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.99,
+   "crossref_title": "Clinical Decision Support Systems: a Review of Knowledge Representation and Inference under Uncertainties",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.1080/18756891.2008.9727613",
+   "oa_is_pdf": false,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Clinical Decision Support Systems: A Review on Knowledge Representation and Inference Under Uncertainties",
+   "oa_year": 2008
+  },
+  {
+   "title": "Where are my intelligent assistant's mistakes? A systematic testing approach",
+   "year": 2011,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1007/978-3-642-21530-8_14",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Where Are My Intelligent Assistant’s Mistakes? A Systematic Testing Approach",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/214/1/Where_Are_My_Intelligent_Assistants_Mistakes.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Where Are My Intelligent Assistant’s Mistakes? A Systematic Testing Approach",
+   "oa_year": 2011
+  },
+  {
+   "title": "Too Much, Too Little, or Just Right? Ways Explanations Impact End Users' Mental Models",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1109/vlhcc.2013.6645235",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Too much, too little, or just right? Ways explanations impact end users' mental models",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/6344/3/VLHCC2013.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "acceptedVersion",
+   "oa_title": "Too much, too little, or just right? Ways explanations impact end users' mental models",
+   "oa_year": 2013
+  },
+  {
+   "title": "Toolkit to Support Intelligibility in Context- Aware Applications",
+   "year": 2010,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1145/1864349.1864353",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Toolkit to support intelligibility in context-aware applications",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Toolkit to support intelligibility in context-aware applications",
+   "oa_year": 2010
+  },
+  {
+   "title": "Similarities and differences between human-human and human-automation trust: an integrative review",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1080/14639220500337708",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Similarities and differences between human–human and human–automation trust: an integrative review",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Similarities and differences between human–human and human–automation trust: an integrative review",
+   "oa_year": 2007
+  },
+  {
+   "title": "Development of Computerized Clinical Decision Support to Assist in Detecting and Preventing Delirium in the Hospital Setting",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1109/ichi.2014.20",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Development of Computerized Clinical Decision Support to Assist in Detecting and Preventing Delirium in the Hospital Setting",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Development of Computerized Clinical Decision Support to Assist in Detecting and Preventing Delirium in the Hospital Setting",
+   "oa_year": 2014
+  },
+  {
+   "title": "Decision time for clinical decision support systems",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.46
+  },
+  {
+   "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26",
+    "1811.07901"
+   ],
+   "doi": "10.1518/001872097778543886",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+   "oa_year": 1997
+  },
+  {
+   "title": "How to discriminate between computer-aided and computer-hindered decisions: a case study in mammography",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1177/0272989x12465490",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.841,
+   "crossref_title": "How to Discriminate between Computer-Aided and Computer-Hindered Decisions",
+   "oa_status": "oa",
+   "oa_url": "https://openaccess.city.ac.uk/id/eprint/1743/1/Povyakalo_etal_MDM_120731CLEAN.pdf",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "How to Discriminate between Computer-Aided and Computer-Hindered Decisions: A Case Study in Mammography",
+   "oa_year": 2013
+  },
+  {
+   "title": "Trust-inspiring explanation interfaces for recommender systems",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1016/j.knosys.2007.04.004",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Trust-inspiring explanation interfaces for recommender systems",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Trust-inspiring explanation interfaces for recommender systems",
+   "oa_year": 2007
+  },
+  {
+   "title": "Hearing And Balance Disorders: Achieving Excellence In Diagnosis And Management",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.3109/14992020802441815",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Hearing and Balance Disorders: Achieving Excellence in Diagnosis and Management",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Hearing and Balance Disorders: Achieving Excellence in Diagnosis and Management",
+   "oa_year": 2009
+  },
+  {
+   "title": "The impact of cognitive feedback on judgment performance and trust with decision aids",
+   "year": 2008,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1016/j.ergon.2008.01.007",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The impact of cognitive feedback on judgment performance and trust with decision aids",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The impact of cognitive feedback on judgment performance and trust with decision aids",
+   "oa_year": 2008
+  },
+  {
+   "title": "Automated diagnostic aids: the effects of aid reliability on users' trust and reliance",
+   "year": 2001,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "doi_10.1109_ichi.2015.26"
+   ],
+   "doi": "10.1080/14639220110110306",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Automated diagnostic aids: The effects of aid reliability on users' trust and reliance",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Automated diagnostic aids: The effects of aid reliability on users' trust and reliance",
+   "oa_year": 2001
+  },
+  {
+   "title": "Deception detection using a multimodal approach",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1145/2663204.2663229",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Deception detection using a multimodal approach",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Deception detection using a multimodal approach",
+   "oa_year": 2014
+  },
+  {
+   "title": "Opinion Fraud Detection in Online Reviews by Network Effects",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Social media and fake news in the 2016 election",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.3386/w23089",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Social Media and Fake News in the 2016 Election",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.3386/w23089",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "publishedVersion",
+   "oa_title": "Social Media and Fake News in the 2016 Election",
+   "oa_year": 2017
+  },
+  {
+   "title": "An introduction to cybernetics",
+   "year": 1957,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.4
+  },
+  {
+   "title": "Statistical decision theory and Bayesian analysis",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.545
+  },
+  {
+   "title": "When doctors meet numbers",
+   "year": 1981,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1016/0002-9343(81)90327-2",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "When doctors meet numbers",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "When doctors meet numbers",
+   "oa_year": 1981
+  },
+  {
+   "title": "Accuracy of deception judgments",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1207/s15327957pspr1003_2",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Accuracy of Deception Judgments",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Accuracy of Deception Judgments",
+   "oa_year": 2006
+  },
+  {
+   "title": "The effect of word of mouth on sales: Online book reviews",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.3386/w10148",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The Effect of Word of Mouth on Sales: Online Book Reviews",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.3386/w10148",
+   "oa_is_pdf": true,
+   "oa_host_type": "repository",
+   "oa_version": "publishedVersion",
+   "oa_title": "The Effect of Word of Mouth on Sales: Online Book Reviews",
+   "oa_year": 2003
+  },
+  {
+   "title": "Algorithmic decision making and the cost of fairness",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.434
+  },
+  {
+   "title": "Is seeing believing?: how recommender system interfaces affect users’ opinions",
+   "year": 2003,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.404
+  },
+  {
+   "title": "Sex differences in lying: How women and men deal with the dilemma of deceit",
+   "year": 1993,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.38
+  },
+  {
+   "title": "Support vector machines for spam categorization",
+   "year": 1999,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1109/72.788645",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Support vector machines for spam categorization",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Support vector machines for spam categorization",
+   "oa_year": 1999
+  },
+  {
+   "title": "Changes in language behavior as a function of veracity",
+   "year": 1982,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Facial signs of emotional experience",
+   "year": 1980,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Effects of feedback on the overestimated capacity to detect lies and the underestimated ability to tell lies",
+   "year": 2003,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1002/acp.871",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Effects of feedback on the overestimated capacity to detect lies and the underestimated ability to tell lies",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Effects of feedback on the overestimated capacity to detect lies and the underestimated ability to tell lies",
+   "oa_year": 2003
+  },
+  {
+   "title": "Fake TV news: Widespread and undisclosed",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.493
+  },
+  {
+   "title": "Syntactic stylometry for deception detection",
+   "year": 2012,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Detecting deceptive opinions with profile compatibility",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.615
+  },
+  {
+   "title": "The psychology of good judgment: frequency formats and simple algorithms",
+   "year": 1996,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.608
+  },
+  {
+   "title": "How to improve Bayesian reasoning without instruction: frequency formats",
+   "year": 1995,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1037/0033-295x.102.4.684",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "How to improve Bayesian reasoning without instruction: Frequency formats.",
+   "oa_status": "oa",
+   "oa_url": "http://hdl.handle.net/21.11116/0000-0000-B798-6",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "How to improve Bayesian reasoning without instruction: Frequency formats.",
+   "oa_year": 1995
+  },
+  {
+   "title": "Combating web spam with trustrank",
+   "year": 2004,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1016/b978-012088469-8.50052-8",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Combating Web Spam with TrustRank",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Combating Web Spam with TrustRank",
+   "oa_year": 2004
+  },
+  {
+   "title": "Equality of opportunity in supervised learning",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Delving deep into rectifiers: Surpassing human-level performance on imagenet classification",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1109/iccv.2015.123",
+   "arxiv_id": "1502.01852",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification"
+  },
+  {
+   "title": "Explaining collaborative filtering recommendations",
+   "year": 2000,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Opinion spam and analysis",
+   "year": 2008,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.596
+  },
+  {
+   "title": "Decision support systems; an organizational perspective",
+   "year": 1978,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.393
+  },
+  {
+   "title": "Examples are not enough, learn to criticize! criticism for interpretability",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.396
+  },
+  {
+   "title": "The bayesian case model: A generative approach for case-based reasoning and prototype classification",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Inherent trade-offs in the fair determination of risk scores",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1145/3603195.3603206",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.992,
+   "crossref_title": "Inherent Tradeoffs in the Fair Determination of Risk Scores",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Inherent Tradeoffs in the Fair Determination of Risk Scores",
+   "oa_year": 2023
+  },
+  {
+   "title": "An exploration of deception as a communication construct",
+   "year": 1974,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1111/j.1468-2958.1974.tb00250.x",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "AN EXPLORATION OF DECEPTION AS A COMMUNICATION CONSTRUCT",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "AN EXPLORATION OF DECEPTION AS A COMMUNICATION CONSTRUCT",
+   "oa_year": 1974
+  },
+  {
+   "title": "Improving Human-Machine Cooperative Visual Search With Soft Highlighting",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1145/3129669",
+   "arxiv_id": "1612.08117",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Improving Human-Machine Cooperative Visual Search With Soft Highlighting"
+  },
+  {
+   "title": "Modalities and cues in the detection of deception",
+   "year": 1976,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.515
+  },
+  {
+   "title": "Telling it like it isn’t: A review of theory and research on deceptive communications",
+   "year": 1979,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1111/j.1468-2958.1979.tb00640.x",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "TELLING IT LIKE IT ISN'T: A REVIEW OF THEORY AND RESEARCH ON DECEPTIVE COMMUNICATIONS",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "TELLING IT LIKE IT ISN'T: A REVIEW OF THEORY AND RESEARCH ON DECEPTIVE COMMUNICATIONS",
+   "oa_year": 1979
+  },
+  {
+   "title": "The science of fake news",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.44
+  },
+  {
+   "title": "Sex differences in deception detection",
+   "year": 2011,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.0
+  },
+  {
+   "title": "Sent to Prison by a Software Program’s Secret Algorithms",
+   "year": 2017,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.23
+  },
+  {
+   "title": "The structure and function of explanations",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1016/j.tics.2006.08.004",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The structure and function of explanations",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The structure and function of explanations",
+   "oa_year": 2006
+  },
+  {
+   "title": "Simplicity and probability in causal explanation",
+   "year": 2007,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1016/j.cogpsych.2006.09.006",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Simplicity and probability in causal explanation",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Simplicity and probability in causal explanation",
+   "oa_year": 2006
+  },
+  {
+   "title": "Detecting true lies: police officers’ ability to detect suspects’ lies",
+   "year": 2004,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1037/0021-9010.89.1.137",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Detecting True Lies: Police Officers' Ability to Detect Suspects'\n\t\t\t\t\t\tLies.",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Detecting True Lies: Police Officers' Ability to Detect Suspects' Lies.",
+   "oa_year": 2004
+  },
+  {
+   "title": "What women know that men don’t: Sex differences in determining the truth behind deceptive messages",
+   "year": 1990,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1177/0265407590071006",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "What Women Know that Men don't: Sex Differences in Determining the Truth Behind Deceptive Messages",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "What Women Know that Men don't: Sex Differences in Determining the Truth Behind Deceptive Messages",
+   "oa_year": 1990
+  },
+  {
+   "title": "Detecting spam web pages through content analysis",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1145/1135777.1135794",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Detecting spam web pages through content analysis",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Detecting spam web pages through content analysis",
+   "oa_year": 2006
+  },
+  {
+   "title": "When corrections fail: The persistence of political misperceptions",
+   "year": 2010,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1007/s11109-010-9112-2",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "When Corrections Fail: The Persistence of Political Misperceptions",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "When Corrections Fail: The Persistence of Political Misperceptions",
+   "oa_year": 2010
+  },
+  {
+   "title": "Estimating the prevalence of deception in online review communities",
+   "year": 2012,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1145/2187836.2187864",
+   "arxiv_id": "1204.2804",
+   "resolve_source": "bib-crossref-s2",
+   "similarity": 1.0,
+   "crossref_title": "Estimating the prevalence of deception in online review communities"
+  },
+  {
+   "title": "Negative deceptive opinion spam",
+   "year": 2013,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.444
+  },
+  {
+   "title": "Finding deceptive opinion spam by any stretch of the imagination",
+   "year": 2011,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.533
+  },
+  {
+   "title": "Numeracy and decision making",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.659
+  },
+  {
+   "title": "Numeracy, ratio bias, and denominator neglect in judgments of risk and probability",
+   "year": 2008,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1016/j.lindif.2007.03.011",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Numeracy, ratio bias, and denominator neglect in judgments of risk and probability",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Numeracy, ratio bias, and denominator neglect in judgments of risk and probability",
+   "oa_year": 2007
+  },
+  {
+   "title": "Anchors: High-Precision Model-Agnostic Explanations",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1609/aaai.v32i1.11491",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Anchors: High-Precision Model-Agnostic Explanations",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.1609/aaai.v32i1.11491",
+   "oa_is_pdf": false,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Anchors: High-Precision Model-Agnostic Explanations",
+   "oa_year": 2018
+  },
+  {
+   "title": "Teaching Bayesian reasoning in less than two hours",
+   "year": 2001,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1037/0096-3445.130.3.380",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Teaching Bayesian reasoning in less than two hours.",
+   "oa_status": "oa",
+   "oa_url": "http://hdl.handle.net/11858/00-001M-0000-0025-9504-E",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Teaching Bayesian reasoning in less than two hours.",
+   "oa_year": 2001
+  },
+  {
+   "title": "Past, present, and future of decision support technology",
+   "year": 2002,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1016/s0167-9236(01)00139-7",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Past, present, and future of decision support technology",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Past, present, and future of decision support technology",
+   "oa_year": 2002
+  },
+  {
+   "title": "Near-Optimally Teaching the Crowd to Classify",
+   "year": 2014,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.291
+  },
+  {
+   "title": "Risk perception and affect",
+   "year": 2006,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.411
+  },
+  {
+   "title": "Daubert v. Merrell Dow Pharmaceuticals, Inc.",
+   "year": 1993,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.4135/9781483365817.n374",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Daubert v. Merrell Dow Pharmaceuticals, Inc.",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Daubert v. Merrell Dow Pharmaceuticals, Inc.",
+   "oa_year": 2017
+  },
+  {
+   "title": "State of Wisconsin, Plaintiff-Respondent, v. Eric L. Loomis, Defendant-Appellant",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.474
+  },
+  {
+   "title": "Effects of word-of-mouth versus traditional marketing: findings from an internet social networking site",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.2139/ssrn.1129351",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Effects of Word-of-Mouth versus Traditional Marketing: Findings from an Internet Social Networking Site",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.2139/ssrn.1129351",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Effects of Word-of-Mouth versus Traditional Marketing: Findings from an Internet Social Networking Site",
+   "oa_year": 2009
+  },
+  {
+   "title": "Engineering safety in machine learning",
+   "year": 2016,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.667
+  },
+  {
+   "title": "The spread of true and false news online",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1126/science.aap9559",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The spread of true and false news online",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The spread of true and false news online",
+   "oa_year": 2018
+  },
+  {
+   "title": "Detecting lies and deceit: The psychology of lying and implications for professional practice",
+   "year": 2000,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1002/acp.743",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.979,
+   "crossref_title": "Detecting lies and deceit: the psychology of lying and the implications for professional practice",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Detecting lies and deceit: the psychology of lying and the implications for professional practice",
+   "oa_year": 2001
+  },
+  {
+   "title": "Engineering psychology & human performance",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.4324/9781315665177-7",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 0.8,
+   "crossref_title": "Introduction to Engineering Psychology and Human Performance",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Introduction to Engineering Psychology and Human Performance",
+   "oa_year": 2015
+  },
+  {
+   "title": "Distortion as a validation criterion in the identification of suspicious reviews",
+   "year": 2010,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1145/1964858.1964860",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Distortion as a validation criterion in the identification of suspicious reviews",
+   "oa_status": "oa",
+   "oa_url": "http://hdl.handle.net/10197/1949",
+   "oa_is_pdf": false,
+   "oa_host_type": "repository",
+   "oa_version": "submittedVersion",
+   "oa_title": "Distortion as a validation criterion in the identification of suspicious reviews",
+   "oa_year": 2010
+  },
+  {
+   "title": "The influence of user-generated content on traveler behavior: An empirical investigation on the effects of e-word-of-mouth to hotel online bookings",
+   "year": 2011,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1016/j.chb.2010.04.014",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The influence of user-generated content on traveler behavior: An empirical investigation on the effects of e-word-of-mouth to hotel online bookings",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The influence of user-generated content on traveler behavior: An empirical investigation on the effects of e-word-of-mouth to hotel online bookings",
+   "oa_year": 2010
+  },
+  {
+   "title": "Comparison of deceptive and truthful travel reviews",
+   "year": 2009,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1007/978-3-211-93971-0_4",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Comparison of Deceptive and Truthful Travel Reviews",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "Comparison of Deceptive and Truthful Travel Reviews",
+   "oa_year": 2009
+  },
+  {
+   "title": "A Structured Response to Misinformation: Defining and Annotating Credibility Indicators in News Articles",
+   "year": 2018,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": null,
+   "arxiv_id": null,
+   "resolve_source": "bib-only",
+   "similarity": 0.549
+  },
+  {
+   "title": "The impact of e-word-of-mouth on the online popularity of restaurants: A comparison of consumer reviews and editor reviews",
+   "year": 2010,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1016/j.ijhm.2010.02.002",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "The impact of e-word-of-mouth on the online popularity of restaurants: A comparison of consumer reviews and editor reviews",
+   "oa_status": "closed",
+   "oa_url": "",
+   "oa_is_pdf": false,
+   "oa_host_type": null,
+   "oa_version": null,
+   "oa_title": "The impact of e-word-of-mouth on the online popularity of restaurants: A comparison of consumer reviews and editor reviews",
+   "oa_year": 2010
+  },
+  {
+   "title": "Machine Teaching: An Inverse Problem to Machine Learning and an Approach Toward Optimal Education",
+   "year": 2015,
+   "authors": null,
+   "venue": null,
+   "seeds": [
+    "1811.07901"
+   ],
+   "doi": "10.1609/aaai.v29i1.9761",
+   "arxiv_id": null,
+   "resolve_source": "bib-crossref",
+   "similarity": 1.0,
+   "crossref_title": "Machine Teaching: An Inverse Problem to Machine Learning and an Approach Toward Optimal Education",
+   "oa_status": "oa",
+   "oa_url": "https://doi.org/10.1609/aaai.v29i1.9761",
+   "oa_is_pdf": false,
+   "oa_host_type": "publisher",
+   "oa_version": "publishedVersion",
+   "oa_title": "Machine Teaching: An Inverse Problem to Machine Learning and an Approach Toward Optimal Education",
+   "oa_year": 2015
+  }
+ ],
+ "oa_resolved": 70,
+ "oa_pdf": 45
+}
