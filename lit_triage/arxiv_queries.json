@@ -1,0 +1,29 @@
+{
+  "_comment": "arXiv search query templates (P1-5). HANDOFF-quota-free §4: all: field + cat filter cs.HC/cs.AI/cs.CL, pagination start/max_results, >=3s spacing. Queries use arXiv API syntax: all:, ti:, abs:, au:, cat:. Placeholders: none (templates are literal query strings).",
+  "templates": [
+    {
+      "name": "h1_modality_trust",
+      "hypothesis": "H1",
+      "query": "(all:\"modality\" OR all:\"voice\" OR all:\"video\" OR all:\"avatar\" OR all:\"anthropomorphic\") AND (all:\"trust\" OR all:\"reliance\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+      "max_total": 200
+    },
+    {
+      "name": "h2_wrong_advice_overreliance",
+      "hypothesis": "H2",
+      "query": "(all:\"misinformation\" OR all:\"incorrect\" OR all:\"wrong\" OR all:\"error\") AND (all:\"advice\" OR all:\"answer\" OR all:\"suggestion\") AND (all:\"overreliance\" OR all:\"automation bias\" OR all:\"blind trust\" OR all:\"override\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+      "max_total": 200
+    },
+    {
+      "name": "h3_self_check_metacognition",
+      "hypothesis": "H3",
+      "query": "(all:\"metacognition\" OR all:\"self-check\" OR all:\"verification\" OR all:\"calibration\") AND (all:\"large language model\" OR all:\"LLM\" OR all:\"chatbot\" OR all:\"AI assistant\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+      "max_total": 200
+    },
+    {
+      "name": "general_cognitive_surrender",
+      "hypothesis": "auxiliary",
+      "query": "(all:\"cognitive surrender\" OR all:\"cognitive offloading\" OR all:\"de-skilling\") AND (all:\"AI\" OR all:\"chatbot\" OR all:\"large language model\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+      "max_total": 100
+    }
+  ]
+}
