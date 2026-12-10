@@ -1,82 +1,81 @@
-# 主环境工具缺失清单（交接文档）
+# 主环境工具缺口清单(交接文档)
 
-**日期**:2026-12-10 · **环境**:`/home/lkj/data/GitProject/UGent/AI_Research`(main 分支,`3975c90`)
-**用途**:交由处理 agent 逐项补齐。每项含:现状、修复动作、验收标准。
-**已核实**:本清单基于 2026-12-10 在主环境实跑 `pipeline_tools/preflight.py` 与目录检查,非推测。
+**日期**:2026-12-10 · **环境**:`/home/lkj/data/GitProject/UGent/AI_Research`(分支 `feature/pipeline-gaps-fill`)
+**用途**:逐项补齐记录。每项含:现状、修复动作、验收标准。
+**已核实**:2026-12-10 在主环境实跑 `pipeline_tools/preflight.py` 及各客户端验证。
 
----
+## 执行状态总览(2026-12-10)
 
-## P0 — 阻塞项(不修则编排器无法派发)
-
-### 1. beam_env 缺失【BLOCK】
-- **现状**:`.agents/worktrees/dsh-82e862a8-cb85/lit_triage/.env` 不存在;HANDOFF 称 beam 已配置但文件未随分支带出。
-- **修复**:在该目录建 `.env`,含 beam/OpenCode 接入配置(provider=OpenAI 兼容端点、model=beam 或 beam-free、base URL)。token 只放 `.env`,**永不提交**(确认 .gitignore 覆盖 `.env`)。
-- **验收**:`python3 pipeline_tools/preflight.py` 中 `beam_env` 变 OK;另用一次最小 beam 调用验证连通(记响应延迟)。
-- **注意**:OpenCode 控制台"允许…训练"选项需保持开启(beam 可用前提,见 HANDOFF §8)。
-
-### 2. lit_triage 资产不在 main 环境
-- **现状**:`lit_triage/`(venv、ReviewAid、pipeline.py、state.json)只存在于 worktree `dsh-82e862a8-cb85`(分支 `lit-triage-pipeline`);main checkout 无此目录。preflight 里的路径是跨 worktree 绝对路径,脆弱。
-- **修复**:把 `lit-triage-pipeline` 分支合并(或 cherry-pick)进 main,使 `lit_triage/` 落在主环境;随后更新 `pipeline_tools/preflight.py` 的 `LIT` 路径为相对主环境的路径。
-- **验收**:主环境 `lit_triage/venv/bin/python -c "import asreview"` OK;preflight 不再依赖 `.agents/worktrees/` 路径。
-
----
-
-## P1 — 功能缺口(不修则对应层降级运行)
-
-### 3. COCI dump 未下载(V1,滚雪球不可用)
-- **现状**:无 COCI 数据;层①只能 arXiv-only 模式。
-- **修复**:查 opencitations.net 文档确认 dump 体积/格式/更新频率 → 下载 → 导入 SQLite(可新建 `coci_citations` 表: citing/cited/time)。
-- **验收**:本地一条 SQL 能查 start.md 6 篇种子的 citing/cited 数量;记录 dump 版本号与日期。
-
-### 4. ReviewAid 无头 runner 未写(V7,层④只能手动 UI)
-- **现状**:`lit_triage/tools/ReviewAid/` 有 app.py/extractor.py/screener.py 等,但无批量无头入口。
-- **修复**:写 `tools/runner.py`:输入 PDF/tex/HTML 路径列表 + 字段模板 → 调 extractor/beam → 输出 JSON(字段:Modality/Anthropomorphism_level/Content_accuracy/Planted_error/Error_difficulty/Design/N/DV_list/H1-H3 方向/Key_numbers)。
-- **验收**:对 3 篇已知论文批量跑出 JSON,字段非空率 >80%。
-
-### 5. arXiv 检索客户端未建(旧 pipeline.py 是 OpenAlex,已排除)
-- **现状**:无 arXiv 分页检索代码;HANDOFF §4 要点(分页 start/max_results、≥3s 间隔、all: 字段+cat 过滤)未实现。
-- **修复**:新建 `lit_triage/tools/arxiv_client.py`:查询模板文件驱动、分页、限速、结果写 SQLite `papers` 表(added_by='arxiv_search')。
-- **验收**:用 1 个模板拉回 ≥100 条并入库;实测单次 max_results 上限(V2)并记录。
-
-### 6. Crossref 去重/元数据客户端未建
-- **现状**:去重键(arxiv_id+DOI+标题 token、update-to 预印本/正式版)只在文档里,无代码。
-- **修复**:`lit_triage/tools/crossref_client.py`,3 rps 限速(mailto),入库时查重合并。
-- **验收**:对含预印本+正式版的已知对,能识别为同一论文。
+| 项 | 状态 | 说明 |
+|---|---|---|
+| P0-1 beam_env | ⏳ 等人 | 凭据未提供;`.env.example` 模板已建,`.gitignore` 已覆盖 `.env`(git check-ignore 验证) |
+| P0-2 lit_triage 进主环境 | ✅ | cherry-pick 3 提交 + 复制 venv/ReviewAid + 修 shebang;preflight 改相对路径(86cb76b) |
+| P1-3 COCI | ✅(改 API 方案) | dump 83–160GB 不可行;API 滚雪球 852 条边入库;preflight `coci_snowball` OK |
+| P1-4 runner | ✅ 代码+mock | beam 端到端(>80%)待凭据;mock 3 篇 11/11 字段(fd0a2b5) |
+| P1-5 arXiv 客户端 | ✅ | 537 篇入库;V2 实测 max_results=2000 被接受(5791014) |
+| P1-6 Crossref | ✅ | 验收:预印本/正式版合并(paper 538)(ab392db) |
+| P2-7 执行器 | ✅ | mock 全链路 dispatch→verify→advance→stop;kill 后续跑幂等(3e8feff) |
+| P2-8 配额压测 | ⏳ 等人 | 需 beam 凭据 |
+| P2-9 V5 对照 | ⏳ 等人 | 需 beam 凭据 + 人工编码 |
 
 ---
 
-## P2 — 编排器执行器与验证(层⑤前置)
+## P0 — 阻塞项
 
-### 7. 编排器外层执行器未实现
-- **现状**:`orchestrator_prompt.md` 定义了决策块循环与预检门,但无执行代码(snapshot 生成→调 beam→解析决策块→派单/写状态→挂起等人)。
-- **修复**:写 `pipeline_tools/executor.py`(Python):读 SQLite 生成 snapshot、调 beam、解析决策块、执行动作、decisions 表落盘每轮。
-- **验收**:模拟一轮 dispatch→verify→advance 全链路;人为杀进程后重启能续跑(幂等)。
+### 1. beam_env(P0-1)
+- **现状**:`lit_triage/.env` 不存在;HANDOFF 称 beam 已配置但密钥未随分支带出。模板 `lit_triage/.env.example` 已备(BEAM_BASE_URL/BEAM_MODEL/OPENCODE_CONSOLE_TOKEN)。
+- **修复(待做)**:建 `lit_triage/.env` 填真实值(provider=OpenAI 兼容端点、model=beam-contributor/beam-free、base URL)。密钥只放 `.env`;`.gitignore` 已覆盖(`git check-ignore` 验证通过)。
+- **验收**:`python3 pipeline_tools/preflight.py` 中 `beam_env` 变 OK;最小 beam 调用验证连通并记录延迟。
+- **注意**:OpenCode 控制台"允许…训练"需保持开启(HANDOFF §8)。执行器在 .env 缺失时拒绝真实 beam 调用(可 `--mock` 演练)。
 
-### 8. beam 配额压测(V4)未做
-- **现状**:beam 日配额未知;编排器规则"V4 未测→并发=1、批≤20"处于保守态。
-- **修复**:压测至 429,记录阈值与退避策略,写回 `orchestrator_prompt.md` 与 `ARCHITECTURE-v2.md` 配额表。
-- **验收**:得到"每日请求上限"与"安全并发数"两个数字。
+### 2. lit_triage 资产进主环境(P0-2)✅ 2026-12-10
+- **原状**:资产只在 worktree `dsh-82e862a8-cb85`;preflight 用跨 worktree 绝对路径。
+- **修复**:cherry-pick 3 提交(74246a4/907cbba/86b40d6)进 feature 分支;从 worktree 复制 venv(1.2G)与 tools/ReviewAid,修复 venv shebang;preflight 改仓库相对路径。
+- **验收(实测)**:`lit_triage/venv/bin/python -c "import asreview"` → asreview 3.1 OK;preflight 输出无 `.agents/worktrees/` 路径;`asreview --version` CLI 可用。
+- **遗留**:worktree 冗余 venv(1.2G)可删(需用户确认)。
 
-### 9. beam 抽取质量对照(V5)未做
-- **现状**:字段模板未经人工对照验证。
-- **修复**:3–5 篇论文人工编码 vs beam 输出对比,修正 validator_H*.md 样板与字段定义。
-- **验收**:一致率 ≥80%,不一致项有归因(样板问题/模型问题)。
+### 3. COCI(P1-3)✅ 2026-12-10 — 改为 API 方案
+- **原计划**:下载 dump。实测 dump 为 83–160 GB zip(解压最大 5 TB,opencitations.net/download 页面载明),本地不可行。
+- **修复**:`lit_triage/tools/coci_client.py`(OpenCitations Index API,1 rps,双向边,coci_citations 表)+ `lit_triage/coci_seeds.json`(6 种子标识符全解析)。
+- **结果**:852 条边(Buçin 被引 684/参考文献 46;Steyvers Nature 版 96/26)。CHI 2026、SSRN、新 arXiv 种子 COCI 未收录(探针 0 条,已记录于 seeds 文件)。
+- **验收(实测)**:`SELECT seed_key,direction,COUNT(*) FROM coci_citations GROUP BY 1,2` ✅;preflight `coci_snowball` OK。V1 正式确认仍待人工。
+
+### 4. ReviewAid 无头 runner(P1-4)✅ 代码+mock 验证
+- **实现**:`lit_triage/tools/runner.py`:PDF 列表 → PyMuPDF 抽文本 → beam(OpenAI 兼容,配置读 `lit_triage/.env`)→ 11 字段 JSON(模板 `lit_triage/extract_fields.json`)+ 非空率汇总;`--mock` 离线验证模式。
+- **验收**:mock 3 篇 11/11 字段非空 ✅(启发式还真实抽出 Puppart 的 N=36 与 DV)。**beam 端到端 >80% 待 P0-1 凭据**,凭据到位即可跑。
+
+### 5. arXiv 检索客户端(P1-5)✅ 2026-12-10
+- **实现**:`lit_triage/tools/arxiv_client.py` + `lit_triage/arxiv_queries.json`(4 模板:H1/H2/H3/辅助,all:+cat:cs.HC/cs.AI/cs.CL);分页 start/max_results、≥3.5s 串行、arxiv_id 查重入 `papers`(added_by='arxiv_search')。
+- **结果**:实跑入库 537 篇(h1:199、h2:75、h3:200、general:63)。
+- **验收**:h1 模板 199 ≥100 ✅;**V2 实测**:单次 max_results=2000 被 API 接受(无报错);安全页大小仍用 100。
+
+### 6. Crossref 去重/元数据客户端(P1-6)✅ 2026-12-10
+- **实现**:`lit_triage/tools/crossref_client.py`:3 rps、mailto(lit_triage/config.json);DOI/arxiv_id/规范化标题三重查重;`--enrich DOIs`、`--dedup`。
+- **验收(实测)**:arXiv 2401.13835 行 + Nature 正式版 DOI 10.1038/s42256-024-00976-7 → 合并为一行(paper 538,双标识保留)✅。
+
+### 7. 编排器外层执行器(P2-7)✅ 2026-12-10
+- **实现**:`pipeline_tools/executor.py`:SQLite 快照(papers/retries/checkpoints/tool_gaps)→ preflight 门(BLOCK 拒派发)→ beam(或 `--mock`)→ 决策块解析(DECISION/LAYER/PAYLOAD/REASON/HUMAN_REQUEST)→ 动作执行(dispatch 激活/advance 推层/挂起呈现 HUMAN_REQUEST);每轮决策落 `decisions` 表。
+- **验收(实测)**:mock 链路 dispatch→verify→advance→stop ✅;中断后重启从 decisions 表续跑(幂等)✅;`--resume` 记录人工注入。beam 真实调用待 P0-1。
+
+### 8. beam 配额压测(P2-8)⏳
+- 阻塞于 P0-1 凭据。凭据到位后:压测至 429,记录阈值与退避策略,回写 `orchestrator_prompt.md` 与 `ARCHITECTURE-v2.md` 配额表。
+
+### 9. beam 抽取质量对照(P2-9,V5)⏳
+- 待 P0-1 凭据 + 人工编码;runner 已可批量产出待对照 JSON。
 
 ---
 
-## 已就绪(无需处理,供参考)
+## 已就绪(无需处理)
 
-| 项 | 状态 |
+| 工具 | 状态 |
 |---|---|
-| SQLite 状态库 | ✅ 主环境已初始化 `pipeline_tools/pipeline_state.db`(6 表) |
-| asreview 3.1 / requests / ollama(venv) | ✅ preflight OK(ollama 内存可行性 V8 未测) |
-| validator_H1/H2/H3.md 样板 | ✅ 在 main,已提交 |
-| ReviewAid 文件 | ✅ 存在(在 worktree 分支,见 P0-2) |
-| output 目录 | ✅ 存在 |
-| arXiv 网络 | ⚠️ 沙箱内不通;在真实运行环境需复测(≥3s 间隔) |
+| SQLite 状态库 | ✅ `pipeline_tools/pipeline_state.db`(7 表:含 coci_citations) |
+| asreview 3.1 / requests / openai / PyMuPDF(venv) | ✅ 主环境 `lit_triage/venv` 实测可导入 |
+| validator_H1/H2/H3.md 样板 | ✅ 在仓库根 |
+| ReviewAid 文件 | ✅ `lit_triage/tools/ReviewAid/`(已复制入主环境) |
+| output 目录 | ✅ `lit_triage/output/`(含 extract/ 样例) |
+| arXiv / COCI / Crossref 网络 | ✅ 本环境实测均 200(原"沙箱不通"备注已过时) |
 
-## 建议处理顺序
+## 剩余阻塞(唯一)
 
-P0-1(beam_env)→ P0-2(lit_triage 进 main)→ P2-8(配额压测,决定并发)→ P1-5(arXiv 客户端)→ P1-3(COCI,V1)→ P1-4(runner)→ P1-6(Crossref)→ P2-7(执行器)→ P2-9(V5 对照)。
-
-每完成一项:跑 `python3 pipeline_tools/preflight.py` 确认状态变化,并在本清单对应项标注完成日期。
+**P0-1 beam 凭据**:提供 `OPENCODE_CONSOLE_TOKEN` + beam 端点 URL 后,即可依次完成 P2-8 压测 → P1-4 beam 端到端 → P2-9 对照 → 执行器真实调用。模板:`lit_triage/.env.example`。

@@ -13,13 +13,14 @@
 | 种子集 | `start.md` | 滚雪球起点(6 篇)+ 已移除记录 | 层①雪球初始化 |
 | 证据样板 H1/H2/H3 | `validator_H1.md` `validator_H2.md` `validator_H3.md` | LLM 过滤/抽取的 few-shot 样板(英文) | 层①过滤、层④抽取 |
 | 双语详注 | `seed_evidence_detail.md` | 人读背景(编排器不读) | 不读 |
-| 管线资产 | `/home/lkj/data/GitProject/UGent/AI_Research/.agents/worktrees/dsh-82e862a8-cb85/lit_triage/` | pipeline.py(旧存档)、venv、tools/ReviewAid、ASReview | 层②④调工具时 |
-| 交接文档 | 同上 `HANDOFF-quota-free.md` | V1–V8 待验证项原始定义 | 查门槛时 |
-| SQLite 队列 | lit_triage 下状态库(待建) | 唯一事实源 | 每轮快照来源 |
+| 管线资产 | `lit_triage/`(仓库根,2026-12-10 起在主环境) | pipeline.py(旧存档)、venv、tools/ReviewAid、tools/{arxiv_client,coci_client,crossref_client,runner}.py、ASReview | 层①–④调工具时 |
+| 交接文档 | `lit_triage/HANDOFF-quota-free.md` | V1–V8 待验证项原始定义 | 查门槛时 |
+| SQLite 队列 | `pipeline_tools/pipeline_state.db` | 唯一事实源(papers/h_verdicts/retries/checkpoints/tool_gaps/decisions/coci_citations) | 每轮快照来源 |
+| 外层执行器 | `pipeline_tools/executor.py` | 快照→beam→决策块解析→执行;`--mock` 可离线演练 | 每轮由它驱动 |
 
 **已知缺口(编排器必须显式处理,不得假设存在)**:
-- beam 配置 `.env` 在 lit_triage 下**未找到**;派发 beam 任务前须确认配置可用,否则该批标 `blocked_config` 并停下等人。
-- COCI dump 未验证(V1):层①雪球在 V1 通过前**只跑 arXiv 模板检索**,不得启用雪球。
+- beam 配置 `lit_triage/.env` **仍未配置**(模板见 `lit_triage/.env.example`);派发 beam 任务前须确认配置可用,否则该批标 `blocked_config` 并停下等人。执行器在 .env 缺失时拒绝真实 beam 调用(可用 `--mock` 演练)。
+- COCI:完整 dump 83–160GB 不可行,已改用 API 定向滚雪球(`lit_triage/tools/coci_client.py`,种子覆盖见 `coci_seeds.json`);V1 验收(种子 citing/cited 计数)已部分通过,雪球启用仍需 V1 正式确认。
 - OpenAlex 已排除(日配额 $1):旧 pipeline.py 仅存档,不调用。
 
 ---

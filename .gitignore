@@ -2,3 +2,5 @@
 presentations/classmates presenations/
 pipeline_tools/pipeline_state.db
 synergy_cache.sqlite
+.env
+lit_triage/.env
