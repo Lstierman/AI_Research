@@ -4,3 +4,7 @@ pipeline_tools/pipeline_state.db
 synergy_cache.sqlite
 .env
 lit_triage/.env
+tmp/
+lit_triage/output/pdf/
+lit_triage/output/abstracts.json
+__pycache__/

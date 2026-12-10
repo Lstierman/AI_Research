@@ -17,8 +17,8 @@
   },
   "V4": {
     "name": "beam/OpenCode Go daily quota",
-    "status": "initial_probe_done",
-    "note": "2026-12-10 quota_probe.py: 80 requests @ concurrency 2/8, no 429; latency med 0.83s p90 1.23s max 2.56s; cost=0. Full stress-to-429 pending. Working rule: concurrency <=4, batch <=20; on 429 -> concurrency=1 + retry_tomorrow."
+    "status": "stress_tested_c32",
+    "note": "2026-12-10 05:10 concurrency escalation probe tmp/beam_concurrency_probe.py against the Go endpoint (cost=0, beam-contributor): c8 40/40 ok med 0.82s; c16 48/48 ok med 0.79s; c24 48/48 ok med 0.90s; c32 64/64 ok med 0.91s max 1.97s; zero 429 in 200 requests. No 429 threshold found up to c32. Working rule superseding the earlier c<=4: default concurrency 16, batch <=20 (or 10 for denser throughput), on 429 halve concurrency and retry_tomorrow. Human asked for more concurrent free beam 2026-12-10 05:0x; orchestrator_prompt.md rule 4 text still says c<=4 and needs human ratification."
   },
   "V5": {
     "name": "beam extraction quality vs human coding",
@@ -39,5 +39,10 @@
     "name": "Ollama local fallback",
     "status": "pending",
     "note": "ollama package present in venv; memory feasibility (~1.7G) untested. Optional fallback only."
+  },
+  "V9": {
+    "name": "beam relevance-filter agreement (20-paper human check)",
+    "status": "labels_produced_human_check_pending",
+    "note": "2026-12-10 night run: layer-1 beam filter labelled all 538 candidates (batch 10, c16, 61 requests, 0x429); 138 relevant / 400 not, directions for 17 / against 3 / no-direction 111 / auxiliary 407. Gate-1 per-template precision from the same labels: h1 49%, h2 32%, h3 6%, aux 41%. The 20-paper human spot check (agreement rate) is still open and is the acceptance condition for V9."
   }
 }
