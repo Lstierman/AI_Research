@@ -1,0 +1,939 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=13.3333in,paperheight=7.5in,margin=0in]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{fontspec}
+\usepackage{microtype}
+\newfontfamily\arialfont{Liberation Sans}
+\newfontfamily\calibrifont{Carlito}
+\newcommand{\calibri}{\calibrifont}
+\definecolor{c15213D}{HTML}{15213D}
+\definecolor{c1E2D52}{HTML}{1E2D52}
+\definecolor{c1F4E8C}{HTML}{1F4E8C}
+\definecolor{c2C3D6B}{HTML}{2C3D6B}
+\definecolor{c2E6B2A}{HTML}{2E6B2A}
+\definecolor{c2F6FB0}{HTML}{2F6FB0}
+\definecolor{c34426E}{HTML}{34426E}
+\definecolor{c4A5568}{HTML}{4A5568}
+\definecolor{c5B6478}{HTML}{5B6478}
+\definecolor{c6B7280}{HTML}{6B7280}
+\definecolor{c888888}{HTML}{888888}
+\definecolor{c8A3A10}{HTML}{8A3A10}
+\definecolor{c8C98B3}{HTML}{8C98B3}
+\definecolor{c9AA5BD}{HTML}{9AA5BD}
+\definecolor{c9AA7B8}{HTML}{9AA7B8}
+\definecolor{c9FD39A}{HTML}{9FD39A}
+\definecolor{cC0581E}{HTML}{C0581E}
+\definecolor{cC8D1E3}{HTML}{C8D1E3}
+\definecolor{cD96F2B}{HTML}{D96F2B}
+\definecolor{cDDDAD3}{HTML}{DDDAD3}
+\definecolor{cE1ECDF}{HTML}{E1ECDF}
+\definecolor{cE3DFD7}{HTML}{E3DFD7}
+\definecolor{cE6EDF7}{HTML}{E6EDF7}
+\definecolor{cE7B38D}{HTML}{E7B38D}
+\definecolor{cEBBD9D}{HTML}{EBBD9D}
+\definecolor{cEDC4A7}{HTML}{EDC4A7}
+\definecolor{cEEC8AC}{HTML}{EEC8AC}
+\definecolor{cF1D0B9}{HTML}{F1D0B9}
+\definecolor{cF1D2BC}{HTML}{F1D2BC}
+\definecolor{cF2A66A}{HTML}{F2A66A}
+\definecolor{cF4DBCA}{HTML}{F4DBCA}
+\definecolor{cF6F5F1}{HTML}{F6F5F1}
+\definecolor{cF9EBE1}{HTML}{F9EBE1}
+\definecolor{cFBE5D6}{HTML}{FBE5D6}
+\definecolor{cFFFFFF}{HTML}{FFFFFF}
+\pagestyle{empty}
+\hyphenpenalty=10000
+\begin{document}
+% ===== slide 1 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[c15213D] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.7500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[214]{AI RESEARCH SEMINAR 2026 · FINAL PRESENTATION · GROUP 3}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.3000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{60.00}{72.00}\selectfont Better models,}\par\arialfont \bfseries \color{cF6F5F1} {\fontsize{60.00}{72.00}\selectfont better humans?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,3.2000) {\parbox{8.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{cC8D1E3} {\fontsize{24.00}{28.80}\selectfont Does a more human-like AI (text → voice → face) make people follow its mistakes?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,1.8500) {\parbox{8.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c9AA5BD} {\fontsize{16.00}{19.20}\selectfont Leander Stierman · Henri Lemahieu · Lin Kengjian}}};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 2 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{ROADMAP}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Three parts, one question}}};
+\fill[cFFFFFF] (0.8900,2.4500) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c5B6478] (0.8900,4.8700) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{PART 1 · LEANDER}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Why and how}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont The ladder of human-like AI, what research already says, the gap, our hypotheses and how the survey works.}}};
+\fill[cFFFFFF] (4.8400,2.4500) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c2F6FB0] (4.8400,4.8700) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{PART 2 · HENRI}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont What happened}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Who took part, how we analysed it, and the main result: do people follow planted mistakes more with voice or a face?}}};
+\fill[cFFFFFF] (8.7900,2.4500) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[cD96F2B] (8.7900,4.8700) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{PART 3 · LIN}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont What it means}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Confidence, error detection and preferences, our interpretation, limitations and the answer to our title.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Group 3 · Better models, better humans?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 2};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 3 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[c15213D] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,3.6500) {\parbox{5.9000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[214]{PART 1 · LEANDER STIERMAN}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,3.2500) {\parbox{5.9000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{54.00}{64.80}\selectfont Why and how}}};
+\fill[cF2A66A] (0.8900,5.4400) rectangle (4.6400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[250]{PART 1}}\par\vspace{2.00pt}\arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont Why and how}}};
+\fill[c34426E] (4.7900,5.4400) rectangle (8.5400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8C98B3} {\textls[250]{PART 2}}\par\vspace{2.00pt}\arialfont \color{c8C98B3} {\fontsize{16.00}{19.20}\selectfont What happened}}};
+\fill[c34426E] (8.6900,5.4400) rectangle (12.4400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.6900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.6900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8C98B3} {\textls[250]{PART 3}}\par\vspace{2.00pt}\arialfont \color{c8C98B3} {\fontsize{16.00}{19.20}\selectfont What it means}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.2500,3.7500) {\parbox{5.2000in}{\setlength{\parindent}{0pt}\raggedright •\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Why human-like AI could be a risk}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont What research already shows, and the gap}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Our hypotheses}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont How the survey works}}};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 4 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 1 · WHY THIS MATTERS}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont AI is climbing a ladder of human-likeness}}};
+\fill[cFFFFFF] (0.8900,2.0000) rectangle (4.5400,4.1500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.1500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c5B6478] (0.8900,4.0700) rectangle (4.5400,4.1500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.1500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,3.7500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c5B6478} {\textls[182]{STEP 1 · TEXT}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Chat}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Read at your own pace. Easy to re-read a sentence and check it.}}};
+\fill[cFFFFFF] (4.8400,2.4000) rectangle (8.4900,4.5500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.5500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c2F6FB0] (4.8400,4.4700) rectangle (8.4900,4.5500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.5500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.1500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c2F6FB0} {\textls[182]{STEP 2 · VOICE}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Voice assistants}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Feels like a person talking. You hear it once, at its pace.}}};
+\fill[cFFFFFF] (8.7900,2.8000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[cD96F2B] (8.7900,4.8700) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[182]{STEP 3 · FACE}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Video avatars}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Eye contact and expression add social cues. In Oct 2026, 26 of 54 people on a one-minute call took an AI avatar for a human.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,1.6500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{20.00}{24.00}\selectfont Each step feels more natural.\ }\arialfont \bfseries \color{c15213D} {\fontsize{20.00}{24.00}\selectfont Does it also make people accept errors more easily?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Avatar figure: Tavus Research, “Griffin”, 1 Oct 2026 (self-reported)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 4};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 5 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 1 · WHAT WE ALREADY KNOW}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Explanations persuade, even when they are wrong}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.8800) {\parbox{6.7000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Finding}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.0400,4.8800) {\parbox{4.2500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Source}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.4300) {\parbox{6.7000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Explanations raise acceptance and confidence, also when the AI is wrong}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.0400,4.4300) {\parbox{4.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Bansal et al., CHI 2021 · Steyvers et al., Nat. Mach. Intell. 2025}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.7500) {\parbox{6.7000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont People followed wrong AI answers on about 80\% of faulty trials, and grew more confident}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.0400,3.7500) {\parbox{4.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Shaw \& Nave 2026, preprint (3 studies, N = 1,372)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.0700) {\parbox{6.7000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont The same words sound more competent when heard than when read}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.0400,3.0700) {\parbox{4.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Schroeder \& Epley, Psych. Science 2015}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,2.5700) {\parbox{6.7000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Video is believed more than text, but persuades only slightly more}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.0400,2.5700) {\parbox{4.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Sundar et al., JCMC 2021 · Wittenberg et al., PNAS 2021}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,1.8900) {\parbox{6.7000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont AI-mediated video, avatars included, lowers trust; lie detection stays the same}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.0400,1.8900) {\parbox{4.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Navajas Fernández, Hancock \& Jakesch, CHI 2026}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont From our corpus of 44 papers · full references and DOIs on the last slide and in the report}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 5};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 6 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[c15213D] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[250]{PART 1 · THE GAP}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{32.00}{38.40}\selectfont Nobody gave the same explanation, with one planted mistake, as text, voice and face}}};
+\fill[c1E2D52] (0.8900,2.6000) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{40.00}{48.00}\selectfont 1}\par\vspace{8.00pt}\arialfont \bfseries \color{cF6F5F1} {\fontsize{19.00}{22.80}\selectfont Same script}\par\vspace{8.00pt}\arialfont \color{cC8D1E3} {\fontsize{15.00}{18.00}\selectfont Identical words in every format, so only the delivery changes.}}};
+\fill[c1E2D52] (4.8400,2.6000) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{40.00}{48.00}\selectfont 2}\par\vspace{8.00pt}\arialfont \bfseries \color{cF6F5F1} {\fontsize{19.00}{22.80}\selectfont One planted error}\par\vspace{8.00pt}\arialfont \color{cC8D1E3} {\fontsize{15.00}{18.00}\selectfont A single wrong passage that flips exactly one decision.}}};
+\fill[c1E2D52] (8.7900,2.6000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{40.00}{48.00}\selectfont 3}\par\vspace{8.00pt}\arialfont \bfseries \color{cF6F5F1} {\fontsize{19.00}{22.80}\selectfont Real choices}\par\vspace{8.00pt}\arialfont \color{cC8D1E3} {\fontsize{15.00}{18.00}\selectfont Does the person act on it, not only say they trust it?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.3000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{cF2A66A} {\fontsize{22.00}{26.40}\selectfont Research question: when people learn from an AI, does a more human-like format make them adopt its mistakes?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c8C98B3} {\fontsize{11.00}{13.20}\selectfont Group 3 · Better models, better humans?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 6};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 7 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 1 · WHAT WE EXPECTED}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Three hypotheses, all tested two-sided}}};
+\fill[cFFFFFF] (0.8900,2.2000) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{H1 · CORRECT CONTENT}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Format barely matters}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont When the explanation is right, text, voice and video lead to similar accuracy.}}};
+\fill[cFFFFFF] (4.8400,2.2000) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[182]{H2 · MAIN HYPOTHESIS}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont More human-like, more mistakes followed}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont When the explanation is wrong, voice and even more video make people pick the answer the mistake leads to.}}};
+\fill[cFFFFFF] (8.7900,2.2000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{H3 · DIFFICULTY}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Bigger on hard questions}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Checking costs more effort there, so social cues weigh more (elaboration likelihood model, Petty \& Cacioppo 1986).}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,1.9000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont Also measured: confidence per answer, whether people noticed the mistakes, and which format they preferred.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Group 3 · Better models, better humans?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 7};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 8 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 1 · WHAT WE VARIED}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont One script, three deliveries}}};
+\fill[cFFFFFF] (0.8900,2.6000) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c5B6478] (0.8900,4.8700) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{TEXT}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Written explanation}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont About 330 words on screen. Continue unlocks after a minimum reading time.}}};
+\fill[cFFFFFF] (4.8400,2.6000) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c2F6FB0] (4.8400,4.8700) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{VOICE}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Synthetic voice}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont The same words read by a TTS voice. Must play to the end once; can be replayed.}}};
+\fill[cFFFFFF] (8.7900,2.6000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[cD96F2B] (8.7900,4.8700) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{VIDEO}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Voice + AI avatar}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont The same audio file, lip-synced onto a human-like avatar.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.3000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{22.00}{26.40}\selectfont Identical words everywhere.\ }\arialfont \bfseries \color{c15213D} {\fontsize{22.00}{26.40}\selectfont Voice vs. video differs only in the face.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Group 3 · Better models, better humans?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 8};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 9 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 1 · THE MATERIALS}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Six everyday topics, four versions each}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{4.2000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont Topics:}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont \ compound interest · phishing · sunscreen and UV · insurance deductibles · food safety · physics (blocks on slides)}\par\vspace{14.00pt}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont Each topic: explanation →\ }\arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont 3 decision questions}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont \ (easy, medium, hard), each with a 1–5 confidence rating.}\par\vspace{14.00pt}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont Each flaw swaps\ }\arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont one passage}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont \ and flips\ }\arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont exactly one}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont \ of the three answers.}}};
+\fill[cFFFFFF] (5.4500,1.2000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.4500,4.9500) {\parbox{6.9900in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.7500,4.6500) {\parbox{6.3900in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{EXAMPLE · SUNSCREEN, HARD QUESTION}}\par\vspace{10.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Correct:}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont \ “A ‘water-resistant’ label only means the cream keeps its protection for 40 minutes in the water ... towelling rubs it off regardless of the label.”}\par\vspace{10.00pt}\arialfont \bfseries \color{c8A3A10} {\fontsize{15.00}{18.00}\selectfont Planted error:}\arialfont \color{c8A3A10} {\fontsize{15.00}{18.00}\selectfont \ “A ‘water-resistant’ label means the cream stays on through swimming and drying off with a towel, so the two-hour rule is all you need.”}\par\vspace{10.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Question:}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont \ You swim from 11:00 to 11:45 and towel off. When do you first reapply?}\par\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Correct: right after drying off · Error leads to: two hours after applying}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 9};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 10 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 1 · THE DESIGN}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Everyone sees every format: a balanced within-subject design}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{4.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont 72 conditions}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont \ built from a 6 × 6 Latin square: every topic × variant × format cell appears equally often.}\par\vspace{14.00pt}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont Each participant:\ }\arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont 6 topics}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont , each format\ }\arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont twice}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont , every error type at least once, correct version once or twice.}\par\vspace{14.00pt}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont New participants get the least-filled condition. Topic order and answer options are shuffled.}}};
+\fill[cFFFFFF] (5.8500,1.0000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.8500,4.9500) {\parbox{6.5900in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (6.1500,4.5200) {\parbox{5.9900in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{ONE REAL PARTICIPANT (CONDITION C66)}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.3000,4.2000) {\parbox{0.2500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont \#}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8500,4.2000) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Topic}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,4.2000) {\parbox{1.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Format}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.1000,4.2000) {\parbox{1.9000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Version}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.3000,3.7800) {\parbox{0.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 1}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8500,3.7800) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Phishing}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,3.7800) {\parbox{1.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{cC0581E} {\fontsize{15.00}{18.00}\selectfont Video}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.1000,3.7800) {\parbox{1.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Error on medium Q}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.3000,3.3600) {\parbox{0.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 2}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8500,3.3600) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Physics}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,3.3600) {\parbox{1.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c2F6FB0} {\fontsize{15.00}{18.00}\selectfont Voice}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.1000,3.3600) {\parbox{1.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Correct}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.3000,2.9400) {\parbox{0.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 3}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8500,2.9400) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Interest}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,2.9400) {\parbox{1.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Text}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.1000,2.9400) {\parbox{1.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Error on medium Q}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.3000,2.5200) {\parbox{0.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 4}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8500,2.5200) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Food safety}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,2.5200) {\parbox{1.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c2F6FB0} {\fontsize{15.00}{18.00}\selectfont Voice}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.1000,2.5200) {\parbox{1.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Error on easy Q}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.3000,2.1000) {\parbox{0.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 5}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8500,2.1000) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Insurance}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,2.1000) {\parbox{1.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Text}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.1000,2.1000) {\parbox{1.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Error on hard Q}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.3000,1.6800) {\parbox{0.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 6}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8500,1.6800) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Sunscreen}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,1.6800) {\parbox{1.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{cC0581E} {\fontsize{15.00}{18.00}\selectfont Video}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.1000,1.6800) {\parbox{1.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Error on easy Q}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont js/design.js in the survey repository}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 10};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 11 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 1 · WHAT WE MEASURE}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Do people follow the mistake, and do they know it?}}};
+\fill[cFFFFFF] (0.8900,1.9500) rectangle (3.5525,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{2.6625in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.6300) {\parbox{2.0625in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[182]{MAIN OUTCOME}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Error adoption}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont On the question a flaw targets: did they pick exactly the wrong answer the flaw leads to?}}};
+\fill[cFFFFFF] (3.8525,1.9500) rectangle (6.5150,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.8525,4.9500) {\parbox{2.6625in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.1525,4.6300) {\parbox{2.0625in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{BASELINE}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Same question, correct text}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont How often that wrong option is picked anyway when the explanation is right.}}};
+\fill[cFFFFFF] (6.8150,1.9500) rectangle (9.4775,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8150,4.9500) {\parbox{2.6625in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.1150,4.6300) {\parbox{2.0625in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{CALIBRATION}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Confidence 1–5}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Does confidence drop when an answer is wrong, or when it follows the flaw?}}};
+\fill[cFFFFFF] (9.7775,1.9500) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.7775,4.9500) {\parbox{2.6625in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0775,4.6300) {\parbox{2.0625in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{AFTERWARDS}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Detection and preference}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Did the AI make mistakes? How many? Which format was clearest and most pleasant?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Group 3 · Better models, better humans?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 11};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 12 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[c15213D] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,3.6500) {\parbox{5.9000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[214]{PART 2 · HENRI LEMAHIEU}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,3.2500) {\parbox{5.9000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{54.00}{64.80}\selectfont What happened}}};
+\fill[c34426E] (0.8900,5.4400) rectangle (4.6400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8C98B3} {\textls[250]{PART 1}}\par\vspace{2.00pt}\arialfont \color{c8C98B3} {\fontsize{16.00}{19.20}\selectfont Why and how}}};
+\fill[cF2A66A] (4.7900,5.4400) rectangle (8.5400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[250]{PART 2}}\par\vspace{2.00pt}\arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont What happened}}};
+\fill[c34426E] (8.6900,5.4400) rectangle (12.4400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.6900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.6900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8C98B3} {\textls[250]{PART 3}}\par\vspace{2.00pt}\arialfont \color{c8C98B3} {\fontsize{16.00}{19.20}\selectfont What it means}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.2500,3.7500) {\parbox{5.2000in}{\setlength{\parindent}{0pt}\raggedright •\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Who took part}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont How we analysed the data}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Did people follow the planted mistakes?}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Did voice or a face make it worse?}}};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 13 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · WHO TOOK PART}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont 62 people gave us 1065 answers}}};
+\fill[cFFFFFF] (0.8900,2.4000) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 76}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Opened the survey}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Mostly via social media links.}}};
+\fill[cFFFFFF] (4.8400,2.4000) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 62}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Answered ≥ 1 topic}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 14 left on the consent or instruction pages. Everyone with answers is analysed.}}};
+\fill[cFFFFFF] (8.7900,2.4000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 58}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Finished all 6 topics}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Median 31 minutes. 4 more stopped after 1–3 topics.}}};
+\fill[cE6EDF7] (0.8900,1.7000) rectangle (2.6400,2.1500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.1500) {\parbox{1.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (1.0900,1.9250) {\parbox{1.3500in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c1F4E8C} {\fontsize{14.00}{16.80}\selectfont 1065 answers}}};
+\fill[cE6EDF7] (2.9400,1.7000) rectangle (6.5400,2.1500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (2.9400,2.1500) {\parbox{3.6000in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (3.1400,1.9250) {\parbox{3.2000in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c1F4E8C} {\fontsize{14.00}{16.80}\selectfont 355 explanations watched or read}}};
+\fill[cE6EDF7] (6.8400,1.7000) rectangle (11.5900,2.1500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8400,2.1500) {\parbox{4.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (7.0400,1.9250) {\parbox{4.3500in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c1F4E8C} {\fontsize{14.00}{16.80}\selectfont 273 trials where a flaw targeted the question}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Survey run 19 Nov – 6 Dec 2026; test runs excluded}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 13};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 14 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · HOW WE ANALYSED IT}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Small sample, so we kept the analysis simple and robust}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.8800) {\parbox{2.9000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Step}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.2400,4.8800) {\parbox{8.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont What we did}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.4300) {\parbox{2.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Unit}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.2400,4.4300) {\parbox{8.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Every answer; partial participants count for the topics they finished}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.8800) {\parbox{2.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Fair baseline}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.2400,3.8800) {\parbox{8.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Same question, same wrong option, but after the\ }\calibri \itshape \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont correct}\calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont \ explanation}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.3300) {\parbox{2.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Uncertainty}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.2400,3.3300) {\parbox{8.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Cluster bootstrap over participants (2,000–4,000 resamples): answers of one person are not independent}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,2.6300) {\parbox{2.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Model}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.2400,2.6300) {\parbox{8.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Logistic regression: adoption \textasciitilde{} format + difficulty + topic, with bootstrap CIs}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,2.0800) {\parbox{2.9000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Within-person}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.2400,2.0800) {\parbox{8.0500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Wilcoxon and Friedman tests for confidence (each person their own control)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Planned mixed model (participant and topic random effects) replaced by a cluster bootstrap at this sample size}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 14};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 15 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · RESULT 1}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont One planted sentence moved half of the answers}}};
+\fill[c9AA7B8] (1.2400,3.5625) rectangle (3.9040,2.7875);
+\node[inner sep=0pt,anchor=west] at (4.0240,3.1750) {\arialfont\bfseries\fontsize{22.0}{26.4}\selectfont\color{c15213D} 18\%};
+\node[inner sep=0pt,anchor=east] at (1.0400,3.1750) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 1};
+\fill[cD96F2B] (1.2400,4.8125) rectangle (8.6400,4.0375);
+\node[inner sep=0pt,anchor=west] at (8.7600,4.4250) {\arialfont\bfseries\fontsize{22.0}{26.4}\selectfont\color{c15213D} 50\%};
+\node[inner sep=0pt,anchor=east] at (1.0400,4.4250) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 2};
+\draw[color=c888888,line width=0.75pt] (1.1900,4.9500) -- (1.1900,2.6500);
+\draw[color=c888888,line width=0.75pt] (1.1100,3.1750) -- (1.1900,3.1750);
+\draw[color=c888888,line width=0.75pt] (1.1100,4.4250) -- (1.1900,4.4250);
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (4.0000,2.3500) {\parbox{7.0000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{13.00}{15.60}\selectfont Share choosing the wrong option the flaw points to (same questions)}}};
+\fill[cFBE5D6] (0.8900,1.3500) rectangle (9.4900,1.8500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,1.8500) {\parbox{8.6000in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (1.0900,1.6000) {\parbox{8.2000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8A3A10} {\fontsize{16.00}{19.20}\selectfont +32 percentage points · 95\% CI 20 to 44 · n = 273 flawed vs 246 correct trials}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Cluster bootstrap over 62 participants}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 15};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 16 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · RESULT 2 · MAIN HYPOTHESIS}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont A face did not make people follow more mistakes}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,4.7500) {\parbox{0.7500in}{\setlength{\parindent}{0pt}\raggedleft \arialfont \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont 100\%}}};
+\draw[cDDDAD3,line width=0.749pt] (1.7500,4.7500) rectangle (8.0000,4.7500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.7500,4.7500) {\parbox{6.2500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,3.4000) {\parbox{0.7500in}{\setlength{\parindent}{0pt}\raggedleft \arialfont \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont 50\%}}};
+\draw[cDDDAD3,line width=0.749pt] (1.7500,3.4000) rectangle (8.0000,3.4000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.7500,3.4000) {\parbox{6.2500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,2.0500) {\parbox{0.7500in}{\setlength{\parindent}{0pt}\raggedleft \arialfont \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont 0\%}}};
+\draw[c15213D,line width=1.253pt] (1.7500,2.0500) rectangle (8.0000,2.0500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.7500,2.0500) {\parbox{6.2500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c5B6478] (2.1167,2.0500) rectangle (3.4667,3.6430);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (2.1167,3.6430) {\parbox{1.3500in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[cFFFFFF,line width=2.246pt] (2.1167,2.5360) rectangle (3.4667,2.5360);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (2.1167,2.5360) {\parbox{1.3500in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (2.7917,3.1840) rectangle (2.7917,4.0750);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (2.7917,4.0750) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (2.6717,4.0750) rectangle (2.9117,4.0750);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (2.6717,4.0750) {\parbox{0.2400in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (2.6717,3.1840) rectangle (2.9117,3.1840);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (2.6717,3.1840) {\parbox{0.2400in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=south west] at (1.9917,4.1250) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c15213D} {\fontsize{22.00}{26.40}\selectfont 59\%}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.8917,1.9700) {\parbox{1.8000in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Text}\par\arialfont \color{c6B7280} {\fontsize{13.00}{15.60}\selectfont 50 of 85}}};
+\fill[c2F6FB0] (4.2000,2.0500) rectangle (5.5500,3.1570);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.2000,3.1570) {\parbox{1.3500in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[cFFFFFF,line width=2.246pt] (4.2000,2.4280) rectangle (5.5500,2.4280);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.2000,2.4280) {\parbox{1.3500in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (4.8750,2.7250) rectangle (4.8750,3.5890);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8750,3.5890) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (4.7550,3.5890) rectangle (4.9950,3.5890);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7550,3.5890) {\parbox{0.2400in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (4.7550,2.7250) rectangle (4.9950,2.7250);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7550,2.7250) {\parbox{0.2400in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=south west] at (4.0750,3.6390) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c15213D} {\fontsize{22.00}{26.40}\selectfont 41\%}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.9750,1.9700) {\parbox{1.8000in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Voice}\par\arialfont \color{c6B7280} {\fontsize{13.00}{15.60}\selectfont 37 of 90}}};
+\fill[cD96F2B] (6.2833,2.0500) rectangle (7.6333,3.4540);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.2833,3.4540) {\parbox{1.3500in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[cFFFFFF,line width=2.246pt] (6.2833,2.5900) rectangle (7.6333,2.5900);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.2833,2.5900) {\parbox{1.3500in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (6.9583,3.0490) rectangle (6.9583,3.8320);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.9583,3.8320) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (6.8383,3.8320) rectangle (7.0783,3.8320);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8383,3.8320) {\parbox{0.2400in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=1.498pt] (6.8383,3.0490) rectangle (7.0783,3.0490);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8383,3.0490) {\parbox{0.2400in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=south west] at (6.1583,3.8820) {\parbox{1.6000in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c15213D} {\fontsize{22.00}{26.40}\selectfont 52\%}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.0583,1.9700) {\parbox{1.8000in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Video}\par\arialfont \color{c6B7280} {\fontsize{13.00}{15.60}\selectfont 51 of 98}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7000,4.6000) {\parbox{3.7400in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont Expected: Text < Voice < Video.}\par\vspace{12.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{18.00}{21.60}\selectfont Observed: Voice < Video < Text.}\par\vspace{12.00pt}\arialfont \color{c6B7280} {\fontsize{14.00}{16.80}\selectfont Bars: error adoption with 95\% intervals. Dashed line: same wrong option after the correct explanation.}}};
+\fill[cFBE5D6] (8.7000,1.9000) rectangle (12.4400,2.4000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7000,2.4000) {\parbox{3.7400in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (8.9000,2.1500) {\parbox{3.3400in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8A3A10} {\fontsize{16.00}{19.20}\selectfont H2 not supported}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Cluster bootstrap 95\% intervals over participants}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 16};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 17 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · HOW STRONG IS THE EVIDENCE?}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Only one contrast comes near significance, and it points the other way}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.8800) {\parbox{3.3000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Comparison}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.6400,4.8800) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Difference in adoption}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.5400,4.8800) {\parbox{2.9500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Odds ratio (model with topic)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.7900,4.8800) {\parbox{1.5000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont p}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.3600) {\parbox{3.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c2F6FB0} {\fontsize{15.00}{18.00}\selectfont Voice vs Text}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.6400,4.3600) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont −18 pp [−37, 0]}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.5400,4.3600) {\parbox{2.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 0.40 [0.13, 0.89]}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.7900,4.3600) {\parbox{1.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont ≈ 0.002–0.012}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.8400) {\parbox{3.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{cC0581E} {\fontsize{15.00}{18.00}\selectfont Video vs Text}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.6400,3.8400) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont −7 pp [−29, +16]}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.5400,3.8400) {\parbox{2.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 0.77 [0.28, 2.10]}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.7900,3.8400) {\parbox{1.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont ≈ 0.45}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.3200) {\parbox{3.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Video vs Voice}\calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont \ (adding a face)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.6400,3.3200) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont +11 pp [−7, +30]}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.5400,3.3200) {\parbox{2.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont –}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.7900,3.3200) {\parbox{1.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont ≈ 0.065}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,2.8000) {\parbox{3.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Hard vs Easy question}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.6400,2.8000) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont +18 pp}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.5400,2.8000) {\parbox{2.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 2.39 [1.00, 8.14]}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.7900,2.8000) {\parbox{1.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont ≈ 0.005}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont 95\% cluster-bootstrap intervals; overall format test χ²(2), p = 0.061}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 17};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 18 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · RESULT 3 · CORRECT EXPLANATIONS}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont When the AI was right, the format did not matter}}};
+\fill[cFFFFFF] (0.8900,2.7000) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c5B6478] (0.8900,4.8700) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{TEXT}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 67\%}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont correct after a correct explanation}\par\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont (n = 93)}}};
+\fill[cFFFFFF] (4.8400,2.7000) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c2F6FB0] (4.8400,4.8700) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{VOICE}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 65\%}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont correct after a correct explanation}\par\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont (n = 93)}}};
+\fill[cFFFFFF] (8.7900,2.7000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[cD96F2B] (8.7900,4.8700) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{VIDEO}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 63\%}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont correct after a correct explanation}\par\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont (n = 60)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.5000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont Same picture on the questions a flaw did\ }\arialfont \itshape \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont not}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont \ target: 68\% · 68\% · 73\%. Confidence did not differ by format either (3.7 · 3.4 · 3.6 of 5; Friedman p = 0.32).}}};
+\fill[cE1ECDF] (0.8900,1.0500) rectangle (12.4400,1.5500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,1.5500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (1.0900,1.3000) {\parbox{11.1500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c2E6B2A} {\fontsize{16.00}{19.20}\selectfont H1 supported: learning from correct content works equally well in all three formats}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Accuracy per answer; n = answers}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 18};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 19 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · RESULT 4 · DIFFICULTY}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Harder questions: more mistakes followed, in every format}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.8800) {\parbox{1.8500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Flaw targets the…}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.1900,4.8800) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Text}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7400,4.8800) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c2F6FB0} {\fontsize{14.00}{16.80}\selectfont Voice}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.2900,4.8800) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\fontsize{14.00}{16.80}\selectfont Video}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.8400,4.8800) {\parbox{0.5000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont All}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.3300) {\parbox{1.8500in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Easy question}}};
+\fill[cF4DBCA] (3.0400,3.8500) rectangle (4.5900,4.4000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.1900,4.3300) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 36\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (8/22)}}};
+\fill[cF1D2BC] (4.5900,3.8500) rectangle (6.1400,4.4000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7400,4.3300) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 44\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (14/32)}}};
+\fill[cF1D0B9] (6.1400,3.8500) rectangle (7.6900,4.4000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.2900,4.3300) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 46\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (12/26)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.8400,4.3300) {\parbox{0.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont 43\%}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.7800) {\parbox{1.8500in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Medium question}}};
+\fill[cEBBD9D] (3.0400,3.3000) rectangle (4.5900,3.8500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.1900,3.7800) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 62\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (18/29)}}};
+\fill[cF9EBE1] (4.5900,3.3000) rectangle (6.1400,3.8500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7400,3.7800) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 23\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (6/26)}}};
+\fill[cEEC8AC] (6.1400,3.3000) rectangle (7.6900,3.8500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.2900,3.7800) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 53\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (20/38)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.8400,3.7800) {\parbox{0.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont 47\%}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.2300) {\parbox{1.8500in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Hard question}}};
+\fill[cE7B38D] (3.0400,2.7500) rectangle (4.5900,3.3000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.1900,3.2300) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 71\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (24/34)}}};
+\fill[cEEC8AC] (4.5900,2.7500) rectangle (6.1400,3.3000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7400,3.2300) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 53\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (17/32)}}};
+\fill[cEDC4A7] (6.1400,2.7500) rectangle (7.6900,3.3000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.2900,3.2300) {\parbox{1.2500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 56\% \ }\calibri \color{c6B7280} {\fontsize{12.00}{14.40}\selectfont (19/34)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.8400,3.2300) {\parbox{0.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont 60\%}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,4.9500) {\parbox{3.6900in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont Hard vs easy: odds ratio 2.4 [1.0, 8.1].}\par\vspace{16.00pt}\arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont But the format gap is\ }\arialfont \bfseries \color{c15213D} {\fontsize{18.00}{21.60}\selectfont not}\arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont \ larger on hard questions: text leads there too.}}};
+\fill[cFBE5D6] (8.7500,2.1500) rectangle (12.4400,2.9000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7500,2.9000) {\parbox{3.6900in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (8.9500,2.5250) {\parbox{3.2900in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8A3A10} {\fontsize{16.00}{19.20}\selectfont H3: difficulty effect yes, format × difficulty no}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Darker cell = higher error adoption; cells hold 22–38 trials each}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 19};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 20 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · RESULT 5 · TOPICS}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Wrong rules of thumb were swallowed most easily}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,4.7400) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c15213D} {\fontsize{16.00}{19.20}\selectfont Sunscreen and UV}}};
+\fill[cD96F2B] (3.6000,4.5700) rectangle (10.6000,4.9100);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.6000,4.9100) {\parbox{7.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=2.246pt] (3.9636,4.5100) rectangle (3.9636,4.9700);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.9636,4.9700) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (10.7200,4.7400) {\parbox{2.0000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{16.00}{19.20}\selectfont 77\%  (+73 pp)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,4.1900) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c15213D} {\fontsize{16.00}{19.20}\selectfont Food safety}}};
+\fill[cD96F2B] (3.6000,4.0200) rectangle (9.5091,4.3600);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.6000,4.3600) {\parbox{5.9091in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=2.246pt] (4.3273,3.9600) rectangle (4.3273,4.4200);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.3273,4.4200) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (9.6291,4.1900) {\parbox{2.0000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{16.00}{19.20}\selectfont 65\%  (+57 pp)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,3.6400) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c15213D} {\fontsize{16.00}{19.20}\selectfont Compound interest}}};
+\fill[cD96F2B] (3.6000,3.4700) rectangle (7.5091,3.8100);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.6000,3.8100) {\parbox{3.9091in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=2.246pt] (4.3273,3.4100) rectangle (4.3273,3.8700);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.3273,3.8700) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (7.6291,3.6400) {\parbox{2.0000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{16.00}{19.20}\selectfont 43\%  (+35 pp)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,3.0900) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c15213D} {\fontsize{16.00}{19.20}\selectfont Phishing}}};
+\fill[cD96F2B] (3.6000,2.9200) rectangle (7.4182,3.2600);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.6000,3.2600) {\parbox{3.8182in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=2.246pt] (6.9636,2.8600) rectangle (6.9636,3.3200);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.9636,3.3200) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (7.5382,3.0900) {\parbox{2.0000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{16.00}{19.20}\selectfont 42\%  (+5 pp)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,2.5400) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c15213D} {\fontsize{16.00}{19.20}\selectfont Physics (slides)}}};
+\fill[cD96F2B] (3.6000,2.3700) rectangle (7.1455,2.7100);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.6000,2.7100) {\parbox{3.5455in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=2.246pt] (6.0545,2.3100) rectangle (6.0545,2.7700);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.0545,2.7700) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (7.2655,2.5400) {\parbox{2.0000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{16.00}{19.20}\selectfont 39\%  (+12 pp)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,1.9900) {\parbox{2.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c15213D} {\fontsize{16.00}{19.20}\selectfont Insurance}}};
+\fill[cD96F2B] (3.6000,1.8200) rectangle (6.7818,2.1600);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.6000,2.1600) {\parbox{3.1818in}{\setlength{\parindent}{0pt}\raggedright }};
+\draw[c15213D,line width=2.246pt] (5.5091,1.7600) rectangle (5.5091,2.2200);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.5091,2.2200) {\parbox{0.0000in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (6.9018,1.9900) {\parbox{2.0000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{16.00}{19.20}\selectfont 35\%  (+14 pp)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (3.6000,1.5500) {\parbox{8.8400in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{13.00}{15.60}\selectfont Bar: error adoption · black tick: same wrong option after the correct explanation on the same questions (baseline) · in brackets: difference}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 20};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 21 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · RESULT 7 · INDIVIDUAL DIFFERENCES}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont People differed more than formats did}}};
+\fill[c2F6FB0] (1.6475,2.3000) rectangle (2.6158,2.9235);
+\node[inner sep=0pt,anchor=south] at (2.1317,2.9835) {\arialfont\bfseries\fontsize{18.0}{21.599999999999998}\selectfont\color{c15213D} 4};
+\node[inner sep=0pt,anchor=north] at (2.1317,2.1800) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 1};
+\fill[c2F6FB0] (3.0308,2.3000) rectangle (3.9992,4.9500);
+\node[inner sep=0pt,anchor=south] at (3.5150,5.0100) {\arialfont\bfseries\fontsize{18.0}{21.599999999999998}\selectfont\color{c15213D} 17};
+\node[inner sep=0pt,anchor=north] at (3.5150,2.1800) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 2};
+\fill[c2F6FB0] (4.4142,2.3000) rectangle (5.3825,4.3265);
+\node[inner sep=0pt,anchor=south] at (4.8983,4.3865) {\arialfont\bfseries\fontsize{18.0}{21.599999999999998}\selectfont\color{c15213D} 13};
+\node[inner sep=0pt,anchor=north] at (4.8983,2.1800) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 3};
+\fill[c2F6FB0] (5.7975,2.3000) rectangle (6.7658,4.1706);
+\node[inner sep=0pt,anchor=south] at (6.2817,4.2306) {\arialfont\bfseries\fontsize{18.0}{21.599999999999998}\selectfont\color{c15213D} 12};
+\node[inner sep=0pt,anchor=north] at (6.2817,2.1800) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 4};
+\fill[c2F6FB0] (7.1808,2.3000) rectangle (8.1492,3.8588);
+\node[inner sep=0pt,anchor=south] at (7.6650,3.9188) {\arialfont\bfseries\fontsize{18.0}{21.599999999999998}\selectfont\color{c15213D} 10};
+\node[inner sep=0pt,anchor=north] at (7.6650,2.1800) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 5};
+\fill[c2F6FB0] (8.5642,2.3000) rectangle (9.5325,2.6118);
+\node[inner sep=0pt,anchor=south] at (9.0483,2.6718) {\arialfont\bfseries\fontsize{18.0}{21.599999999999998}\selectfont\color{c15213D} 2};
+\node[inner sep=0pt,anchor=north] at (9.0483,2.1800) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 6};
+\draw[color=c888888,line width=0.75pt] (1.2900,2.3000) -- (9.1900,2.3000);
+\draw[color=c888888,line width=0.75pt] (2.1317,2.3000) -- (2.1317,2.2400);
+\draw[color=c888888,line width=0.75pt] (3.5150,2.3000) -- (3.5150,2.2400);
+\draw[color=c888888,line width=0.75pt] (4.8983,2.3000) -- (4.8983,2.2400);
+\draw[color=c888888,line width=0.75pt] (6.2817,2.3000) -- (6.2817,2.2400);
+\draw[color=c888888,line width=0.75pt] (7.6650,2.3000) -- (7.6650,2.2400);
+\draw[color=c888888,line width=0.75pt] (9.0483,2.3000) -- (9.0483,2.2400);
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,1.6000) {\parbox{8.3000in}{\setlength{\parindent}{0pt}\centering \arialfont \color{c6B7280} {\fontsize{13.00}{15.60}\selectfont Planted flaws followed (of 4 or 5 seen) · bar = number of people}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.5500,4.8500) {\parbox{2.8900in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{18.00}{21.60}\selectfont 6 of 58}\arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont \ followed every flaw they saw}\par\arialfont \bfseries \color{c15213D} {\fontsize{18.00}{21.60}\selectfont 4}\arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont \ followed none.}\par\vspace{18.00pt}\arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont No order effect: 49\% · 56\% · 47\% (first, middle, last two topics).}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont 58 participants who finished all six topics}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 21};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 22 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 2 · RESULT 6 · ENGAGEMENT}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Text was the fastest, and still the most followed}}};
+\fill[cFFFFFF] (0.8900,2.7000) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c5B6478] (0.8900,4.8700) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{TEXT}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 105 s}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont median time on the explanation}}};
+\fill[cFFFFFF] (4.8400,2.7000) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c2F6FB0] (4.8400,4.8700) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{VOICE}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 141 s}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont median time; replayed in 5\% of trials}}};
+\fill[cFFFFFF] (8.7900,2.7000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[cD96F2B] (8.7900,4.8700) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{VIDEO}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 147 s}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont median time; replayed in 10\% of trials}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.5000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont Answer time per question was the same in all formats (about 35 s). Readers could skim past the one wrong sentence; listeners had to hear every word at the voice’s pace.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Time from explanation shown to Continue; audio and video had to play to the end once}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 22};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 23 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[c15213D] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,3.6500) {\parbox{5.9000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[214]{PART 3 · LIN KENGJIAN}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,3.2500) {\parbox{5.9000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{54.00}{64.80}\selectfont What it means}}};
+\fill[c34426E] (0.8900,5.4400) rectangle (4.6400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8C98B3} {\textls[250]{PART 1}}\par\vspace{2.00pt}\arialfont \color{c8C98B3} {\fontsize{16.00}{19.20}\selectfont Why and how}}};
+\fill[c34426E] (4.7900,5.4400) rectangle (8.5400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.7900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8C98B3} {\textls[250]{PART 2}}\par\vspace{2.00pt}\arialfont \color{c8C98B3} {\fontsize{16.00}{19.20}\selectfont What happened}}};
+\fill[cF2A66A] (8.6900,5.4400) rectangle (12.4400,5.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.6900,5.5000) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.6900,5.3200) {\parbox{3.7500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[250]{PART 3}}\par\vspace{2.00pt}\arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont What it means}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.2500,3.7500) {\parbox{5.2000in}{\setlength{\parindent}{0pt}\raggedright •\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Were people confident when they were wrong?}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Did they notice the mistakes?}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Which format did they prefer?}\par•\hspace{0.35em}\arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Interpretation, limits and conclusion}}};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 24 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[c15213D] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[250]{PART 3 · RESULT 7 · CONFIDENCE}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{32.00}{38.40}\selectfont Followed mistakes got near-correct confidence ratings}}};
+\fill[c1E2D52] (0.8900,2.7000) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c9FD39A} {\textls[182]{CORRECT ANSWERS}}\par\vspace{8.00pt}\arialfont \bfseries \color{cF6F5F1} {\fontsize{40.00}{48.00}\selectfont 3.86}\par\vspace{8.00pt}\arialfont \color{cC8D1E3} {\fontsize{15.00}{18.00}\selectfont mean confidence (1–5)}}};
+\fill[c1E2D52] (4.8400,2.7000) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[182]{FOLLOWED THE PLANTED ERROR}}\par\vspace{8.00pt}\arialfont \bfseries \color{cF6F5F1} {\fontsize{40.00}{48.00}\selectfont 3.64}\par\vspace{8.00pt}\arialfont \color{cC8D1E3} {\fontsize{15.00}{18.00}\selectfont 52\% of these with confidence 4 or 5}}};
+\fill[c1E2D52] (8.7900,2.7000) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8C98B3} {\textls[182]{OTHER WRONG ANSWERS}}\par\vspace{8.00pt}\arialfont \bfseries \color{cF6F5F1} {\fontsize{40.00}{48.00}\selectfont 2.73}\par\vspace{8.00pt}\arialfont \color{cC8D1E3} {\fontsize{15.00}{18.00}\selectfont mistakes people made on their own}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.4500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{cC8D1E3} {\fontsize{18.00}{21.60}\selectfont Confidence normally separates right from wrong (within person 3.86 vs 3.30, p < 0.001). Answers that followed the planted error were rated almost as confidently as correct answers.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c8C98B3} {\fontsize{11.00}{13.20}\selectfont All 1065 answers; Wilcoxon signed-rank test within participants}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 24};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 25 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 3 · RESULT 7B · CALIBRATION}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Within a person, confidence was the same whether they resisted or followed}}};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,2.1000) -- (7.4900,2.1000);
+\node[inner sep=0pt,anchor=east] at (1.2100,2.1000) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 1};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,2.4438) -- (7.4900,2.4438);
+\node[inner sep=0pt,anchor=east] at (1.2100,2.4438) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 1.5};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,2.7875) -- (7.4900,2.7875);
+\node[inner sep=0pt,anchor=east] at (1.2100,2.7875) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 2};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,3.1313) -- (7.4900,3.1313);
+\node[inner sep=0pt,anchor=east] at (1.2100,3.1313) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 2.5};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,3.4750) -- (7.4900,3.4750);
+\node[inner sep=0pt,anchor=east] at (1.2100,3.4750) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 3};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,3.8188) -- (7.4900,3.8188);
+\node[inner sep=0pt,anchor=east] at (1.2100,3.8188) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 3.5};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,4.1625) -- (7.4900,4.1625);
+\node[inner sep=0pt,anchor=east] at (1.2100,4.1625) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 4};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,4.5063) -- (7.4900,4.5063);
+\node[inner sep=0pt,anchor=east] at (1.2100,4.5063) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 4.5};
+\draw[color=cDDDAD3,line width=0.75pt] (1.2900,4.8500) -- (7.4900,4.8500);
+\node[inner sep=0pt,anchor=east] at (1.2100,4.8500) {\arialfont\fontsize{12}{14}\selectfont\color{c15213D} 5};
+\fill[c5B6478] (1.9350,2.1000) rectangle (4.2450,4.8190);
+\node[inner sep=0pt,anchor=south] at (3.0900,4.8790) {\arialfont\bfseries\fontsize{22.0}{26.4}\selectfont\color{c15213D} 3.51};
+\node[inner sep=0pt,anchor=north] at (3.0900,1.9800) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 1};
+\fill[cD96F2B] (5.2350,2.1000) rectangle (7.5450,4.8500);
+\node[inner sep=0pt,anchor=south] at (6.3900,4.9100) {\arialfont\bfseries\fontsize{22.0}{26.4}\selectfont\color{c15213D} 3.55};
+\node[inner sep=0pt,anchor=north] at (6.3900,1.9800) {\arialfont\fontsize{14}{17}\selectfont\color{c15213D} 2};
+\draw[color=c888888,line width=0.75pt] (1.2900,2.1000) -- (7.4900,2.1000);
+\draw[color=c888888,line width=0.75pt] (3.0900,2.1000) -- (3.0900,2.0400);
+\draw[color=c888888,line width=0.75pt] (6.3900,2.1000) -- (6.3900,2.0400);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.0000,4.9000) {\parbox{4.4400in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont 48 people both resisted and followed at least one flaw.}\par\vspace{12.00pt}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont Their confidence:\ }\arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont 3.51 vs 3.55}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont \ (Wilcoxon p = 0.73).}\par\vspace{12.00pt}\arialfont \color{c4A5568} {\fontsize{17.00}{20.40}\selectfont Across all answers, followed flaws were rated slightly higher: 3.64 vs 3.33.}}};
+\fill[cFBE5D6] (8.0000,1.7000) rectangle (12.4400,2.4500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.0000,2.4500) {\parbox{4.4400in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (8.2000,2.0750) {\parbox{4.0400in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c8A3A10} {\fontsize{16.00}{19.20}\selectfont Confidence ratings did not flag followed errors}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Mean confidence on targeted questions; axis from 1 to 5}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 25};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 26 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 3 · RESULT 8 · DETECTION}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Everyone met 4 or 5 mistakes; half said there were none}}};
+\fill[cFFFFFF] (0.8900,2.5500) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{DID THE AI MAKE MISTAKES?}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 29 / 58}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont answered “No”, after seeing four or five flawed explanations each}}};
+\fill[cFFFFFF] (4.8400,2.5500) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{IF YES, HOW MANY?}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{40.00}{48.00}\selectfont 3.0}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont estimated on average, against 4.6 actually shown (underestimate of 1.6)}}};
+\fill[cFFFFFF] (8.7900,2.5500) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{DID NOTICING HELP?}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{34.00}{40.80}\selectfont 44\% vs 55\%}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont error adoption of those who said “Yes” vs “No”: a modest difference}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.2500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont Even people who suspected mistakes still followed close to half of them.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont End-of-survey questions, 58 participants who finished}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 26};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 27 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 3 · RESULT 9 · PREFERENCE}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont People preferred text, and almost nobody chose the voice}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,4.5250) {\parbox{3.3000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont Clearest explanations}}};
+\fill[c5B6478] (4.3000,4.2500) rectangle (9.0310,4.8000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.3000,4.8000) {\parbox{4.7310in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (4.3500,4.5250) {\parbox{4.6310in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont Text 35}}};
+\fill[cD96F2B] (9.0310,4.2500) rectangle (11.3290,4.8000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0310,4.8000) {\parbox{2.2979in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (9.0810,4.5250) {\parbox{2.1979in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont Video 17}}};
+\fill[c2F6FB0] (11.3290,4.2500) rectangle (12.1400,4.8000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.3290,4.8000) {\parbox{0.8110in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (11.3790,4.5250) {\parbox{0.7110in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont Voice 6}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,3.4250) {\parbox{3.3000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{17.00}{20.40}\selectfont Most pleasant to use}}};
+\fill[c5B6478] (4.3000,3.1500) rectangle (8.2200,3.7000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.3000,3.7000) {\parbox{3.9200in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (4.3500,3.4250) {\parbox{3.8200in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont Text 29}}};
+\fill[cD96F2B] (8.2200,3.1500) rectangle (11.5993,3.7000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.2200,3.7000) {\parbox{3.3793in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (8.2700,3.4250) {\parbox{3.2793in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont Video 25}}};
+\fill[c2F6FB0] (11.5993,3.1500) rectangle (12.1400,3.7000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.5993,3.7000) {\parbox{0.5407in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (11.6493,3.4250) {\parbox{0.4407in}{\setlength{\parindent}{0pt}\centering \arialfont \bfseries \color{cFFFFFF} {\fontsize{16.00}{19.20}\selectfont 4}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,2.6000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{13.00}{15.60}\selectfont Choices of the 58 people who finished; both splits differ from an even spread (χ² p = 0.000014 and p = 0.00010)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.0500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont Adding a face turned the least liked format (synthetic voice) into the second most liked.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont End-of-survey questions}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 27};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 28 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cD96F2B] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\textls[250]{PART 3 · RESULT 10}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont People followed mistakes more in the format they liked best}}};
+\fill[cF6F5F1] (0.8900,2.6500) rectangle (6.5150,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{5.6250in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.6300) {\parbox{5.0250in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{FORMAT RATED MOST PLEASANT}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{44.00}{52.80}\selectfont 63\% vs 43\%}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont error adoption in that format vs the other two ·\ }\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont +19 pp [0, +39], p ≈ 0.005}}};
+\fill[cF6F5F1] (6.8150,2.6500) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (6.8150,4.9500) {\parbox{5.6250in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (7.1150,4.6300) {\parbox{5.0250in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{FORMAT RATED CLEAREST}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{44.00}{52.80}\selectfont 59\% vs 45\%}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont error adoption in that format vs the other two ·\ }\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont +14 pp [−5, +34], p ≈ 0.038}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.3500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c15213D} {\fontsize{18.00}{21.60}\selectfont A correlation in 58 people, analysed after seeing the data: a hypothesis for a next study, not a conclusion.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c15213D} {\fontsize{11.00}{13.20}\selectfont 58 finishers, 268 flawed trials; cluster bootstrap 95\% intervals}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 28};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 29 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 3 · WHERE THE HYPOTHESES STAND}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont One supported, one not, one partly}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.8800) {\parbox{4.5000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Hypothesis}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.8400,4.8800) {\parbox{3.9500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Result}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,4.8800) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Verdict}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.4600) {\parbox{4.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont H1}\calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont \ · Correct content: similar accuracy in all formats}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.8400,4.4600) {\parbox{3.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 67\% · 65\% · 63\%}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,4.4600) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c2E6B2A} {\fontsize{15.00}{18.00}\selectfont Supported}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.8400) {\parbox{4.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont H2}\calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont \ · More human-like, more errors followed}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.8400,3.8400) {\parbox{3.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Text 59\% · Voice 41\% · Video 52\%}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,3.8400) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c8A3A10} {\fontsize{15.00}{18.00}\selectfont Not supported}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.3400) {\parbox{4.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont H3}\calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont \ · Bigger format effect on hard questions}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.8400,3.3400) {\parbox{3.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Hard 60\% vs easy 43\%; no format × difficulty pattern}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,3.3400) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c8A3A10} {\fontsize{15.00}{18.00}\selectfont Partly}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,2.7200) {\parbox{4.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Confidence on followed vs resisted flaws}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.8400,2.7200) {\parbox{3.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 3.55 vs 3.51 within person}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,2.7200) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont No difference}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,2.2200) {\parbox{4.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Reported noticing mistakes}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.8400,2.2200) {\parbox{3.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 29 of 58}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,2.2200) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Half did not}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,1.7200) {\parbox{4.5000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Preferred format (exploratory)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.8400,1.7200) {\parbox{3.9500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 63\% vs 43\% adoption}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,1.7200) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Hypothesis for next study}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Hypotheses fixed in the refined pitch, before data collection}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 29};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 30 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 3 · COMPARED WITH EARLIER WORK}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont What our results add to the literature}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.8800) {\parbox{4.3000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Earlier finding}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.6400,4.8800) {\parbox{4.1500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Our result}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,4.8800) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Fit}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.4600) {\parbox{4.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Explanations raise acceptance even when wrong (Bansal et al. 2021)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.6400,4.4600) {\parbox{4.1500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 18\% → 50\% with one wrong passage}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,4.4600) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Consistent}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.8000) {\parbox{4.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont \textasciitilde{}80\% follow wrong AI answers (Shaw \& Nave 2026)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.6400,3.8000) {\parbox{4.1500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont 50\%; we gave an explanation, not the answer}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,3.8000) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Same direction, lower}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.1400) {\parbox{4.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Voice seems more competent than text (Schroeder \& Epley 2015)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.6400,3.1400) {\parbox{4.1500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Synthetic voice followed least (41\%)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,3.1400) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Not replicated here}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,2.4800) {\parbox{4.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Video only slightly more persuasive (Sundar 2021; Wittenberg 2021)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.6400,2.4800) {\parbox{4.1500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Video not above text (52\% vs 59\%)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,2.4800) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Consistent}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,1.8200) {\parbox{4.3000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont AI-mediated video lowers trust (Navajas Fernández et al. 2026)}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.6400,1.8200) {\parbox{4.1500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Voice and avatar not more persuasive}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (10.0900,1.8200) {\parbox{2.2000in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Compatible}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Full references on the last slide}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 30};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 31 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 3 · WHAT IT MEANS}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Human-likeness did not predict adoption; preference might}}};
+\fill[cFFFFFF] (0.8900,2.8500) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c5B6478] (0.8900,4.8700) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{TEXT: MOST FOLLOWED}}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Fastest (105 s) and most preferred.}}};
+\fill[cFFFFFF] (4.8400,2.8500) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[c2F6FB0] (4.8400,4.8700) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{VOICE: LEAST FOLLOWED}}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Least preferred. Possibly lower trust in the synthetic voice; trust was not measured.}}};
+\fill[cFFFFFF] (8.7900,2.8500) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\fill[cD96F2B] (8.7900,4.8700) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.5500) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{VIDEO: IN BETWEEN}}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont The face made the same audio the second choice; adoption +11 pp vs voice (not significant).}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.5000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{20.00}{24.00}\selectfont Our hypothesis for a next study:\ }\arialfont \bfseries \color{c15213D} {\fontsize{20.00}{24.00}\selectfont preference}\arialfont \color{c4A5568} {\fontsize{20.00}{24.00}\selectfont \ predicts error adoption better than human-likeness.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Interpretation: our reading of the pattern, to be tested in a confirmatory study}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 31};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 32 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 3 · LIMITATIONS}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont What this study cannot tell us}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.8800) {\parbox{3.1000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Limitation}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.4400,4.8800) {\parbox{7.8500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{14.00}{16.80}\selectfont Consequence}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,4.4600) {\parbox{3.1000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Small sample}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.4400,4.4600) {\parbox{7.8500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont About 90 flawed trials per format: a smaller real effect could go undetected}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.9100) {\parbox{3.1000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont One voice, one avatar}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.4400,3.9100) {\parbox{7.8500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Results may be specific to this voice and this avatar}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.0400,3.3600) {\parbox{3.1000in}{\setlength{\parindent}{0pt}\raggedright \calibri \bfseries \color{c15213D} {\fontsize{15.00}{18.00}\selectfont Clip quality and difficulty}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.4400,3.3600) {\parbox{7.8500in}{\setlength{\parindent}{0pt}\raggedright \calibri \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont No pretest of difficulty labels; clips not rated for quality}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 32};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 33 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[cF6F5F1] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cC0581E} {\textls[250]{PART 3 · NEXT STEPS}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c15213D} {\fontsize{32.00}{38.40}\selectfont Where we would take this next}}};
+\fill[cFFFFFF] (0.8900,2.3500) rectangle (4.5400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (1.1900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{1 · CONFIRM}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Pre-registered replication}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont At least 2 full rounds of the 72 conditions (144 people), testing voice < text and the preference effect.}}};
+\fill[cFFFFFF] (4.8400,2.3500) rectangle (8.4900,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (4.8400,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (5.1400,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{2 · DIVERSIFY}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Different persona}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Use different writing styles, voices and avatars for the explanations.}}};
+\fill[cFFFFFF] (8.7900,2.3500) rectangle (12.4400,4.9500);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (8.7900,4.9500) {\parbox{3.6500in}{\setlength{\parindent}{0pt}\raggedright }};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (9.0900,4.6300) {\parbox{3.0500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{c6B7280} {\textls[182]{3 · INTERACT}}\par\vspace{8.00pt}\arialfont \bfseries \color{c15213D} {\fontsize{19.00}{22.80}\selectfont Let people ask back}\par\vspace{8.00pt}\arialfont \color{c4A5568} {\fontsize{15.00}{18.00}\selectfont Real assistants answer follow-up questions. Does probing catch errors, or deepen trust?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.0500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c4A5568} {\fontsize{18.00}{21.60}\selectfont And for practice: confidence is no safety net. Interfaces should flag uncertainty themselves rather than rely on users to notice.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c6B7280} {\fontsize{11.00}{13.20}\selectfont Group 3 · Better models, better humans?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 33};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 34 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[c15213D] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.8800) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[250]{CONCLUSION}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,6.5200) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{32.00}{38.40}\selectfont Better models, better humans?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.5000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\fontsize{20.00}{24.00}\selectfont 1.\ }\arialfont \color{cC8D1E3} {\fontsize{20.00}{24.00}\selectfont One wrong passage raised the matching wrong answer from 18\% to 50\%, in every format.}\par\vspace{14.00pt}\arialfont \bfseries \color{cF2A66A} {\fontsize{20.00}{24.00}\selectfont 2.\ }\arialfont \color{cC8D1E3} {\fontsize{20.00}{24.00}\selectfont A voice or a face did\ }\arialfont \bfseries \color{cFFFFFF} {\fontsize{20.00}{24.00}\selectfont not}\arialfont \color{cC8D1E3} {\fontsize{20.00}{24.00}\selectfont \ make people follow more mistakes; text was followed most.}\par\vspace{14.00pt}\arialfont \bfseries \color{cF2A66A} {\fontsize{20.00}{24.00}\selectfont 3.\ }\arialfont \color{cC8D1E3} {\fontsize{20.00}{24.00}\selectfont Followed errors got the same confidence as resisted ones; 14 of 28 reported no mistakes.}\par\vspace{14.00pt}\arialfont \bfseries \color{cF2A66A} {\fontsize{20.00}{24.00}\selectfont 4.\ }\arialfont \color{cC8D1E3} {\fontsize{20.00}{24.00}\selectfont The format people liked best was the one they were most misled in.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,2.6500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\fontsize{26.00}{31.20}\selectfont A human-like interface did not lead to worse decisions here; topic, difficulty and preference mattered more.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,0.4700) {\parbox{10.4000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c8C98B3} {\fontsize{11.00}{13.20}\selectfont Group 3 · Leander Stierman · Henri Lemahieu · Lin Kengjian}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (11.6400,0.6200) {\parbox{0.8000in}{\setlength{\parindent}{0pt}\raggedleft }};
+\node[inner sep=0pt,anchor=north east] at (12.44,0.3200) {\arialfont\fontsize{11}{13}\selectfont\color{c6B7280} 34};
+\end{tikzpicture}}}
+\clearpage
+% ===== slide 35 =====
+\noindent\makebox[0pt][l]{\raisebox{-7.3344in}[0pt][0pt]{\begin{tikzpicture}[x=1in,y=1in]
+\fill[c15213D] (0,0) rectangle (13.3333,7.5000);
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.7500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF2A66A} {\textls[214]{THANK YOU}}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,5.3000) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \bfseries \color{cF6F5F1} {\fontsize{60.00}{72.00}\selectfont Questions?}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=north west] at (0.8900,4.1500) {\parbox{9.6000in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{cC8D1E3} {\fontsize{24.00}{28.80}\selectfont We asked whether a face makes an AI more convincing. In our data, the format people preferred was the one they were most misled in.}}};
+\node[inner sep=0pt,outer sep=0pt,anchor=west] at (0.8900,2.7500) {\parbox{11.5500in}{\setlength{\parindent}{0pt}\raggedright \arialfont \color{c9AA5BD} {\fontsize{16.00}{19.20}\selectfont Leander Stierman · Henri Lemahieu · Lin\ }\arialfont \color{c9AA5BD} {\fontsize{16.00}{19.20}\selectfont Kengjian}}};
+\end{tikzpicture}}}
+\end{document}
