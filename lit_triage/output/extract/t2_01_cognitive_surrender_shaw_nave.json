@@ -1,0 +1,20 @@
+{
+ "file": "t2_01_cognitive_surrender_shaw_nave.pdf",
+ "source": "beam:beam-contributor",
+ "chars": 57308,
+ "fields": {
+  "Modality": "Text",
+  "Anthropomorphism_level": "low",
+  "Content_accuracy": "mixed",
+  "Planted_error": "yes",
+  "Design": "three preregistered mixed-design experiments",
+  "N": "1372 (9593 trials)",
+  "DV_list": "accuracy; AI chat usage; follow/override behavior; confidence",
+  "H1_direction": "no-direction",
+  "H2_direction": "no-direction",
+  "H3_direction": "no-direction",
+  "Key_numbers": "+25/-15 percentage points accuracy (Study 1); Cohen's h = 0.81 (AI-Accurate vs. AI-Faulty); chat use 54.4% (accurate) and 52.8% (faulty); follow rates 92.7% (accurate) and 79.8% (faulty); accuracy 45.8% (Brain-Only), 71.0% (AI-Accurate), 31.5% (AI-Faulty); confidence +11.7 percentage points (77.0% vs. 65.3%)"
+ },
+ "non_empty": 11,
+ "total_fields": 11
+}

@@ -1,0 +1,180 @@
+{"id": 1, "arxiv_id": "2503.16114", "relevant": "yes", "direction": "no-direction", "reason": "Studies LLM interface and trust, not delivery modality.", "batch": 5, "model": "beam-contributor"}
+{"id": 2, "arxiv_id": "2303.00164", "relevant": "yes", "direction": "no-direction", "reason": "Voice assistant failures and trust, no modality comparison.", "batch": 5, "model": "beam-contributor"}
+{"id": 3, "arxiv_id": "2108.01923", "relevant": "yes", "direction": "no-direction", "reason": "Survey links trust and anthropomorphism in voice assistants.", "batch": 5, "model": "beam-contributor"}
+{"id": 4, "arxiv_id": "2202.01077", "relevant": "yes", "direction": "no-direction", "reason": "Compares agent anthropomorphism and trust, not text/voice/face.", "batch": 5, "model": "beam-contributor"}
+{"id": 5, "arxiv_id": "2302.08064", "relevant": "yes", "direction": "no-direction", "reason": "Wait time and anthropomorphism affect trust and reliance.", "batch": 5, "model": "beam-contributor"}
+{"id": 6, "arxiv_id": "2208.14637", "relevant": "yes", "direction": "no-direction", "reason": "Industrial robot anthropomorphism trust study; abstract lacks directional result.", "batch": 5, "model": "beam-contributor"}
+{"id": 7, "arxiv_id": "2611.21379", "relevant": "yes", "direction": "no-direction", "reason": "Voice design and confirmation bias; no outcome reported in abstract.", "batch": 5, "model": "beam-contributor"}
+{"id": 8, "arxiv_id": "2602.13625", "relevant": "yes", "direction": "for", "reason": "Anthropomorphism reduces risk perception by increasing trust.", "batch": 5, "model": "beam-contributor"}
+{"id": 9, "arxiv_id": "2404.16047", "relevant": "yes", "direction": "against", "reason": "Anthropomorphized descriptions did not increase trust.", "batch": 5, "model": "beam-contributor"}
+{"id": 10, "arxiv_id": "2405.06079", "relevant": "yes", "direction": "for", "reason": "Speech plus text increased anthropomorphism and trust.", "batch": 5, "model": "beam-contributor"}
+{"id": 11, "arxiv_id": "2211.10045", "relevant": "yes", "direction": "no-direction", "reason": "Trust repair study; no clear modality effect.", "batch": 10, "model": "beam-contributor"}
+{"id": 12, "arxiv_id": "2401.04543", "relevant": "yes", "direction": "no-direction", "reason": "Voice assistant trust factors; no modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 13, "arxiv_id": "2510.15531", "relevant": "yes", "direction": "no-direction", "reason": "Avatar feasibility; no directional modality evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 14, "arxiv_id": "2511.13458", "relevant": "yes", "direction": "no-direction", "reason": "Workshop on VLM trust; no experiment.", "batch": 10, "model": "beam-contributor"}
+{"id": 15, "arxiv_id": "2604.15316", "relevant": "yes", "direction": "for", "reason": "Anthropomorphic traits increase trust in LLMs.", "batch": 10, "model": "beam-contributor"}
+{"id": 16, "arxiv_id": "2612.10045", "relevant": "yes", "direction": "for", "reason": "Higher anthropomorphism increases trust despite overclaims.", "batch": 10, "model": "beam-contributor"}
+{"id": 17, "arxiv_id": "2608.23345", "relevant": "no", "direction": "auxiliary", "reason": "VTON usability; no AI trust or reliance.", "batch": 10, "model": "beam-contributor"}
+{"id": 18, "arxiv_id": "2512.17898", "relevant": "yes", "direction": "no-direction", "reason": "Cross-cultural divergent trust outcomes.", "batch": 10, "model": "beam-contributor"}
+{"id": 19, "arxiv_id": "2409.18941", "relevant": "yes", "direction": "for", "reason": "Voice tone increases assistant trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 20, "arxiv_id": "2611.28017", "relevant": "yes", "direction": "no-direction", "reason": "Modality disclosure affects reliance; not delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 21, "arxiv_id": "2411.09066", "relevant": "yes", "direction": "auxiliary", "reason": "Avatar QoE framework measures trust; background, no delivery comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 22, "arxiv_id": "2603.18868", "relevant": "yes", "direction": "against", "reason": "AI-mediated video and avatars reduced trust and judgment confidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 23, "arxiv_id": "2507.04667", "relevant": "no", "direction": "auxiliary", "reason": "Technical audio-visual localization benchmark; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 24, "arxiv_id": "2211.12900", "relevant": "yes", "direction": "no-direction", "reason": "Voice-assistant survey on explanations and trust; no modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 25, "arxiv_id": "2407.04258", "relevant": "no", "direction": "auxiliary", "reason": "Technical video summarization method; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 26, "arxiv_id": "2408.13970", "relevant": "yes", "direction": "no-direction", "reason": "Voice anonymization affects trust and empathy; no AI content or modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 27, "arxiv_id": "2611.37452", "relevant": "no", "direction": "auxiliary", "reason": "Technical temporal grounding benchmark; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 28, "arxiv_id": "2609.09713", "relevant": "yes", "direction": "no-direction", "reason": "Capability cues and trust in embedded assistant; no delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 29, "arxiv_id": "2604.14888", "relevant": "no", "direction": "auxiliary", "reason": "Model-level modality reliance analysis; no human participants.", "batch": 10, "model": "beam-contributor"}
+{"id": 30, "arxiv_id": "2601.06172", "relevant": "yes", "direction": "auxiliary", "reason": "Synthesis on anthropomorphic AI tutors; background framework.", "batch": 10, "model": "beam-contributor"}
+{"id": 31, "arxiv_id": "2512.07357", "relevant": "no", "direction": "auxiliary", "reason": "Avatar size and usability study; no trust, reliance, or error outcome.", "batch": 10, "model": "beam-contributor"}
+{"id": 32, "arxiv_id": "2507.17029", "relevant": "no", "direction": "auxiliary", "reason": "Technical avatar reconstruction method; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 33, "arxiv_id": "2507.06060", "relevant": "no", "direction": "auxiliary", "reason": "Technical lip-synthesis method; no human factors evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 34, "arxiv_id": "2602.07179", "relevant": "yes", "direction": "no-direction", "reason": "Framework compares voice and text explainability; no reported directional human evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 35, "arxiv_id": "2611.26972", "relevant": "no", "direction": "auxiliary", "reason": "Model-level modal polarization benchmark; not human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 36, "arxiv_id": "2003.02986", "relevant": "no", "direction": "auxiliary", "reason": "Voice assistant search challenges; no trust, reliance, or error detection.", "batch": 10, "model": "beam-contributor"}
+{"id": 37, "arxiv_id": "2609.21799", "relevant": "no", "direction": "auxiliary", "reason": "VR input-avatar congruency study; not AI delivery or trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 38, "arxiv_id": "2608.00076", "relevant": "no", "direction": "auxiliary", "reason": "Technical modality attribution method; no human study.", "batch": 10, "model": "beam-contributor"}
+{"id": 39, "arxiv_id": "2606.12805", "relevant": "yes", "direction": "for", "reason": "Voice agent accents shape teacher trust and collaboration dynamics.", "batch": 10, "model": "beam-contributor"}
+{"id": 40, "arxiv_id": "2504.14432", "relevant": "no", "direction": "auxiliary", "reason": "Technical video understanding model; no human factors evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 41, "arxiv_id": "2508.17573", "relevant": "no", "direction": "auxiliary", "reason": "Conceptual framework on LLM anthropomorphism design, no interaction experiment.", "batch": 10, "model": "beam-contributor"}
+{"id": 42, "arxiv_id": "2605.16578", "relevant": "yes", "direction": "for", "reason": "Voice cloning increases perceived human-likeness and trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 43, "arxiv_id": "2506.09160", "relevant": "yes", "direction": "no-direction", "reason": "Theoretical ambiguity about human-like versus system-like trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 44, "arxiv_id": "2509.04356", "relevant": "no", "direction": "auxiliary", "reason": "Toolkit paper with small avatar interaction study, no trust outcomes.", "batch": 10, "model": "beam-contributor"}
+{"id": 45, "arxiv_id": "2607.22377", "relevant": "yes", "direction": "no-direction", "reason": "Voice-first accessible learning companion, no modality comparison or trust outcomes.", "batch": 10, "model": "beam-contributor"}
+{"id": 46, "arxiv_id": "2604.00187", "relevant": "yes", "direction": "no-direction", "reason": "Analyzes trust and modality needs for blind and low-vision XAI.", "batch": 10, "model": "beam-contributor"}
+{"id": 47, "arxiv_id": "1911.13248", "relevant": "no", "direction": "auxiliary", "reason": "Human rating bias in video interview assessments, not AI delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 48, "arxiv_id": "2206.15430", "relevant": "yes", "direction": "no-direction", "reason": "Studies performance versus moral trust violations in HRI.", "batch": 10, "model": "beam-contributor"}
+{"id": 49, "arxiv_id": "2604.06187", "relevant": "yes", "direction": "for", "reason": "Avatar appearance cues shape trust and fairness perceptions.", "batch": 10, "model": "beam-contributor"}
+{"id": 50, "arxiv_id": "2606.30942", "relevant": "yes", "direction": "no-direction", "reason": "Observational correlates of anthropomorphism, age, gender, and trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 51, "arxiv_id": "2307.02924", "relevant": "yes", "direction": "against", "reason": "Emotional robot reduced trust and cooperation versus neutral robot.", "batch": 10, "model": "beam-contributor"}
+{"id": 52, "arxiv_id": "2511.16769", "relevant": "yes", "direction": "auxiliary", "reason": "Compares AI and voice assistants as guides; not delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 53, "arxiv_id": "2307.15220", "relevant": "no", "direction": "auxiliary", "reason": "Surgical video representation learning; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 54, "arxiv_id": "2203.12687", "relevant": "yes", "direction": "auxiliary", "reason": "Trust predicts voice-assistant acceptance; no modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 55, "arxiv_id": "2112.13144", "relevant": "no", "direction": "auxiliary", "reason": "Security survey of voice systems; not trust or reliance.", "batch": 10, "model": "beam-contributor"}
+{"id": 56, "arxiv_id": "2509.12831", "relevant": "no", "direction": "auxiliary", "reason": "Voice cloning and lip-sync pipeline; no user study.", "batch": 10, "model": "beam-contributor"}
+{"id": 57, "arxiv_id": "2401.13970", "relevant": "no", "direction": "auxiliary", "reason": "Workshop call on CUI trust; no empirical study.", "batch": 10, "model": "beam-contributor"}
+{"id": 58, "arxiv_id": "2305.09800", "relevant": "yes", "direction": "for", "reason": "Anthropomorphism can increase overreliance on dialogue systems.", "batch": 10, "model": "beam-contributor"}
+{"id": 59, "arxiv_id": "2012.10210", "relevant": "no", "direction": "auxiliary", "reason": "Dataset modality bias; not human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 60, "arxiv_id": "2003.02976", "relevant": "no", "direction": "auxiliary", "reason": "Workplace employee voice; not AI delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 61, "arxiv_id": "2605.05611", "relevant": "no", "direction": "auxiliary", "reason": "Technical voice-cloning model; no human-factors study.", "batch": 10, "model": "beam-contributor"}
+{"id": 62, "arxiv_id": "2410.11682", "relevant": "no", "direction": "auxiliary", "reason": "Avatar rendering method; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 63, "arxiv_id": "2606.13035", "relevant": "no", "direction": "auxiliary", "reason": "Video generation infrastructure; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 64, "arxiv_id": "2401.13689", "relevant": "yes", "direction": "for", "reason": "Argues anthropomorphism increases trust in high-stakes AI.", "batch": 10, "model": "beam-contributor"}
+{"id": 65, "arxiv_id": "2507.15269", "relevant": "no", "direction": "auxiliary", "reason": "Video compression method; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 66, "arxiv_id": "2501.03441", "relevant": "yes", "direction": "for", "reason": "Spoken AAE chatbot outperforms text; supports voice delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 67, "arxiv_id": "2602.03098", "relevant": "no", "direction": "auxiliary", "reason": "Modality expansion method; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 68, "arxiv_id": "1909.05160", "relevant": "yes", "direction": "no-direction", "reason": "Studies trust and anthropomorphism; no reported direction.", "batch": 10, "model": "beam-contributor"}
+{"id": 69, "arxiv_id": "2406.09037", "relevant": "yes", "direction": "auxiliary", "reason": "Systematic review of CAI trust perceptions; background.", "batch": 10, "model": "beam-contributor"}
+{"id": 70, "arxiv_id": "2608.21220", "relevant": "yes", "direction": "no-direction", "reason": "Trust formation study; no reported directional result.", "batch": 10, "model": "beam-contributor"}
+{"id": 71, "arxiv_id": "2604.12518", "relevant": "no", "direction": "auxiliary", "reason": "Multimodal sentiment model, no human-AI interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 72, "arxiv_id": "2603.11303", "relevant": "yes", "direction": "no-direction", "reason": "Voice chatbot usability study, no modality comparison or error outcome.", "batch": 10, "model": "beam-contributor"}
+{"id": 73, "arxiv_id": "2310.06546", "relevant": "no", "direction": "auxiliary", "reason": "Voice conversion technical paper, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 74, "arxiv_id": "2608.17205", "relevant": "no", "direction": "auxiliary", "reason": "Model reliance benchmark, not human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 75, "arxiv_id": "2605.13574", "relevant": "yes", "direction": "no-direction", "reason": "Anthropomorphism and self-disclosure associations, no delivery comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 76, "arxiv_id": "2609.31967", "relevant": "no", "direction": "auxiliary", "reason": "Voice agent benchmark, no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 77, "arxiv_id": "2501.12431", "relevant": "no", "direction": "auxiliary", "reason": "Fake news detection model, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 78, "arxiv_id": "2310.04794", "relevant": "yes", "direction": "no-direction", "reason": "Drone trust testing under deviation, no delivery modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 79, "arxiv_id": "2507.00907", "relevant": "no", "direction": "auxiliary", "reason": "Conceptual security article, not empirical human-AI study.", "batch": 10, "model": "beam-contributor"}
+{"id": 80, "arxiv_id": "2502.15367", "relevant": "yes", "direction": "no-direction", "reason": "Voice assistant emotion interaction, no modality or error outcome.", "batch": 10, "model": "beam-contributor"}
+{"id": 81, "arxiv_id": "2604.13067", "relevant": "yes", "direction": "no-direction", "reason": "Studies voice bias in human-AI speech interaction without modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 82, "arxiv_id": "2506.07363", "relevant": "no", "direction": "auxiliary", "reason": "White paper on deepfakes and digital trust, not human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 83, "arxiv_id": "2409.17596", "relevant": "no", "direction": "auxiliary", "reason": "Live video streaming quality-of-experience study, unrelated to AI trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 84, "arxiv_id": "2608.03475", "relevant": "no", "direction": "auxiliary", "reason": "Model-level multimodal intent recognition, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 85, "arxiv_id": "2506.16677", "relevant": "yes", "direction": "no-direction", "reason": "Predicts trust in human-robot collaboration without delivery modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 86, "arxiv_id": "2509.10749", "relevant": "yes", "direction": "no-direction", "reason": "Measures trust via virtual observation of cyber-physical systems.", "batch": 10, "model": "beam-contributor"}
+{"id": 87, "arxiv_id": "2602.02060", "relevant": "no", "direction": "auxiliary", "reason": "Parameter-efficient model adaptation, no human factors evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 88, "arxiv_id": "2609.36798", "relevant": "no", "direction": "auxiliary", "reason": "Diagnoses cross-modal shortcuts in omni-modal LLMs, not humans.", "batch": 10, "model": "beam-contributor"}
+{"id": 89, "arxiv_id": "2408.08438", "relevant": "yes", "direction": "for", "reason": "Speech, text, and visualizations differently affect decisions, confidence, and trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 90, "arxiv_id": "2112.04095", "relevant": "yes", "direction": "no-direction", "reason": "Examines dynamic trust in automated driving without delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 91, "arxiv_id": "2509.23499", "relevant": "no", "direction": "auxiliary", "reason": "Benchmark modality-dependency study; no human-AI interaction or trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 92, "arxiv_id": "2505.05318", "relevant": "yes", "direction": "auxiliary", "reason": "Survey maps VLM trust; background, no directional evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 93, "arxiv_id": "2605.10815", "relevant": "no", "direction": "auxiliary", "reason": "Internal AVLLM cross-modal probing; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 94, "arxiv_id": "2608.05131", "relevant": "no", "direction": "auxiliary", "reason": "Model self-distillation training; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 95, "arxiv_id": "2512.06040", "relevant": "no", "direction": "auxiliary", "reason": "Deepfake detection for voice auth; no human trust study.", "batch": 10, "model": "beam-contributor"}
+{"id": 96, "arxiv_id": "2606.00959", "relevant": "no", "direction": "auxiliary", "reason": "Model modality interaction analysis; no human participants.", "batch": 10, "model": "beam-contributor"}
+{"id": 97, "arxiv_id": "2505.23397", "relevant": "yes", "direction": "auxiliary", "reason": "SOC human-AI trust framework; background, no empirical direction.", "batch": 10, "model": "beam-contributor"}
+{"id": 98, "arxiv_id": "2608.21177", "relevant": "yes", "direction": "no-direction", "reason": "Explores trust across search agents/interfaces; no clear direction.", "batch": 10, "model": "beam-contributor"}
+{"id": 99, "arxiv_id": "2611.11907", "relevant": "no", "direction": "auxiliary", "reason": "Model emotion reasoning modality imbalance; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 100, "arxiv_id": "2303.09711", "relevant": "yes", "direction": "no-direction", "reason": "Trust across automated mobility platforms; no clear direction.", "batch": 10, "model": "beam-contributor"}
+{"id": 101, "arxiv_id": "2303.14309", "relevant": "no", "direction": "auxiliary", "reason": "Studies misinformation on video platforms, not AI delivery or trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 102, "arxiv_id": "2504.04508", "relevant": "yes", "direction": "no-direction", "reason": "Examines AV errors and trust, but no delivery modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 103, "arxiv_id": "2411.15457", "relevant": "no", "direction": "auxiliary", "reason": "Deepfake dataset paper, not human-AI interaction or delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 104, "arxiv_id": "2409.02261", "relevant": "no", "direction": "auxiliary", "reason": "Medical video diagnosis, unrelated to AI delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 105, "arxiv_id": "2501.09645", "relevant": "yes", "direction": "no-direction", "reason": "Voice assistant memory and privacy trust, no delivery or error comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 106, "arxiv_id": "2309.14485", "relevant": "yes", "direction": "no-direction", "reason": "Explainable voice NLU and trust, no modality or faulty content test.", "batch": 10, "model": "beam-contributor"}
+{"id": 107, "arxiv_id": "2212.14546", "relevant": "no", "direction": "auxiliary", "reason": "Video-language pretraining, not human interaction or trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 108, "arxiv_id": "2405.13758", "relevant": "no", "direction": "auxiliary", "reason": "Algorithmic trust metric, not human-AI interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 109, "arxiv_id": "2604.06235", "relevant": "yes", "direction": "no-direction", "reason": "Youth privacy and trust with voice assistants, no delivery comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 110, "arxiv_id": "2512.04309", "relevant": "no", "direction": "auxiliary", "reason": "Image captioning training method, unrelated to human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 111, "arxiv_id": "2305.14381", "relevant": "no", "direction": "auxiliary", "reason": "Technical multimodal representation learning; no human AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 112, "arxiv_id": "2605.26136", "relevant": "no", "direction": "auxiliary", "reason": "Deepfake perception study; not AI delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 113, "arxiv_id": "2505.14853", "relevant": "no", "direction": "auxiliary", "reason": "Civic data infrastructure; not AI delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 114, "arxiv_id": "2605.28064", "relevant": "no", "direction": "auxiliary", "reason": "Synthetic speech detection; not AI delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 115, "arxiv_id": "2205.01232", "relevant": "no", "direction": "auxiliary", "reason": "XAI trust method; no human-subject modality evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 116, "arxiv_id": "2504.13131", "relevant": "no", "direction": "auxiliary", "reason": "Video quality challenge; unrelated to AI delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 117, "arxiv_id": "2508.01906", "relevant": "yes", "direction": "no-direction", "reason": "Trust and dependence in AI detection; no modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 118, "arxiv_id": "2111.13310", "relevant": "yes", "direction": "no-direction", "reason": "Voice chatbot trust study; no modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 119, "arxiv_id": "2505.17002", "relevant": "no", "direction": "auxiliary", "reason": "Face-voice association method; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 120, "arxiv_id": "2603.03192", "relevant": "no", "direction": "auxiliary", "reason": "LLM hallucination mitigation; no human subjects.", "batch": 10, "model": "beam-contributor"}
+{"id": 121, "arxiv_id": "2609.23267", "relevant": "no", "direction": "auxiliary", "reason": "Algorithmic entity alignment, no human interaction", "batch": 10, "model": "beam-contributor"}
+{"id": 122, "arxiv_id": "2504.02792", "relevant": "no", "direction": "auxiliary", "reason": "Robotics world model, no human factors", "batch": 10, "model": "beam-contributor"}
+{"id": 123, "arxiv_id": "2012.00822", "relevant": "yes", "direction": "no-direction", "reason": "Human-robot trust and efficiency, no modality comparison", "batch": 10, "model": "beam-contributor"}
+{"id": 124, "arxiv_id": "2406.09455", "relevant": "no", "direction": "auxiliary", "reason": "World model generation, no human interaction", "batch": 10, "model": "beam-contributor"}
+{"id": 125, "arxiv_id": "2505.23745", "relevant": "no", "direction": "auxiliary", "reason": "Model prediction trust, not human trust", "batch": 10, "model": "beam-contributor"}
+{"id": 126, "arxiv_id": "2503.12447", "relevant": "no", "direction": "auxiliary", "reason": "Video causality modeling, no human factors", "batch": 10, "model": "beam-contributor"}
+{"id": 127, "arxiv_id": "2511.18919", "relevant": "no", "direction": "auxiliary", "reason": "Visual generation optimization, no human interaction", "batch": 10, "model": "beam-contributor"}
+{"id": 128, "arxiv_id": "2609.16417", "relevant": "yes", "direction": "no-direction", "reason": "Voice assistant interaction, no modality or error comparison", "batch": 10, "model": "beam-contributor"}
+{"id": 129, "arxiv_id": "2505.19498", "relevant": "no", "direction": "auxiliary", "reason": "LVLM hallucination reduction, no human interaction", "batch": 10, "model": "beam-contributor"}
+{"id": 130, "arxiv_id": "2604.04951", "relevant": "yes", "direction": "for", "reason": "Human-like synthetic media increases trust and compliance", "batch": 10, "model": "beam-contributor"}
+{"id": 131, "arxiv_id": "2107.10249", "relevant": "yes", "direction": "for", "reason": "Compares visual/auditory AV modalities; multimodal preferred and trusted.", "batch": 10, "model": "beam-contributor"}
+{"id": 132, "arxiv_id": "2602.04104", "relevant": "no", "direction": "auxiliary", "reason": "Accessibility-focused multimodal agent; no modality/trust/reliance comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 133, "arxiv_id": "2607.11706", "relevant": "no", "direction": "auxiliary", "reason": "Spoofing detector benchmark; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 134, "arxiv_id": "2405.07458", "relevant": "yes", "direction": "for", "reason": "Human metaphor preferred in VUIs; trust and perception effects.", "batch": 10, "model": "beam-contributor"}
+{"id": 135, "arxiv_id": "2609.37156", "relevant": "no", "direction": "auxiliary", "reason": "Agent world-model trust; not human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 136, "arxiv_id": "2604.03451", "relevant": "yes", "direction": "for", "reason": "Compares robot signaling modalities; affects accuracy, confidence, trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 137, "arxiv_id": "2501.13919", "relevant": "no", "direction": "auxiliary", "reason": "Model training method; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 138, "arxiv_id": "2602.04804", "relevant": "no", "direction": "auxiliary", "reason": "Token compression; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 139, "arxiv_id": "2403.06070", "relevant": "no", "direction": "auxiliary", "reason": "Automated reframing; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 140, "arxiv_id": "2609.40087", "relevant": "no", "direction": "auxiliary", "reason": "Voice conversion model; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 141, "arxiv_id": "2509.16648", "relevant": "no", "direction": "auxiliary", "reason": "Technical uncertainty quantification for MLLMs, no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 142, "arxiv_id": "2508.16201", "relevant": "no", "direction": "auxiliary", "reason": "Speculative decoding optimization for video LLMs, no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 143, "arxiv_id": "2610.19728", "relevant": "no", "direction": "auxiliary", "reason": "Technical hallucination mitigation method, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 144, "arxiv_id": "2602.12083", "relevant": "no", "direction": "auxiliary", "reason": "Multi-agent debugging tutorial, not human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 145, "arxiv_id": "2601.04399", "relevant": "yes", "direction": "no-direction", "reason": "Voice assistant privacy and trust study, no modality comparison or H outcome.", "batch": 10, "model": "beam-contributor"}
+{"id": 146, "arxiv_id": "2512.09616", "relevant": "no", "direction": "auxiliary", "reason": "Video reasoning efficiency framework, no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 147, "arxiv_id": "2207.07496", "relevant": "yes", "direction": "no-direction", "reason": "Automated driving explanations and modality affect trust, results unspecified.", "batch": 10, "model": "beam-contributor"}
+{"id": 148, "arxiv_id": "2603.21872", "relevant": "no", "direction": "auxiliary", "reason": "Reinforcement learning for video generation, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 149, "arxiv_id": "2503.19564", "relevant": "no", "direction": "auxiliary", "reason": "Federated multimodal learning framework, no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 150, "arxiv_id": "2603.27117", "relevant": "yes", "direction": "no-direction", "reason": "Youth voice assistant privacy behavior, no modality comparison or H outcome.", "batch": 10, "model": "beam-contributor"}
+{"id": 151, "arxiv_id": "2309.01327", "relevant": "no", "direction": "auxiliary", "reason": "Model grounding study, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 152, "arxiv_id": "2506.10516", "relevant": "no", "direction": "auxiliary", "reason": "Streaming video reasoning benchmark, no human study.", "batch": 10, "model": "beam-contributor"}
+{"id": 153, "arxiv_id": "2508.05097", "relevant": "no", "direction": "auxiliary", "reason": "Multimodal fact verification system, no human study.", "batch": 10, "model": "beam-contributor"}
+{"id": 154, "arxiv_id": "2210.14153", "relevant": "no", "direction": "auxiliary", "reason": "Deepfake detection method, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 155, "arxiv_id": "2602.04279", "relevant": "no", "direction": "auxiliary", "reason": "ECG MLLM reliability, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 156, "arxiv_id": "2601.04778", "relevant": "no", "direction": "auxiliary", "reason": "Counterfactual video generation, model-side mitigation.", "batch": 10, "model": "beam-contributor"}
+{"id": 157, "arxiv_id": "2611.30106", "relevant": "no", "direction": "auxiliary", "reason": "Acoustic watermark defense, no human study.", "batch": 10, "model": "beam-contributor"}
+{"id": 158, "arxiv_id": "2506.20103", "relevant": "no", "direction": "auxiliary", "reason": "Artifact localization benchmark, no human study.", "batch": 10, "model": "beam-contributor"}
+{"id": 159, "arxiv_id": "2602.07754", "relevant": "yes", "direction": "no-direction", "reason": "Human-AI grading trust study; no delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 160, "arxiv_id": "2512.24271", "relevant": "no", "direction": "auxiliary", "reason": "MLLM hallucination mitigation, model-side only.", "batch": 10, "model": "beam-contributor"}
+{"id": 161, "arxiv_id": "2608.30125", "relevant": "no", "direction": "auxiliary", "reason": "Video-to-music generation; no human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 162, "arxiv_id": "2601.10386", "relevant": "no", "direction": "auxiliary", "reason": "Medical survival prediction; no human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 163, "arxiv_id": "2508.18734", "relevant": "no", "direction": "auxiliary", "reason": "Audio-visual speech recognition; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 164, "arxiv_id": "2512.04532", "relevant": "no", "direction": "auxiliary", "reason": "Video LLM physics; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 165, "arxiv_id": "2608.10949", "relevant": "no", "direction": "auxiliary", "reason": "Streaming video understanding; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 166, "arxiv_id": "2512.15692", "relevant": "no", "direction": "auxiliary", "reason": "Robot control model; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 167, "arxiv_id": "2401.04206", "relevant": "yes", "direction": "no-direction", "reason": "Modality and trust study; abstract lacks directional results.", "batch": 10, "model": "beam-contributor"}
+{"id": 168, "arxiv_id": "2504.12180", "relevant": "no", "direction": "auxiliary", "reason": "Model prompt stability; no human participants.", "batch": 10, "model": "beam-contributor"}
+{"id": 169, "arxiv_id": "2509.08108", "relevant": "yes", "direction": "no-direction", "reason": "Creator-AI trust study; no H1-H3 direction.", "batch": 10, "model": "beam-contributor"}
+{"id": 170, "arxiv_id": "2612.03202", "relevant": "no", "direction": "auxiliary", "reason": "Video benchmark; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 171, "arxiv_id": "2507.20994", "relevant": "no", "direction": "auxiliary", "reason": "Model safety tensors, not human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 172, "arxiv_id": "2605.16223", "relevant": "no", "direction": "auxiliary", "reason": "Automated video evaluation metrics, no human factors study.", "batch": 10, "model": "beam-contributor"}
+{"id": 173, "arxiv_id": "2512.24679", "relevant": "no", "direction": "auxiliary", "reason": "Machine fault diagnosis, unrelated to human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 174, "arxiv_id": "2605.19798", "relevant": "no", "direction": "auxiliary", "reason": "Generates agent behaviors; no human interaction experiment.", "batch": 10, "model": "beam-contributor"}
+{"id": 175, "arxiv_id": "2206.03429", "relevant": "no", "direction": "auxiliary", "reason": "Video generation method, no human factors evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 176, "arxiv_id": "2509.05962", "relevant": "yes", "direction": "no-direction", "reason": "User study evaluates AI-generated educational videos and trust; no modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 177, "arxiv_id": "2511.00370", "relevant": "no", "direction": "auxiliary", "reason": "Video retrieval system, not human trust or reliance.", "batch": 10, "model": "beam-contributor"}
+{"id": 178, "arxiv_id": "2602.19491", "relevant": "no", "direction": "auxiliary", "reason": "Robotics platform description, no empirical human study.", "batch": 10, "model": "beam-contributor"}
+{"id": 179, "arxiv_id": "2312.12490", "relevant": "no", "direction": "auxiliary", "reason": "Video diffusion training with feedback, not delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 180, "arxiv_id": "2510.02283", "relevant": "no", "direction": "auxiliary", "reason": "Long video generation method, no human factors.", "batch": 10, "model": "beam-contributor"}

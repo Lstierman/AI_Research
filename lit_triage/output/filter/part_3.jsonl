@@ -1,0 +1,179 @@
+{"id": 360, "arxiv_id": "2509.15826", "relevant": "yes", "direction": "no-direction", "reason": "Field study compares chatbot perceptions; no delivery-modality or error evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 361, "arxiv_id": "2610.02695", "relevant": "no", "direction": "auxiliary", "reason": "Model calibration method; no human interaction or delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 362, "arxiv_id": "2508.09288", "relevant": "no", "direction": "auxiliary", "reason": "Security architecture for LLMs; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 363, "arxiv_id": "2507.10124", "relevant": "no", "direction": "auxiliary", "reason": "LLM debiasing prompt; not human delivery or error detection.", "batch": 10, "model": "beam-contributor"}
+{"id": 364, "arxiv_id": "2212.09561", "relevant": "no", "direction": "auxiliary", "reason": "Model self-verification; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 365, "arxiv_id": "2612.02065", "relevant": "yes", "direction": "no-direction", "reason": "Humans show source-sensitive trust; no delivery-modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 366, "arxiv_id": "2607.20047", "relevant": "no", "direction": "auxiliary", "reason": "AI-assisted learning teaching approaches; no trust or error detection.", "batch": 10, "model": "beam-contributor"}
+{"id": 367, "arxiv_id": "2604.17399", "relevant": "no", "direction": "auxiliary", "reason": "Model meta-reasoning consolidation; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 368, "arxiv_id": "2606.05799", "relevant": "no", "direction": "auxiliary", "reason": "Post-hoc LLM calibration; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 369, "arxiv_id": "2505.13763", "relevant": "no", "direction": "auxiliary", "reason": "Model metacognitive monitoring; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 370, "arxiv_id": "2508.18267", "relevant": "yes", "direction": "no-direction", "reason": "Caregiver-AI task verification; no delivery modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 371, "arxiv_id": "2608.22483", "relevant": "no", "direction": "auxiliary", "reason": "Model confidence calibration; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 372, "arxiv_id": "2407.12882", "relevant": "no", "direction": "auxiliary", "reason": "Authorship verification NLP; no human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 373, "arxiv_id": "2603.03752", "relevant": "no", "direction": "auxiliary", "reason": "Model cascade calibration; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 374, "arxiv_id": "2605.29586", "relevant": "no", "direction": "auxiliary", "reason": "Financial verification benchmark; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 375, "arxiv_id": "2502.11028", "relevant": "no", "direction": "auxiliary", "reason": "LLM calibration analysis; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 376, "arxiv_id": "2505.23854", "relevant": "no", "direction": "auxiliary", "reason": "Uncertainty estimation study; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 377, "arxiv_id": "2505.18541", "relevant": "no", "direction": "auxiliary", "reason": "LLM role-playing; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 378, "arxiv_id": "2403.09552", "relevant": "yes", "direction": "no-direction", "reason": "AI-assisted decision making; self-confidence calibration, no modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 379, "arxiv_id": "2406.14408", "relevant": "no", "direction": "auxiliary", "reason": "Formal verification environment; no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 380, "arxiv_id": "2603.09985", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 381, "arxiv_id": "2610.22379", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 382, "arxiv_id": "2508.14390", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 383, "arxiv_id": "2405.14092", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 384, "arxiv_id": "2505.01997", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 385, "arxiv_id": "2508.08204", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 386, "arxiv_id": "2508.03726", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 387, "arxiv_id": "2509.25197", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 388, "arxiv_id": "2608.13589", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 389, "arxiv_id": "2509.26306", "relevant": "no", "direction": "auxiliary", "reason": "No human-AI interaction or delivery-modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 390, "arxiv_id": "2606.31371", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 391, "arxiv_id": "2404.02655", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 392, "arxiv_id": "2411.13537", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 393, "arxiv_id": "2309.11495", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 394, "arxiv_id": "2506.06500", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 395, "arxiv_id": "2508.02584", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 396, "arxiv_id": "2609.26229", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 397, "arxiv_id": "2501.12972", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 398, "arxiv_id": "2608.24314", "relevant": "no", "direction": "auxiliary", "reason": "Evaluates LLM judges, not human delivery-modality effects.", "batch": 10, "model": "beam-contributor"}
+{"id": 399, "arxiv_id": "2403.05973", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 400, "arxiv_id": "2602.01022", "relevant": "no", "direction": "auxiliary", "reason": "LLM behavioral parameter calibration, no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 401, "arxiv_id": "2609.29807", "relevant": "no", "direction": "auxiliary", "reason": "LLM output calibration method, no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 402, "arxiv_id": "2610.19331", "relevant": "no", "direction": "auxiliary", "reason": "Technical report on Japanese LLM development.", "batch": 10, "model": "beam-contributor"}
+{"id": 403, "arxiv_id": "2507.02745", "relevant": "yes", "direction": "no-direction", "reason": "Studies user trust after LLM errors, not delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 404, "arxiv_id": "2607.20526", "relevant": "no", "direction": "auxiliary", "reason": "Benchmark for LLM confidence calibration.", "batch": 10, "model": "beam-contributor"}
+{"id": 405, "arxiv_id": "2403.05636", "relevant": "no", "direction": "auxiliary", "reason": "LLM deployment intervention, no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 406, "arxiv_id": "2609.32638", "relevant": "no", "direction": "auxiliary", "reason": "LLM simulation of survey populations.", "batch": 10, "model": "beam-contributor"}
+{"id": 407, "arxiv_id": "2311.07954", "relevant": "no", "direction": "auxiliary", "reason": "LLM self-verification in logical reasoning.", "batch": 10, "model": "beam-contributor"}
+{"id": 408, "arxiv_id": "2410.11647", "relevant": "no", "direction": "auxiliary", "reason": "Measures LLM spiritual values and bias.", "batch": 10, "model": "beam-contributor"}
+{"id": 409, "arxiv_id": "2402.14296", "relevant": "no", "direction": "auxiliary", "reason": "LLM stance detection bias mitigation.", "batch": 10, "model": "beam-contributor"}
+{"id": 410, "arxiv_id": "2310.05253", "relevant": "no", "direction": "auxiliary", "reason": "Model claim-verification method, no human-AI interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 411, "arxiv_id": "2609.20143", "relevant": "yes", "direction": "no-direction", "reason": "Human-LLM offloading experiment, but no delivery-modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 412, "arxiv_id": "2509.20837", "relevant": "no", "direction": "auxiliary", "reason": "Synthetic-data verification for code LLM training.", "batch": 10, "model": "beam-contributor"}
+{"id": 413, "arxiv_id": "2607.20638", "relevant": "no", "direction": "auxiliary", "reason": "LLM waveform reasoning benchmark, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 414, "arxiv_id": "2001.02114", "relevant": "yes", "direction": "no-direction", "reason": "AI-assisted trust calibration study, not delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 415, "arxiv_id": "2609.00063", "relevant": "no", "direction": "auxiliary", "reason": "LLM medical causal claim evaluation, no human study.", "batch": 10, "model": "beam-contributor"}
+{"id": 416, "arxiv_id": "2505.23966", "relevant": "no", "direction": "auxiliary", "reason": "LLM compression method, unrelated to human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 417, "arxiv_id": "2306.00978", "relevant": "no", "direction": "auxiliary", "reason": "LLM quantization method, unrelated to human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 418, "arxiv_id": "2310.06983", "relevant": "no", "direction": "auxiliary", "reason": "LLM theory-of-mind prompting, no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 419, "arxiv_id": "2409.10354", "relevant": "no", "direction": "auxiliary", "reason": "Chatbot deployment report, no modality or trust variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 420, "arxiv_id": "2604.07387", "relevant": "no", "direction": "auxiliary", "reason": "Technical circuit-sizing method; no human-AI interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 421, "arxiv_id": "2405.02079", "relevant": "no", "direction": "auxiliary", "reason": "LLM argumentation method; no human delivery-modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 422, "arxiv_id": "2601.02674", "relevant": "no", "direction": "auxiliary", "reason": "Model pruning method; no human-AI interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 423, "arxiv_id": "2601.11004", "relevant": "no", "direction": "auxiliary", "reason": "LLM confidence calibration; no human delivery-modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 424, "arxiv_id": "2503.02623", "relevant": "no", "direction": "auxiliary", "reason": "LLM confidence calibration; no human delivery-modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 425, "arxiv_id": "2404.19318", "relevant": "no", "direction": "auxiliary", "reason": "LLM code-summary calibration; no human delivery-modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 426, "arxiv_id": "2404.09127", "relevant": "no", "direction": "auxiliary", "reason": "Multi-agent LLM calibration; no human delivery-modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 427, "arxiv_id": "2407.09136", "relevant": "no", "direction": "auxiliary", "reason": "LLM tutor detects student errors; not AI-error detection.", "batch": 10, "model": "beam-contributor"}
+{"id": 428, "arxiv_id": "2512.02772", "relevant": "no", "direction": "auxiliary", "reason": "Hallucination detection method; no human delivery-modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 429, "arxiv_id": "2509.06596", "relevant": "no", "direction": "auxiliary", "reason": "Hallucination mitigation method; no human delivery-modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 430, "arxiv_id": "2502.07709", "relevant": "no", "direction": "auxiliary", "reason": "No human interaction or delivery modality studied.", "batch": 10, "model": "beam-contributor"}
+{"id": 431, "arxiv_id": "2412.12767", "relevant": "no", "direction": "auxiliary", "reason": "Model calibration survey, not human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 432, "arxiv_id": "2604.14961", "relevant": "no", "direction": "auxiliary", "reason": "Algorithmic bandit method, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 433, "arxiv_id": "2403.18243", "relevant": "no", "direction": "auxiliary", "reason": "Technical conversational retrieval system, no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 434, "arxiv_id": "2610.10580", "relevant": "no", "direction": "auxiliary", "reason": "Hardware verification survey, not human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 435, "arxiv_id": "2509.08825", "relevant": "no", "direction": "auxiliary", "reason": "LLM annotation reliability, not delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 436, "arxiv_id": "2401.10910", "relevant": "no", "direction": "auxiliary", "reason": "Agent metacognition, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 437, "arxiv_id": "2310.19056", "relevant": "no", "direction": "auxiliary", "reason": "Query expansion method, no human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 438, "arxiv_id": "2511.04869", "relevant": "no", "direction": "auxiliary", "reason": "Model semantic calibration, not human trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 439, "arxiv_id": "2507.11310", "relevant": "no", "direction": "auxiliary", "reason": "CTI verification framework, no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 440, "arxiv_id": "2505.22552", "relevant": "no", "direction": "auxiliary", "reason": "Technical claim verification; no human interaction or modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 441, "arxiv_id": "2504.07986", "relevant": "no", "direction": "auxiliary", "reason": "LLM reasoning calibration; no human trust or reliance study.", "batch": 10, "model": "beam-contributor"}
+{"id": 442, "arxiv_id": "2503.16541", "relevant": "no", "direction": "auxiliary", "reason": "Multilingual fact-verification benchmark; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 443, "arxiv_id": "2501.09775", "relevant": "no", "direction": "auxiliary", "reason": "LLM self-confidence study; no human trust or reliance.", "batch": 10, "model": "beam-contributor"}
+{"id": 444, "arxiv_id": "2505.18585", "relevant": "no", "direction": "auxiliary", "reason": "Runtime verification framework; no human-facing modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 445, "arxiv_id": "2406.06575", "relevant": "no", "direction": "auxiliary", "reason": "Technical chat assistant; no human trust or reliance study.", "batch": 10, "model": "beam-contributor"}
+{"id": 446, "arxiv_id": "2509.11068", "relevant": "no", "direction": "auxiliary", "reason": "Agent output verification; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 447, "arxiv_id": "2411.04602", "relevant": "no", "direction": "auxiliary", "reason": "LLM reranking method; no human factors study.", "batch": 10, "model": "beam-contributor"}
+{"id": 448, "arxiv_id": "2409.11365", "relevant": "no", "direction": "auxiliary", "reason": "MLLM safety calibration; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 449, "arxiv_id": "2310.08123", "relevant": "no", "direction": "auxiliary", "reason": "Authorship verification technique; no human trust study.", "batch": 10, "model": "beam-contributor"}
+{"id": 450, "arxiv_id": "2412.12881", "relevant": "no", "direction": "auxiliary", "reason": "Technical LLM reasoning method; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 451, "arxiv_id": "2510.03136", "relevant": "no", "direction": "auxiliary", "reason": "Model calibration study; no human factors or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 452, "arxiv_id": "2312.17353", "relevant": "no", "direction": "auxiliary", "reason": "Formal protocol verification system; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 453, "arxiv_id": "2412.14660", "relevant": "no", "direction": "auxiliary", "reason": "MLLM calibration analysis; no human factors or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 454, "arxiv_id": "2406.02524", "relevant": "no", "direction": "auxiliary", "reason": "LLM output verification method; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 455, "arxiv_id": "2409.03440", "relevant": "no", "direction": "auxiliary", "reason": "Prescription verification agent system; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 456, "arxiv_id": "2606.19950", "relevant": "no", "direction": "auxiliary", "reason": "Medical VQA confidence calibration; no human factors or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 457, "arxiv_id": "2511.00280", "relevant": "no", "direction": "auxiliary", "reason": "Layer-wise calibration analysis; no human factors or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 458, "arxiv_id": "2602.07842", "relevant": "no", "direction": "auxiliary", "reason": "Calibration benchmark study; no human factors or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 459, "arxiv_id": "2608.20390", "relevant": "no", "direction": "auxiliary", "reason": "Deployed assistant architecture; no human interaction or trust study.", "batch": 10, "model": "beam-contributor"}
+{"id": 460, "arxiv_id": "2605.05693", "relevant": "no", "direction": "auxiliary", "reason": "Technical LLM quantization; no human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 461, "arxiv_id": "2506.15961", "relevant": "no", "direction": "auxiliary", "reason": "Distributed training verification; no human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 462, "arxiv_id": "2609.17065", "relevant": "yes", "direction": "no-direction", "reason": "Metacognitive monitoring interventions in AI-assisted work; no delivery modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 463, "arxiv_id": "2501.03991", "relevant": "no", "direction": "auxiliary", "reason": "LLM calibration study; no human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 464, "arxiv_id": "2406.20079", "relevant": "no", "direction": "auxiliary", "reason": "Fact verification granularity; no human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 465, "arxiv_id": "2604.06216", "relevant": "no", "direction": "auxiliary", "reason": "Hallucination detection framework; no user delivery-modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 466, "arxiv_id": "2410.03341", "relevant": "no", "direction": "auxiliary", "reason": "Zero-shot fact verification; no human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 467, "arxiv_id": "2502.07728", "relevant": "no", "direction": "auxiliary", "reason": "Formal code verification; no human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 468, "arxiv_id": "2604.26139", "relevant": "no", "direction": "auxiliary", "reason": "Hidden-evidence hallucination detection; no human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 469, "arxiv_id": "2406.17873", "relevant": "no", "direction": "auxiliary", "reason": "LLM arithmetic reasoning; no human interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 470, "arxiv_id": "2604.05711", "relevant": "no", "direction": "auxiliary", "reason": "Automated hyperlink verification; no human-AI interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 471, "arxiv_id": "2410.13246", "relevant": "no", "direction": "auxiliary", "reason": "Model calibration study; no human interaction or delivery variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 472, "arxiv_id": "2609.00949", "relevant": "no", "direction": "auxiliary", "reason": "Agent benchmark diagnostics; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 473, "arxiv_id": "2601.11956", "relevant": "no", "direction": "auxiliary", "reason": "Model calibration framework; no human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 474, "arxiv_id": "2411.15143", "relevant": "no", "direction": "auxiliary", "reason": "AI annotation tool; no human-subject study.", "batch": 10, "model": "beam-contributor"}
+{"id": 475, "arxiv_id": "2503.03924", "relevant": "no", "direction": "auxiliary", "reason": "Qualitative practitioner perceptions; no delivery modality or H evidence.", "batch": 10, "model": "beam-contributor"}
+{"id": 476, "arxiv_id": "2609.13155", "relevant": "no", "direction": "auxiliary", "reason": "Self-reflection tool description; no empirical human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 477, "arxiv_id": "2601.02410", "relevant": "no", "direction": "auxiliary", "reason": "Theoretical framework; no empirical human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 478, "arxiv_id": "2604.22356", "relevant": "yes", "direction": "no-direction", "reason": "Human moral-judgment study with AI counterarguments; no delivery comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 479, "arxiv_id": "2607.02723", "relevant": "no", "direction": "auxiliary", "reason": "Conceptual framework; no empirical human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 480, "arxiv_id": "2604.03022", "relevant": "yes", "direction": "no-direction", "reason": "Compares chatbot pedagogies, not delivery modality", "batch": 10, "model": "beam-contributor"}
+{"id": 481, "arxiv_id": "2608.17451", "relevant": "no", "direction": "auxiliary", "reason": "Conceptual framework, no human-AI interaction study", "batch": 10, "model": "beam-contributor"}
+{"id": 482, "arxiv_id": "2601.07085", "relevant": "no", "direction": "auxiliary", "reason": "Theoretical epistemic-vigilance hypothesis, no interaction study", "batch": 10, "model": "beam-contributor"}
+{"id": 483, "arxiv_id": "2604.13814", "relevant": "yes", "direction": "no-direction", "reason": "AI planning experiment, not delivery modality", "batch": 10, "model": "beam-contributor"}
+{"id": 484, "arxiv_id": "2610.31481", "relevant": "yes", "direction": "no-direction", "reason": "AI chatbot use and exam outcomes", "batch": 10, "model": "beam-contributor"}
+{"id": 485, "arxiv_id": "2604.02360", "relevant": "no", "direction": "auxiliary", "reason": "DNS blocking system, no human-AI interaction", "batch": 10, "model": "beam-contributor"}
+{"id": 486, "arxiv_id": "2610.12878", "relevant": "no", "direction": "auxiliary", "reason": "Research agenda, no empirical interaction study", "batch": 10, "model": "beam-contributor"}
+{"id": 487, "arxiv_id": "2602.08754", "relevant": "yes", "direction": "no-direction", "reason": "Belief offloading concept, not delivery modality", "batch": 10, "model": "beam-contributor"}
+{"id": 488, "arxiv_id": "2508.05116", "relevant": "yes", "direction": "no-direction", "reason": "Compares AI tutor styles, not delivery", "batch": 10, "model": "beam-contributor"}
+{"id": 489, "arxiv_id": "2310.17143", "relevant": "no", "direction": "auxiliary", "reason": "Writing perspective, no interaction study", "batch": 10, "model": "beam-contributor"}
+{"id": 490, "arxiv_id": "2605.23177", "relevant": "yes", "direction": "no-direction", "reason": "Studies AI speedup expectations, not delivery modality or faulty content.", "batch": 10, "model": "beam-contributor"}
+{"id": 491, "arxiv_id": "2604.10730", "relevant": "no", "direction": "auxiliary", "reason": "Education perceptions, no AI interaction or delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 492, "arxiv_id": "2604.03501", "relevant": "no", "direction": "auxiliary", "reason": "Theoretical offloading model, no human interaction or delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 493, "arxiv_id": "2605.25505", "relevant": "no", "direction": "auxiliary", "reason": "Labor-market inequality, not human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 494, "arxiv_id": "2601.17024", "relevant": "no", "direction": "auxiliary", "reason": "CS assessment policy, not AI delivery or trust.", "batch": 10, "model": "beam-contributor"}
+{"id": 495, "arxiv_id": "2505.13953", "relevant": "no", "direction": "auxiliary", "reason": "Position paper on flourishing, no empirical interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 496, "arxiv_id": "2503.22151", "relevant": "no", "direction": "auxiliary", "reason": "Philosophical autonomy risk, no interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 497, "arxiv_id": "2604.14807", "relevant": "yes", "direction": "no-direction", "reason": "AI-assisted workflow misattribution, no delivery modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 498, "arxiv_id": "2606.05532", "relevant": "yes", "direction": "no-direction", "reason": "Metacognitive adaptation in AI creativity, no delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 499, "arxiv_id": "2512.16701", "relevant": "no", "direction": "auxiliary", "reason": "Education framework, no interaction or delivery.", "batch": 10, "model": "beam-contributor"}
+{"id": 500, "arxiv_id": "2608.07482", "relevant": "no", "direction": "auxiliary", "reason": "Position paper on GenAI and HCD; no empirical modality study.", "batch": 10, "model": "beam-contributor"}
+{"id": 501, "arxiv_id": "2608.28373", "relevant": "no", "direction": "auxiliary", "reason": "Conceptual framework for AI task allocation; no empirical study.", "batch": 10, "model": "beam-contributor"}
+{"id": 502, "arxiv_id": "2604.04721", "relevant": "yes", "direction": "no-direction", "reason": "RCTs show AI assistance reduces persistence and performance.", "batch": 10, "model": "beam-contributor"}
+{"id": 503, "arxiv_id": "2605.06347", "relevant": "no", "direction": "auxiliary", "reason": "Theoretical dynamical model; no human experiment.", "batch": 10, "model": "beam-contributor"}
+{"id": 504, "arxiv_id": "2602.20206", "relevant": "yes", "direction": "no-direction", "reason": "Study on metacognitive scripts mitigating AI epistemic debt.", "batch": 10, "model": "beam-contributor"}
+{"id": 505, "arxiv_id": "2603.07834", "relevant": "no", "direction": "auxiliary", "reason": "Conceptual measurement framework; no empirical interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 506, "arxiv_id": "2602.04598", "relevant": "no", "direction": "auxiliary", "reason": "Synthesis of AI-in-education societal implications.", "batch": 10, "model": "beam-contributor"}
+{"id": 507, "arxiv_id": "2506.12879", "relevant": "yes", "direction": "no-direction", "reason": "Exploratory prototyping of metacognitive support agents.", "batch": 10, "model": "beam-contributor"}
+{"id": 508, "arxiv_id": "2603.19634", "relevant": "yes", "direction": "no-direction", "reason": "Online study of metacognitive cues for GenAI engagement.", "batch": 10, "model": "beam-contributor"}
+{"id": 509, "arxiv_id": "2605.03512", "relevant": "no", "direction": "auxiliary", "reason": "Essay on deskilling and addiction risks; no empirical study.", "batch": 10, "model": "beam-contributor"}
+{"id": 510, "arxiv_id": "2606.15601", "relevant": "no", "direction": "auxiliary", "reason": "Conceptual task-allocation framework; no modality, trust, or reliance variable.", "batch": 5, "model": "beam-contributor"}
+{"id": 511, "arxiv_id": "2510.17753", "relevant": "yes", "direction": "no-direction", "reason": "Survey of cognitive/behavioral/emotional impacts; overreliance discussed without modality comparison.", "batch": 5, "model": "beam-contributor"}
+{"id": 512, "arxiv_id": "2606.05983", "relevant": "yes", "direction": "no-direction", "reason": "Competency model for judging AI output; no empirical modality or trust evidence.", "batch": 5, "model": "beam-contributor"}
+{"id": 513, "arxiv_id": "2603.21735", "relevant": "no", "direction": "auxiliary", "reason": "Meta-review of AI-HCI literature; no direct human-interaction or modality evidence.", "batch": 5, "model": "beam-contributor"}
+{"id": 514, "arxiv_id": "2609.23958", "relevant": "yes", "direction": "no-direction", "reason": "RCT separates tutoring modality, but abstract reports no outcome direction.", "batch": 5, "model": "beam-contributor"}
+{"id": 515, "arxiv_id": "2611.06928", "relevant": "no", "direction": "auxiliary", "reason": "Dynamical model of cognitive offloading; no delivery modality or trust variable.", "batch": 5, "model": "beam-contributor"}
+{"id": 516, "arxiv_id": "2605.05353", "relevant": "no", "direction": "auxiliary", "reason": "Critical thinking writing study; no delivery modality or trust variable.", "batch": 5, "model": "beam-contributor"}
+{"id": 517, "arxiv_id": "2605.21629", "relevant": "no", "direction": "auxiliary", "reason": "AI use and learning outcomes; no delivery modality or trust variable.", "batch": 5, "model": "beam-contributor"}
+{"id": 518, "arxiv_id": "2604.16935", "relevant": "yes", "direction": "no-direction", "reason": "Trust and persuasion in LLM conversations; no delivery modality comparison.", "batch": 5, "model": "beam-contributor"}
+{"id": 519, "arxiv_id": "2604.23251", "relevant": "no", "direction": "auxiliary", "reason": "LLM code review engagement; no delivery modality or trust variable.", "batch": 5, "model": "beam-contributor"}
+{"id": 520, "arxiv_id": "2607.24751", "relevant": "yes", "direction": "no-direction", "reason": "AI tool for thought; cognitive offloading, no delivery modality test.", "batch": 10, "model": "beam-contributor"}
+{"id": 521, "arxiv_id": "2610.01518", "relevant": "yes", "direction": "no-direction", "reason": "Productive friction in AI writing; measures effort and errors, not modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 522, "arxiv_id": "2610.09593", "relevant": "yes", "direction": "no-direction", "reason": "Scaffolding before AI generation improves quality; no delivery modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 523, "arxiv_id": "2507.00181", "relevant": "yes", "direction": "no-direction", "reason": "ChatGPT reduces cognitive engagement in writing; no modality comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 524, "arxiv_id": "2602.20014", "relevant": "no", "direction": "auxiliary", "reason": "Conceptual meeting report on agency; no empirical interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 525, "arxiv_id": "2607.17643", "relevant": "yes", "direction": "no-direction", "reason": "Large-scale LLM conversations show cognitive engagement; no modality test.", "batch": 10, "model": "beam-contributor"}
+{"id": 526, "arxiv_id": "2508.16628", "relevant": "no", "direction": "auxiliary", "reason": "Broad essay on AI and thought; no empirical interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 527, "arxiv_id": "2606.12441", "relevant": "no", "direction": "auxiliary", "reason": "Theoretical learning framework; no empirical human-AI interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 528, "arxiv_id": "2607.08698", "relevant": "no", "direction": "auxiliary", "reason": "YouTube framing analysis; no human-AI interaction experiment.", "batch": 10, "model": "beam-contributor"}
+{"id": 529, "arxiv_id": "2602.02598", "relevant": "no", "direction": "auxiliary", "reason": "LLM multi-agent simulation; no human participants or modality.", "batch": 10, "model": "beam-contributor"}
+{"id": 530, "arxiv_id": "2507.01872", "relevant": "no", "direction": "auxiliary", "reason": "System design paper; no human interaction study.", "batch": 10, "model": "beam-contributor"}
+{"id": 531, "arxiv_id": "2604.18590", "relevant": "yes", "direction": "no-direction", "reason": "Survey links AI use to critical thinking; no delivery comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 532, "arxiv_id": "2601.14696", "relevant": "no", "direction": "auxiliary", "reason": "Agent tool-use optimization; not human factors.", "batch": 10, "model": "beam-contributor"}
+{"id": 533, "arxiv_id": "2507.03156", "relevant": "no", "direction": "auxiliary", "reason": "Developer productivity review; no delivery or trust variable.", "batch": 10, "model": "beam-contributor"}
+{"id": 534, "arxiv_id": "2601.22430", "relevant": "yes", "direction": "no-direction", "reason": "Trust-driven genAI use reduces cognitive engagement; no modality test.", "batch": 10, "model": "beam-contributor"}
+{"id": 535, "arxiv_id": "2610.06446", "relevant": "no", "direction": "auxiliary", "reason": "Simulated-student tutor RL; not human delivery study.", "batch": 10, "model": "beam-contributor"}
+{"id": 536, "arxiv_id": "2602.00947", "relevant": "yes", "direction": "no-direction", "reason": "Chat interface harms analysis; no voice or face comparison.", "batch": 10, "model": "beam-contributor"}
+{"id": 537, "arxiv_id": "2504.14870", "relevant": "no", "direction": "auxiliary", "reason": "LLM tool-efficiency training; not human interaction.", "batch": 10, "model": "beam-contributor"}
+{"id": 538, "arxiv_id": "2401.13835", "relevant": "yes", "direction": "no-direction", "reason": "Human-model confidence calibration gap; no delivery comparison.", "batch": 10, "model": "beam-contributor"}

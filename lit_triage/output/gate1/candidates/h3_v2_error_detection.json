@@ -1,0 +1,813 @@
+{
+ "name": "h3_v2_error_detection",
+ "query": "(all:\"error detection\" OR all:\"hallucination detection\" OR all:\"error reporting\" OR all:\"verification behavior\" OR all:\"checking behavior\") AND (all:\"AI\" OR all:\"LLM\" OR all:\"chatbot\" OR all:\"recommender system\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+ "reported_total": 665,
+ "sample_size": 100,
+ "relevant": 0,
+ "precision": 0.0,
+ "directional": 0,
+ "requests": 10,
+ "generated_at": "2026-12-10T05:22:24",
+ "papers": [
+  {
+   "rank": 1,
+   "arxiv_id": "2606.06959",
+   "title": "OpenHalDet: A Unified Benchmark for Hallucination Detection across Diverse Generation Scenarios",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination benchmark; no human interaction or delivery modality."
+  },
+  {
+   "rank": 2,
+   "arxiv_id": "2506.09886",
+   "title": "Probabilistic distances-based hallucination detection in LLMs with RAG",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "RAG hallucination detection method; no human factors or modality."
+  },
+  {
+   "rank": 3,
+   "arxiv_id": "2603.22812",
+   "title": "Efficient Hallucination Detection: Adaptive Bayesian Estimation of Semantic Entropy with Guided Semantic Exploration",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Adaptive semantic entropy detection; no human interaction studied."
+  },
+  {
+   "rank": 4,
+   "arxiv_id": "2606.29809",
+   "title": "How Far Can You Get Without a GPU? A Systematic Benchmark of Lightweight Hallucination Detection Across Question Answering, Dialogue, and Summarisation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Lightweight detector benchmark; no human trust or reliance."
+  },
+  {
+   "rank": 5,
+   "arxiv_id": "2310.18344",
+   "title": "Chainpoll: A high efficacy method for LLM hallucination detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "ChainPoll detection metric; no human-facing delivery variable."
+  },
+  {
+   "rank": 6,
+   "arxiv_id": "2406.06950",
+   "title": "A Probabilistic Framework for LLM Hallucination Detection via Belief Tree Propagation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Probabilistic hallucination detection framework; no human interaction."
+  },
+  {
+   "rank": 7,
+   "arxiv_id": "2502.08109",
+   "title": "HuDEx: Integrating Hallucination Detection and Explainability for Enhancing the Reliability of LLM responses",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Detection and explainability model; no human factors evidence."
+  },
+  {
+   "rank": 8,
+   "arxiv_id": "2610.36191",
+   "title": "LLM Hallucination Detection via Low-rank Multilinear Decomposition",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Low-rank hallucination detector; no delivery modality or trust."
+  },
+  {
+   "rank": 9,
+   "arxiv_id": "2409.17504",
+   "title": "HaloScope: Harnessing Unlabeled LLM Generations for Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Unlabeled-data hallucination detection; no human interaction."
+  },
+  {
+   "rank": 10,
+   "arxiv_id": "2504.18639",
+   "title": "Span-Level Hallucination Detection for LLM-Generated Answers",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Span-level detection framework; no human factors or modality."
+  },
+  {
+   "rank": 11,
+   "arxiv_id": "2408.12748",
+   "title": "SLM Meets LLM: Balancing Latency, Interpretability and Consistency in Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 12,
+   "arxiv_id": "2509.23580",
+   "title": "LLM Hallucination Detection: HSAD",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 13,
+   "arxiv_id": "2508.08285",
+   "title": "The Illusion of Progress: Re-evaluating Hallucination Detection in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 14,
+   "arxiv_id": "2509.14254",
+   "title": "Hallucination Detection with the Internal Layers of LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 15,
+   "arxiv_id": "2412.15264",
+   "title": "ReXTrust: A Model for Fine-Grained Hallucination Detection in AI-Generated Radiology Reports",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 16,
+   "arxiv_id": "2503.04615",
+   "title": "HalluCounter: Reference-free LLM Hallucination Detection in the Wild!",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 17,
+   "arxiv_id": "2503.01917",
+   "title": "Steer LLM Latents for Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 18,
+   "arxiv_id": "2502.17598",
+   "title": "Hallucination Detection in LLMs Using Spectral Features of Attention Maps",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 19,
+   "arxiv_id": "2403.06448",
+   "title": "Unsupervised Real-Time Hallucination Detection based on the Internal States of Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 20,
+   "arxiv_id": "2407.21424",
+   "title": "Cost-Effective Hallucination Detection for LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 21,
+   "arxiv_id": "2605.08462",
+   "title": "Do Benchmarks Underestimate LLM Performance? Evaluating Hallucination Detection With LLM-First Human-Adjudicated Assessment",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 22,
+   "arxiv_id": "2402.12913",
+   "title": "OPDAI at SemEval-2024 Task 6: Small LLMs can Accelerate Hallucination Detection with Weakly Supervised Data",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 23,
+   "arxiv_id": "2606.12900",
+   "title": "Zero-source LLM Hallucination Detection with Human-like Criteria Probing",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 24,
+   "arxiv_id": "2606.24790",
+   "title": "Grad Detect: Gradient-Based Hallucination Detection in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 25,
+   "arxiv_id": "2510.15977",
+   "title": "Bolster Hallucination Detection via Prompt-Guided Data Augmentation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 26,
+   "arxiv_id": "2509.04492",
+   "title": "Learned Hallucination Detection in Black-Box LLMs using Token-level Entropy Production Rate",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 27,
+   "arxiv_id": "2504.08596",
+   "title": "MedHal: a Synthetic Dataset for Medical Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 28,
+   "arxiv_id": "2509.13154",
+   "title": "LLM Hallucination Detection: A Fast Fourier Transform Method Based on Hidden Layer Temporal Signals",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 29,
+   "arxiv_id": "2411.05270",
+   "title": "Seeing Through the Fog: A Cost-Effectiveness Analysis of Hallucination Detection Systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 30,
+   "arxiv_id": "2605.26366",
+   "title": "Automatic Layer Selection for Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 31,
+   "arxiv_id": "2609.38355",
+   "title": "Halluscoring 2026: The first shared task on llms hallucination detection and answer verification",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination benchmark; no human interaction or delivery modality."
+  },
+  {
+   "rank": 32,
+   "arxiv_id": "2504.17004",
+   "title": "(Im)possibility of Automated Hallucination Detection in Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Theoretical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 33,
+   "arxiv_id": "2606.08158",
+   "title": "Constrained Paraphrase Consistency for LLM Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic hallucination detector; no human interaction or delivery modality."
+  },
+  {
+   "rank": 34,
+   "arxiv_id": "2604.06216",
+   "title": "Blending Human and LLM Expertise to Detect Hallucinations and Omissions in Mental Health Chatbot Responses",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Automated hallucination detection in chatbots; no delivery modality or human factors."
+  },
+  {
+   "rank": 35,
+   "arxiv_id": "2503.16541",
+   "title": "Poly-FEVER: A Multilingual Fact Verification Benchmark for Hallucination Detection in Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Multilingual hallucination benchmark; no human interaction or delivery modality."
+  },
+  {
+   "rank": 36,
+   "arxiv_id": "2508.14314",
+   "title": "Zero-knowledge LLM hallucination detection and mitigation through fine-grained cross-model consistency",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Cross-model hallucination mitigation; no human interaction or delivery modality."
+  },
+  {
+   "rank": 37,
+   "arxiv_id": "2605.03971",
+   "title": "Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Logical consistency hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 38,
+   "arxiv_id": "2509.11536",
+   "title": "HARP: Hallucination Detection via Reasoning Subspace Projection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Reasoning subspace hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 39,
+   "arxiv_id": "2608.08024",
+   "title": "Prompt Embedding Probes (PEP): Hallucination Detection in LLMs from Hidden States",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Hidden-state hallucination probes; no human interaction or delivery modality."
+  },
+  {
+   "rank": 40,
+   "arxiv_id": "2605.24919",
+   "title": "MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Multilingual hidden-state hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 41,
+   "arxiv_id": "2506.04832",
+   "title": "Joint Evaluation of Answer and Reasoning Consistency for Hallucination Detection in Large Reasoning Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 42,
+   "arxiv_id": "2509.09700",
+   "title": "Cross-Layer Attention Probing for Fine-Grained Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 43,
+   "arxiv_id": "2503.05980",
+   "title": "SINdex: Semantic INconsistency Index for Hallucination Detection in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 44,
+   "arxiv_id": "2402.10496",
+   "title": "Comparing Hallucination Detection Metrics for Multilingual Generation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 45,
+   "arxiv_id": "2609.05025",
+   "title": "Leveraging Low-Level Symbolic Competences for Unsupervised Grounding in Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 46,
+   "arxiv_id": "2601.19245",
+   "title": "Beyond In-Domain Detection: SpikeScore for Cross-Domain Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 47,
+   "arxiv_id": "2507.20546",
+   "title": "Enhancing Hallucination Detection via Future Context",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 48,
+   "arxiv_id": "2510.01274",
+   "title": "TraceDet: Hallucination Detection from the Decoding Trace of Diffusion Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 49,
+   "arxiv_id": "2611.18610",
+   "title": "NYUAD at ImageEval Shared Tasks: A Multimodal LLM for Audio-Visual Question Answering and Hallucination Detection in English and Modern Standard Arabic",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 50,
+   "arxiv_id": "2512.02772",
+   "title": "Towards Unification of Hallucination Detection and Fact Verification for Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 51,
+   "arxiv_id": "2507.16488",
+   "title": "ICR Probe: Tracking Hidden State Dynamics for Reliable Hallucination Detection in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 52,
+   "arxiv_id": "2606.10198",
+   "title": "Density Ridge Selective Prediction for LLM and VLM Hallucination Detection under Calibration Label Scarcity",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 53,
+   "arxiv_id": "2503.17229",
+   "title": "FactSelfCheck: Fact-Level Black-Box Hallucination Detection for LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 54,
+   "arxiv_id": "2509.21999",
+   "title": "Black-Box Hallucination Detection via Consistency Under the Uncertain Expression",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 55,
+   "arxiv_id": "2501.02020",
+   "title": "Enhancing Uncertainty Modeling with Semantic Graph for Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 56,
+   "arxiv_id": "2605.11330",
+   "title": "Rethinking Evaluation for LLM Hallucination Detection: A Desiderata, A New RAG-based Benchmark, New Insights",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 57,
+   "arxiv_id": "2503.18242",
+   "title": "ShED-HD: A Shannon Entropy Distribution Framework for Lightweight Hallucination Detection on Edge Devices",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 58,
+   "arxiv_id": "2402.03744",
+   "title": "INSIDE: LLMs' Internal States Retain the Power of Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 59,
+   "arxiv_id": "2411.04847",
+   "title": "Prompt-Guided Internal States for Hallucination Detection of Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 60,
+   "arxiv_id": "2601.06196",
+   "title": "Geometry-Aware Hallucination Detection in Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical LLM hallucination detection; no human delivery modality."
+  },
+  {
+   "rank": 61,
+   "arxiv_id": "2610.38314",
+   "title": "CHORD: Cross-Model Hallucination Detection via Relational Graph Discrimination",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical cross-model hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 62,
+   "arxiv_id": "2602.08048",
+   "title": "TDGNet: Hallucination Detection in Diffusion Language Models via Temporal Dynamic Graphs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical diffusion-model hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 63,
+   "arxiv_id": "2509.10004",
+   "title": "Unsupervised Hallucination Detection by Inspecting Reasoning Processes",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical unsupervised hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 64,
+   "arxiv_id": "2602.11166",
+   "title": "Small Updates, Big Doubts: Does Parameter-Efficient Fine-tuning Enhance Hallucination Detection ?",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical PEFT hallucination detection study; no human interaction or delivery modality."
+  },
+  {
+   "rank": 65,
+   "arxiv_id": "2510.08389",
+   "title": "Revisiting Hallucination Detection with Effective Rank-based Uncertainty",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical rank-based uncertainty hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 66,
+   "arxiv_id": "2509.11569",
+   "title": "D$^2$HScore: Reasoning-Aware Hallucination Detection via Semantic Breadth and Depth Analysis in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical reasoning-aware hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 67,
+   "arxiv_id": "2506.00088",
+   "title": "HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical neural differential equation hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 68,
+   "arxiv_id": "2608.24492",
+   "title": "When Do Supervised UQ Ensembles Improve LLM Hallucination Detection? A Robustness Study",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical supervised UQ ensemble robustness; no human interaction or delivery modality."
+  },
+  {
+   "rank": 69,
+   "arxiv_id": "2505.20045",
+   "title": "Efficient Hallucination Detection for LLMs Using Uncertainty-Aware Attention Heads",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical uncertainty-aware attention hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 70,
+   "arxiv_id": "2502.15845",
+   "title": "Verify when Uncertain: Beyond Self-Consistency in Black Box Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical black-box hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 71,
+   "arxiv_id": "2509.09360",
+   "title": "MetaRAG: Metamorphic Testing for Hallucination Detection in RAG Systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 72,
+   "arxiv_id": "2606.30689",
+   "title": "Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 73,
+   "arxiv_id": "2502.11948",
+   "title": "HalluEntity: Benchmarking and Understanding Entity-Level Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 74,
+   "arxiv_id": "2406.15927",
+   "title": "Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 75,
+   "arxiv_id": "2505.04844",
+   "title": "Osiris: A Lightweight Open-Source Hallucination Detection System",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 76,
+   "arxiv_id": "2601.01552",
+   "title": "HalluZig: Hallucination Detection using Zigzag Persistence",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 77,
+   "arxiv_id": "2505.08200",
+   "title": "A Head to Predict and a Head to Question: Pre-trained Uncertainty Quantification Heads for Hallucination Detection in LLM Outputs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 78,
+   "arxiv_id": "2610.27711",
+   "title": "How Fine-Tuning Objectives Shape Layer-Wise Information in LLM Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 79,
+   "arxiv_id": "2601.19918",
+   "title": "Lowest Span Confidence: Zero-Shot Hallucination Detection from a Single LLM Response",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 80,
+   "arxiv_id": "2502.15844",
+   "title": "Hallucination Detection in Large Language Models with Metamorphic Relations",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 81,
+   "arxiv_id": "2510.19310",
+   "title": "JointCQ: Improving Factual Hallucination Detection with Joint Claim and Query Generation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 82,
+   "arxiv_id": "2604.10697",
+   "title": "Attention Sinks as Internal Signals for Hallucination Detection in Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 83,
+   "arxiv_id": "2402.16063",
+   "title": "Citation-Enhanced Generation for LLM-based Chatbots",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 84,
+   "arxiv_id": "2501.09997",
+   "title": "Attention-guided Self-reflection for Zero-shot Hallucination Detection in Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 85,
+   "arxiv_id": "2503.02442",
+   "title": "AILS-NTUA at SemEval-2025 Task 3: Leveraging Large Language Models and Translation Strategies for Multilingual Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 86,
+   "arxiv_id": "2511.07318",
+   "title": "When Bias Pretends to Be Truth: How Spurious Correlations Undermine Hallucination Detection in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 87,
+   "arxiv_id": "2607.22661",
+   "title": "TRE: Training-Free Hallucination Detection for Diffusion Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 88,
+   "arxiv_id": "2510.04849",
+   "title": "When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 89,
+   "arxiv_id": "2310.06498",
+   "title": "A New Benchmark and Reverse Validation Method for Passage-level Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 90,
+   "arxiv_id": "2506.05243",
+   "title": "CLATTER: Comprehensive Entailment Reasoning for Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human delivery/modality study."
+  },
+  {
+   "rank": 91,
+   "arxiv_id": "2607.00895",
+   "title": "Beyond Document Grounding: Span-Level Hallucination Detection over Code, Tool Output, and Documents",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 92,
+   "arxiv_id": "2401.08358",
+   "title": "Hallucination Detection and Hallucination Mitigation: An Investigation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Review of hallucination detection methods; no human factors or modality."
+  },
+  {
+   "rank": 93,
+   "arxiv_id": "2609.08267",
+   "title": "Evidence-Aligned Entity Verification for Hallucination Detection in Retrieval-Augmented Generation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "RAG hallucination detection; no human interaction or delivery modality."
+  },
+  {
+   "rank": 94,
+   "arxiv_id": "2410.12278",
+   "title": "Controlled Automatic Task-Specific Synthetic Data Generation for Hallucination Detection",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Synthetic data for hallucination detection; no human factors or modality."
+  },
+  {
+   "rank": 95,
+   "arxiv_id": "2608.14632",
+   "title": "DeMTS: Denoising Trajectories as Multivariate Time Series for Hallucination Detection in Diffusion Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Diffusion LLM hallucination detection; no human interaction or modality."
+  },
+  {
+   "rank": 96,
+   "arxiv_id": "2608.17687",
+   "title": "Mixture-of-Expert Blocks Contain Strong Hallucination Detection Signals",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "MoE hallucination detection signals; no human factors or modality."
+  },
+  {
+   "rank": 97,
+   "arxiv_id": "2502.13622",
+   "title": "REFIND at SemEval-2025 Task 3: Retrieval-Augmented Factuality Hallucination Detection in Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "RAG factuality hallucination detection; no human interaction or modality."
+  },
+  {
+   "rank": 98,
+   "arxiv_id": "2509.17671",
+   "title": "Turk-LettuceDetect: A Hallucination Detection Models for Turkish RAG Applications",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Turkish RAG hallucination detection; no human factors or modality."
+  },
+  {
+   "rank": 99,
+   "arxiv_id": "2407.00488",
+   "title": "PFME: A Modular Approach for Fine-grained Hallucination Detection and Editing of Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Fine-grained hallucination detection and editing; no human factors."
+  },
+  {
+   "rank": 100,
+   "arxiv_id": "2512.20949",
+   "title": "Neural Probe-Based Hallucination Detection for Large Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Neural probe hallucination detection; no human interaction or modality."
+  }
+ ]
+}

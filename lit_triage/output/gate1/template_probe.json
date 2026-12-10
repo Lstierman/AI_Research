@@ -1,0 +1,2099 @@
+{
+ "generated_at": "2026-12-10T05:05:44",
+ "templates": [
+  {
+   "name": "h1_modality_trust",
+   "hypothesis": "H1",
+   "query": "(all:\"modality\" OR all:\"voice\" OR all:\"video\" OR all:\"avatar\" OR all:\"anthropomorphic\") AND (all:\"trust\" OR all:\"reliance\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+   "reported_total": 1061,
+   "sample_size": 100,
+   "results": [
+    {
+     "rank": 1,
+     "arxiv_id": "2503.16114",
+     "title": "The Impact of Revealing Large Language Model Stochasticity on Trust, Reliability, and Anthropomorphization"
+    },
+    {
+     "rank": 2,
+     "arxiv_id": "2303.00164",
+     "title": "A Mixed-Methods Approach to Understanding User Trust after Voice Assistant Failures"
+    },
+    {
+     "rank": 3,
+     "arxiv_id": "2108.01923",
+     "title": "Exploring Interactions Between Trust, Anthropomorphism, and Relationship Development in Voice Assistants"
+    },
+    {
+     "rank": 4,
+     "arxiv_id": "2202.01077",
+     "title": "Experimental Investigation of Trust in Anthropomorphic Agents as Task Partners"
+    },
+    {
+     "rank": 5,
+     "arxiv_id": "2302.08064",
+     "title": "Modeling Trust and Reliance with Wait Time in a Human-Robot Interaction"
+    },
+    {
+     "rank": 6,
+     "arxiv_id": "2208.14637",
+     "title": "The Effect of Anthropomorphism on Trust in an Industrial Human-Robot Interaction"
+    },
+    {
+     "rank": 7,
+     "arxiv_id": "2611.21379",
+     "title": "What's the Difference? Voice Design and Confirmation Bias in AI-Assisted Self-Diagnosis: Anthropomorphic vs. Machine-Like Voice Output"
+    },
+    {
+     "rank": 8,
+     "arxiv_id": "2602.13625",
+     "title": "Anthropomorphism on Risk Perception: The Role of Trust and Domain Knowledge in Decision-Support AI"
+    },
+    {
+     "rank": 9,
+     "arxiv_id": "2404.16047",
+     "title": "From \"AI\" to Probabilistic Automation: How Does Anthropomorphization of Technical Systems Descriptions Influence Trust?"
+    },
+    {
+     "rank": 10,
+     "arxiv_id": "2405.06079",
+     "title": "Believing Anthropomorphism: Examining the Role of Anthropomorphic Cues on Trust in Large Language Models"
+    },
+    {
+     "rank": 11,
+     "arxiv_id": "2211.10045",
+     "title": "What Makes An Apology More Effective? Exploring Anthropomorphism, Individual Differences, And Emotion In Human-Automation Trust Repair"
+    },
+    {
+     "rank": 12,
+     "arxiv_id": "2401.04543",
+     "title": "Healthcare Voice AI Assistants: Factors Influencing Trust and Intention to Use"
+    },
+    {
+     "rank": 13,
+     "arxiv_id": "2510.15531",
+     "title": "A Feasibility Study on Usability and Trust among Population Groups of a Medical Avatar Supported by Large Language Models with Retrieval Augmented Generation"
+    },
+    {
+     "rank": 14,
+     "arxiv_id": "2511.13458",
+     "title": "Trust in Vision-Language Models: Insights from a Participatory User Workshop"
+    },
+    {
+     "rank": 15,
+     "arxiv_id": "2604.15316",
+     "title": "Anthropomorphism and Trust in Human-Large Language Model interactions"
+    },
+    {
+     "rank": 16,
+     "arxiv_id": "2612.10045",
+     "title": "The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor"
+    },
+    {
+     "rank": 17,
+     "arxiv_id": "2608.23345",
+     "title": "Beyond the Mirror: Balancing Interaction Modality and Avatar Fidelity in Public 3D Virtual Try-On Systems"
+    },
+    {
+     "rank": 18,
+     "arxiv_id": "2512.17898",
+     "title": "Humanlike AI Design Increases Anthropomorphism but Yields Divergent Outcomes on Engagement and Trust Globally"
+    },
+    {
+     "rank": 19,
+     "arxiv_id": "2409.18941",
+     "title": "Building Trust Through Voice: How Vocal Tone Impacts User Perception of Attractiveness of Voice Assistants"
+    },
+    {
+     "rank": 20,
+     "arxiv_id": "2611.28017",
+     "title": "When Modalities (Dis)Agree: How Decomposing Multi-Modal AI Advice Shapes Appropriate Reliance"
+    },
+    {
+     "rank": 21,
+     "arxiv_id": "2411.09066",
+     "title": "A multidimensional measurement of photorealistic avatar quality of experience"
+    },
+    {
+     "rank": 22,
+     "arxiv_id": "2603.18868",
+     "title": "Through the Looking-Glass: AI-Mediated Video Communication Reduces Interpersonal Trust and Confidence in Judgments"
+    },
+    {
+     "rank": 23,
+     "arxiv_id": "2507.04667",
+     "title": "What's Making That Sound Right Now? Video-centric Audio-Visual Localization"
+    },
+    {
+     "rank": 24,
+     "arxiv_id": "2211.12900",
+     "title": "Ignorance is Bliss? The Effect of Explanations on Perceptions of Voice Assistants"
+    },
+    {
+     "rank": 25,
+     "arxiv_id": "2407.04258",
+     "title": "Reinforcement Learning for Unsupervised Video Summarization with Reward Generator Training"
+    },
+    {
+     "rank": 26,
+     "arxiv_id": "2408.13970",
+     "title": "Anonymization of Voices in Spaces for Civic Dialogue: Measuring Impact on Empathy, Trust, and Feeling Heard"
+    },
+    {
+     "rank": 27,
+     "arxiv_id": "2611.37452",
+     "title": "When Does Temporal Grounding Help Video Reasoning?"
+    },
+    {
+     "rank": 28,
+     "arxiv_id": "2609.09713",
+     "title": "How Far Do Capability Cues Travel? Anthropomorphism and Differentiated Trust in a Platform-Embedded AI Assistant"
+    },
+    {
+     "rank": 29,
+     "arxiv_id": "2604.14888",
+     "title": "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models"
+    },
+    {
+     "rank": 30,
+     "arxiv_id": "2601.06172",
+     "title": "The Psychology of Learning from Machines: Anthropomorphic AI and the Paradox of Automation in Education"
+    },
+    {
+     "rank": 31,
+     "arxiv_id": "2512.07357",
+     "title": "Size Matters: The Impact of Avatar Size on User Experience in Healthcare Applications"
+    },
+    {
+     "rank": 32,
+     "arxiv_id": "2507.17029",
+     "title": "StreamME: Simplify 3D Gaussian Avatar within Live Stream"
+    },
+    {
+     "rank": 33,
+     "arxiv_id": "2507.06060",
+     "title": "VisualSpeaker: Visually-Guided 3D Avatar Lip Synthesis"
+    },
+    {
+     "rank": 34,
+     "arxiv_id": "2602.07179",
+     "title": "An Information-Theoretic Framework for Comparing Voice and Text Explainability"
+    },
+    {
+     "rank": 35,
+     "arxiv_id": "2611.26972",
+     "title": "When Perception Collides with Priors: Diagnosing Modal Polarization in Video Understanding Models"
+    },
+    {
+     "rank": 36,
+     "arxiv_id": "2003.02986",
+     "title": "Challenges in Supporting Exploratory Search through Voice Assistants"
+    },
+    {
+     "rank": 37,
+     "arxiv_id": "2609.21799",
+     "title": "Comparing Hand and Controller Avatars with Hand Tracking and Controller-Based Interaction"
+    },
+    {
+     "rank": 38,
+     "arxiv_id": "2606.12805",
+     "title": "Exploring How Agent Voice Accents Shape Human-AI Collaboration in K-12 Group Learning"
+    },
+    {
+     "rank": 39,
+     "arxiv_id": "2608.00076",
+     "title": "Which Modality Decides? Counterfactual Modality Attribution for Multimodal Classifiers"
+    },
+    {
+     "rank": 40,
+     "arxiv_id": "2504.14432",
+     "title": "ResNetVLLM -- Multi-modal Vision LLM for the Video Understanding Task"
+    },
+    {
+     "rank": 41,
+     "arxiv_id": "2508.17573",
+     "title": "Humanizing Machines: Rethinking LLM Anthropomorphism Through a Multi-Level Framework of Design"
+    },
+    {
+     "rank": 42,
+     "arxiv_id": "2605.16578",
+     "title": "Voice \"Cloning\" is Style Transfer"
+    },
+    {
+     "rank": 43,
+     "arxiv_id": "2506.09160",
+     "title": "Understanding Human-AI Trust in Education"
+    },
+    {
+     "rank": 44,
+     "arxiv_id": "2509.04356",
+     "title": "SRWToolkit: An Open Source Wizard of Oz Toolkit to Create Social Robotic Avatars"
+    },
+    {
+     "rank": 45,
+     "arxiv_id": "2607.22377",
+     "title": "Kutti AI: A Voice-First, Offline-Capable Learning Companion with Real-Time Struggle Detection for Visually-Impaired Children"
+    },
+    {
+     "rank": 46,
+     "arxiv_id": "2604.00187",
+     "title": "Explainable AI for Blind and Low-Vision Users: Navigating Trust, Modality, and Interpretability in the Agentic Era"
+    },
+    {
+     "rank": 47,
+     "arxiv_id": "1911.13248",
+     "title": "To Trust, or Not to Trust? A Study of Human Bias in Automated Video Interview Assessments"
+    },
+    {
+     "rank": 48,
+     "arxiv_id": "2206.15430",
+     "title": "Evaluation of Performance-Trust vs Moral-Trust Violation in 3D Environment"
+    },
+    {
+     "rank": 49,
+     "arxiv_id": "2604.06187",
+     "title": "Skin-Deep Bias: How Avatar Appearances Shape Perceptions of AI Hiring"
+    },
+    {
+     "rank": 50,
+     "arxiv_id": "2606.30942",
+     "title": "Anthropomorphism in AI Companion Communities: Age, Gender, and Emotional Correlates"
+    },
+    {
+     "rank": 51,
+     "arxiv_id": "2307.02924",
+     "title": "The Emotional Dilemma: Influence of a Human-like Robot on Trust and Cooperation"
+    },
+    {
+     "rank": 52,
+     "arxiv_id": "2511.16769",
+     "title": "Trust in AI emerges from distrust in humans: A machine learning study on decision-making guidance"
+    },
+    {
+     "rank": 53,
+     "arxiv_id": "2307.15220",
+     "title": "Learning Multi-modal Representations by Watching Hundreds of Surgical Video Lectures"
+    },
+    {
+     "rank": 54,
+     "arxiv_id": "2203.12687",
+     "title": "Trust in AI and Its Role in the Acceptance of AI Technologies"
+    },
+    {
+     "rank": 55,
+     "arxiv_id": "2509.12831",
+     "title": "A Lightweight Pipeline for Noisy Speech Voice Cloning and Accurate Lip Sync Synthesis"
+    },
+    {
+     "rank": 56,
+     "arxiv_id": "2112.13144",
+     "title": "SoK: A Study of the Security on Voice Processing Systems"
+    },
+    {
+     "rank": 57,
+     "arxiv_id": "2401.13970",
+     "title": "CUI@CHI 2024: Building Trust in CUIs-From Design to Deployment"
+    },
+    {
+     "rank": 58,
+     "arxiv_id": "2305.09800",
+     "title": "Mirages: On Anthropomorphism in Dialogue Systems"
+    },
+    {
+     "rank": 59,
+     "arxiv_id": "2012.10210",
+     "title": "On Modality Bias in the TVQA Dataset"
+    },
+    {
+     "rank": 60,
+     "arxiv_id": "2003.02976",
+     "title": "Designing for Employee Voice"
+    },
+    {
+     "rank": 61,
+     "arxiv_id": "2605.05611",
+     "title": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning"
+    },
+    {
+     "rank": 62,
+     "arxiv_id": "2410.11682",
+     "title": "SurFhead: Affine Rig Blending for Geometrically Accurate 2D Gaussian Surfel Head Avatars"
+    },
+    {
+     "rank": 63,
+     "arxiv_id": "2401.13689",
+     "title": "Trusting AI in High-stake Decision Making"
+    },
+    {
+     "rank": 64,
+     "arxiv_id": "2606.13035",
+     "title": "TetherCache: Stabilizing Autoregressive Long-Form Video Generation with Gated Recall and Trusted Alignment"
+    },
+    {
+     "rank": 65,
+     "arxiv_id": "2507.15269",
+     "title": "Conditional Video Generation for High-Efficiency Video Compression"
+    },
+    {
+     "rank": 66,
+     "arxiv_id": "2501.03441",
+     "title": "Finding A Voice: Exploring the Potential of African American Dialect and Voice Generation for Chatbots"
+    },
+    {
+     "rank": 67,
+     "arxiv_id": "2602.03098",
+     "title": "TextME: Bridging Unseen Modalities Through Text Descriptions"
+    },
+    {
+     "rank": 68,
+     "arxiv_id": "1909.05160",
+     "title": "Trust and Cognitive Load During Human-Robot Interaction"
+    },
+    {
+     "rank": 69,
+     "arxiv_id": "2406.09037",
+     "title": "Evaluating Privacy, Security, and Trust Perceptions in Conversational AI: A Systematic Review"
+    },
+    {
+     "rank": 70,
+     "arxiv_id": "2608.21220",
+     "title": "Who Trusts AI with Their Emotions? Trust Formation and Sociodemographic Variation in LLM Use for Emotional Support"
+    },
+    {
+     "rank": 71,
+     "arxiv_id": "2604.12518",
+     "title": "Enhance-then-Balance Modality Collaboration for Robust Multimodal Sentiment Analysis"
+    },
+    {
+     "rank": 72,
+     "arxiv_id": "2603.11303",
+     "title": "Bridging the Cognitive Gap: Co-Designing and Evaluating a Voice-Enabled Community Chatbot for Older Adults"
+    },
+    {
+     "rank": 73,
+     "arxiv_id": "2310.06546",
+     "title": "AutoCycle-VC: Towards Bottleneck-Independent Zero-Shot Cross-Lingual Voice Conversion"
+    },
+    {
+     "rank": 74,
+     "arxiv_id": "2608.17205",
+     "title": "Which Source Wins? Task-Dependent Reliance in Vision-Language Models"
+    },
+    {
+     "rank": 75,
+     "arxiv_id": "2605.13574",
+     "title": "Beyond Anthropomorphism: Exploring the Roles of Perceived Non-humanity and Structural Similarity in Deep Self-Disclosure Toward Generative AI"
+    },
+    {
+     "rank": 76,
+     "arxiv_id": "2609.31967",
+     "title": "IndicFDB: Benchmarking Full-Duplex Voice Agents across Indian Languages"
+    },
+    {
+     "rank": 77,
+     "arxiv_id": "2310.04794",
+     "title": "Validating Drone Trust Testing in Navigation Deviation Cases in Simulation"
+    },
+    {
+     "rank": 78,
+     "arxiv_id": "2501.12431",
+     "title": "Modality Interactive Mixture-of-Experts for Fake News Detection"
+    },
+    {
+     "rank": 79,
+     "arxiv_id": "2507.00907",
+     "title": "The Age of Sensorial Zero Trust: Why We Can No Longer Trust Our Senses"
+    },
+    {
+     "rank": 80,
+     "arxiv_id": "2502.15367",
+     "title": "Advancing User-Voice Interaction: Exploring Emotion-Aware Voice Assistants Through a Role-Swapping Approach"
+    },
+    {
+     "rank": 81,
+     "arxiv_id": "2604.13067",
+     "title": "From Seeing it to Experiencing it: Interactive Evaluation of Intersectional Voice Bias in Human-AI Speech Interaction"
+    },
+    {
+     "rank": 82,
+     "arxiv_id": "2506.07363",
+     "title": "Deepfake Technology Unveiled: The Commoditization of AI and Its Impact on Digital Trust"
+    },
+    {
+     "rank": 83,
+     "arxiv_id": "2409.17596",
+     "title": "Subjective and Objective Quality-of-Experience Evaluation Study for Live Video Streaming"
+    },
+    {
+     "rank": 84,
+     "arxiv_id": "2608.03475",
+     "title": "Adaptive Modality Reliability Diagnosis and Restoration for Robust Multimodal Intent Recognition"
+    },
+    {
+     "rank": 85,
+     "arxiv_id": "2506.16677",
+     "title": "PPTP: Performance-Guided Physiological Signal-Based Trust Prediction in Human-Robot Collaboration"
+    },
+    {
+     "rank": 86,
+     "arxiv_id": "2509.10749",
+     "title": "Remotely Seeing Is Believing: How Trust in Cyber-Physical Systems Evolves Through Virtual Observation"
+    },
+    {
+     "rank": 87,
+     "arxiv_id": "2408.08438",
+     "title": "Voicing Uncertainty: How Speech, Text, and Visualizations Influence Decisions with Data Uncertainty"
+    },
+    {
+     "rank": 88,
+     "arxiv_id": "2602.02060",
+     "title": "FiLoRA: Focus-and-Ignore LoRA for Controllable Feature Reliance"
+    },
+    {
+     "rank": 89,
+     "arxiv_id": "2112.04095",
+     "title": "An Investigation of Drivers' Dynamic Situational Trust in Conditionally Automated Driving"
+    },
+    {
+     "rank": 90,
+     "arxiv_id": "2609.36798",
+     "title": "Seeing What Should Be Heard: Diagnosing and Repairing Cross-Modal Shortcuts in Omni-Modal LLMs"
+    },
+    {
+     "rank": 91,
+     "arxiv_id": "2509.23499",
+     "title": "Multi-modal Data Spectrum: Multi-modal Datasets are Multi-dimensional"
+    },
+    {
+     "rank": 92,
+     "arxiv_id": "2505.05318",
+     "title": "Mapping User Trust in Vision Language Models: Research Landscape, Challenges, and Prospects"
+    },
+    {
+     "rank": 93,
+     "arxiv_id": "2605.10815",
+     "title": "Probing Cross-modal Information Hubs in Audio-Visual LLMs"
+    },
+    {
+     "rank": 94,
+     "arxiv_id": "2608.05131",
+     "title": "OPD-V: Visual On-Policy Self-Distillation with Modality Balance"
+    },
+    {
+     "rank": 95,
+     "arxiv_id": "2512.06040",
+     "title": "Audio Physical Dynamics Inspired Deepfake Detection for Voice Authentication Systems"
+    },
+    {
+     "rank": 96,
+     "arxiv_id": "2606.00959",
+     "title": "Towards Understanding Modality Interaction in Multimodal Language Models via Partial Information Decomposition"
+    },
+    {
+     "rank": 97,
+     "arxiv_id": "2505.23397",
+     "title": "A Unified Framework for Human AI Collaboration in Security Operations Centers with Trusted Autonomy"
+    },
+    {
+     "rank": 98,
+     "arxiv_id": "2608.21177",
+     "title": "From Search Agents to Dissemination Interfaces: Understanding Human Trust in Health Information from Conversational Search"
+    },
+    {
+     "rank": 99,
+     "arxiv_id": "2611.11907",
+     "title": "Layer Roles Matter: Mitigating Modality Imbalance in Multimodal Emotion Reasoning via Adaptive Layer Profiling"
+    },
+    {
+     "rank": 100,
+     "arxiv_id": "2303.09711",
+     "title": "Trust in Shared Automated Vehicles: Study on Two Mobility Platforms"
+    }
+   ],
+   "in_db_arxiv_ids": [
+    "2503.16114",
+    "2303.00164",
+    "2108.01923",
+    "2202.01077",
+    "2302.08064",
+    "2208.14637",
+    "2611.21379",
+    "2602.13625",
+    "2404.16047",
+    "2405.06079",
+    "2211.10045",
+    "2401.04543",
+    "2510.15531",
+    "2511.13458",
+    "2604.15316",
+    "2612.10045",
+    "2608.23345",
+    "2512.17898",
+    "2409.18941",
+    "2611.28017",
+    "2411.09066",
+    "2603.18868",
+    "2507.04667",
+    "2211.12900",
+    "2407.04258",
+    "2408.13970",
+    "2611.37452",
+    "2609.09713",
+    "2604.14888",
+    "2601.06172",
+    "2512.07357",
+    "2507.17029",
+    "2507.06060",
+    "2602.07179",
+    "2611.26972",
+    "2003.02986",
+    "2609.21799",
+    "2606.12805",
+    "2608.00076",
+    "2504.14432",
+    "2508.17573",
+    "2605.16578",
+    "2506.09160",
+    "2509.04356",
+    "2607.22377",
+    "2604.00187",
+    "1911.13248",
+    "2206.15430",
+    "2604.06187",
+    "2606.30942",
+    "2307.02924",
+    "2511.16769",
+    "2307.15220",
+    "2203.12687",
+    "2509.12831",
+    "2112.13144",
+    "2401.13970",
+    "2305.09800",
+    "2012.10210",
+    "2003.02976",
+    "2605.05611",
+    "2410.11682",
+    "2401.13689",
+    "2606.13035",
+    "2507.15269",
+    "2501.03441",
+    "2602.03098",
+    "1909.05160",
+    "2406.09037",
+    "2608.21220",
+    "2604.12518",
+    "2603.11303",
+    "2310.06546",
+    "2608.17205",
+    "2605.13574",
+    "2609.31967",
+    "2310.04794",
+    "2501.12431",
+    "2507.00907",
+    "2502.15367",
+    "2604.13067",
+    "2506.07363",
+    "2409.17596",
+    "2608.03475",
+    "2506.16677",
+    "2509.10749",
+    "2408.08438",
+    "2602.02060",
+    "2112.04095",
+    "2609.36798",
+    "2509.23499",
+    "2505.05318",
+    "2605.10815",
+    "2608.05131",
+    "2512.06040",
+    "2606.00959",
+    "2505.23397",
+    "2608.21177",
+    "2611.11907",
+    "2303.09711"
+   ]
+  },
+  {
+   "name": "h2_wrong_advice_overreliance",
+   "hypothesis": "H2",
+   "query": "(all:\"misinformation\" OR all:\"incorrect\" OR all:\"wrong\" OR all:\"error\") AND (all:\"advice\" OR all:\"answer\" OR all:\"suggestion\") AND (all:\"overreliance\" OR all:\"automation bias\" OR all:\"blind trust\" OR all:\"override\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+   "reported_total": 77,
+   "sample_size": 77,
+   "results": [
+    {
+     "rank": 1,
+     "arxiv_id": "2609.36855",
+     "title": "When Upstream Messages Override Correct Answers: A Controlled Study of Multi-Agent LLM Collaboration"
+    },
+    {
+     "rank": 2,
+     "arxiv_id": "2603.11821",
+     "title": "Stuck on Suggestions: Automation Bias, the Anchoring Effect, and the Factors That Shape Them in Computational Pathology"
+    },
+    {
+     "rank": 3,
+     "arxiv_id": "2504.00374",
+     "title": "When Persuasion Overrides Truth in Multi-Agent LLM Debates: Introducing a Confidence-Weighted Persuasion Override Rate (CW-POR)"
+    },
+    {
+     "rank": 4,
+     "arxiv_id": "2509.08010",
+     "title": "Measuring and mitigating overreliance to build human-compatible AI"
+    },
+    {
+     "rank": 5,
+     "arxiv_id": "2501.10316",
+     "title": "Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented Conversational AI Through Accountability Modeling"
+    },
+    {
+     "rank": 6,
+     "arxiv_id": "2611.31165",
+     "title": "When Does Overriding the Majority Vote Help?"
+    },
+    {
+     "rank": 7,
+     "arxiv_id": "2212.06823",
+     "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making"
+    },
+    {
+     "rank": 8,
+     "arxiv_id": "2609.05587",
+     "title": "Agents' Overreliance on Unreliable Tools"
+    },
+    {
+     "rank": 9,
+     "arxiv_id": "2102.09692",
+     "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making"
+    },
+    {
+     "rank": 10,
+     "arxiv_id": "2611.38980",
+     "title": "BTS: Blind Trust Syndrome in Vision-Language Models (VLMs) via Pointwise Mutual Information and Image-Free Contrastive Decoding"
+    },
+    {
+     "rank": 11,
+     "arxiv_id": "2508.21380",
+     "title": "The Algorithm Is Not the Behavior: Learned Priors Override Look-Ahead in a Chess-Playing Neural Network"
+    },
+    {
+     "rank": 12,
+     "arxiv_id": "2611.28017",
+     "title": "When Modalities (Dis)Agree: How Decomposing Multi-Modal AI Advice Shapes Appropriate Reliance"
+    },
+    {
+     "rank": 13,
+     "arxiv_id": "1808.04096",
+     "title": "Directed Policy Gradient for Safe Reinforcement Learning with Human Advice"
+    },
+    {
+     "rank": 14,
+     "arxiv_id": "2611.35203",
+     "title": "Advising or Convincing? Language Models Covertly Steer Advice Toward Their Own Opinions"
+    },
+    {
+     "rank": 15,
+     "arxiv_id": "2601.19202",
+     "title": "Do Images Speak Louder than Words? Investigating the Effect of Textual Misinformation in VLMs"
+    },
+    {
+     "rank": 16,
+     "arxiv_id": "2509.08514",
+     "title": "Bias in the Loop: How Humans Evaluate AI-Generated Suggestions"
+    },
+    {
+     "rank": 17,
+     "arxiv_id": "2502.12964",
+     "title": "Trust Me, I'm Wrong: LLMs Hallucinate with Certainty Despite Knowing the Answer"
+    },
+    {
+     "rank": 18,
+     "arxiv_id": "2609.31342",
+     "title": "Stale-Document Poisoning: When Outdated Retrieval Overrides Correct Model Answers"
+    },
+    {
+     "rank": 19,
+     "arxiv_id": "2512.21422",
+     "title": "Teaching People LLM's Errors and Getting it Right"
+    },
+    {
+     "rank": 20,
+     "arxiv_id": "2603.05229",
+     "title": "Not All Trust is the Same: Effects of Decision Workflow and Explanations in Human-AI Decision Making"
+    },
+    {
+     "rank": 21,
+     "arxiv_id": "2301.07255",
+     "title": "Understanding the Role of Human Intuition on Reliance in Human-AI Decision-Making with Explanations"
+    },
+    {
+     "rank": 22,
+     "arxiv_id": "2511.19940",
+     "title": "Editing with AI: How Doctors Refine LLM-Generated Answers to Patient Queries"
+    },
+    {
+     "rank": 23,
+     "arxiv_id": "2405.00623",
+     "title": "\"I'm Not Sure, But...\": Examining the Impact of Large Language Models' Uncertainty Expression on User Reliance and Trust"
+    },
+    {
+     "rank": 24,
+     "arxiv_id": "2404.10198",
+     "title": "ClashEval: Quantifying the tug-of-war between an LLM's internal prior and external evidence"
+    },
+    {
+     "rank": 25,
+     "arxiv_id": "2612.15019",
+     "title": "Assessment of VIGIL Care, a Rule-Based Computerized System to Support the Nursing Process: A Randomized Controlled Trial"
+    },
+    {
+     "rank": 26,
+     "arxiv_id": "2304.08804",
+     "title": "AI Reliance and Decision Quality: Fundamentals, Interdependence, and the Effects of Interventions"
+    },
+    {
+     "rank": 27,
+     "arxiv_id": "2509.15575",
+     "title": "Trade-offs in Social-Norm Framings for Health Chatbots: Balancing Trust and Preference"
+    },
+    {
+     "rank": 28,
+     "arxiv_id": "2611.14833",
+     "title": "Do People Trust AI Assistants Even When They Are Consistently Wrong?"
+    },
+    {
+     "rank": 29,
+     "arxiv_id": "2506.13845",
+     "title": "Students' Reliance on AI in Higher Education: Identifying Contributing Factors"
+    },
+    {
+     "rank": 30,
+     "arxiv_id": "2606.07783",
+     "title": "Evaluating RAG Reliability under Clean, Misleading, and Mixed Retrieval"
+    },
+    {
+     "rank": 31,
+     "arxiv_id": "2605.28498",
+     "title": "The Decision to Verify: How Warmth and User Characteristics Shape Reliance on Conversational Agents for Information Search"
+    },
+    {
+     "rank": 32,
+     "arxiv_id": "2502.08554",
+     "title": "Fostering Appropriate Reliance on Large Language Models: The Role of Explanations, Sources, and Inconsistencies"
+    },
+    {
+     "rank": 33,
+     "arxiv_id": "2611.40251",
+     "title": "Large-Language Models Validate the Cognitive Reflection Test"
+    },
+    {
+     "rank": 34,
+     "arxiv_id": "2610.11183",
+     "title": "RAG-Stress: Probing the Limits of Evidence Reliance in Retrieval-Augmented Generation"
+    },
+    {
+     "rank": 35,
+     "arxiv_id": "2604.22764",
+     "title": "Implicit Humanization in Everyday LLM Moral Judgments"
+    },
+    {
+     "rank": 36,
+     "arxiv_id": "2605.05686",
+     "title": "The Circuit Basis of Metacognitive Failure in Language Models: Interference and Hallucination"
+    },
+    {
+     "rank": 37,
+     "arxiv_id": "2409.00113",
+     "title": "Wait, that's not an option: LLMs Robustness with Incorrect Multiple-Choice Options"
+    },
+    {
+     "rank": 38,
+     "arxiv_id": "2606.18656",
+     "title": "The Wrong Kind of Right: Quantifying and Localizing Misfired Alignment in LLMs"
+    },
+    {
+     "rank": 39,
+     "arxiv_id": "2607.00420",
+     "title": "A Simple Solution to Improving Human Supervision of Algorithms: Evidence from Smart Vending"
+    },
+    {
+     "rank": 40,
+     "arxiv_id": "2503.06709",
+     "title": "Delusions of Large Language Models"
+    },
+    {
+     "rank": 41,
+     "arxiv_id": "2603.01190",
+     "title": "Reasoning or Rationalization? The Role of Justifications in Masked Diffusion Models for Fact Verification"
+    },
+    {
+     "rank": 42,
+     "arxiv_id": "2604.01114",
+     "title": "Trust and Reliance on AI in Education: AI Literacy and Need for Cognition as Moderators"
+    },
+    {
+     "rank": 43,
+     "arxiv_id": "2604.03237",
+     "title": "Supporting Calibrated Reliance in AI-Assisted Decision-Making: Different Strategies for Different Tasks"
+    },
+    {
+     "rank": 44,
+     "arxiv_id": "2308.04375",
+     "title": "Understanding the Effect of Counterfactual Explanations on Trust and Reliance on AI for Human-AI Collaborative Clinical Decision Making"
+    },
+    {
+     "rank": 45,
+     "arxiv_id": "2608.07813",
+     "title": "When the Judge Should Not Decide: Evidence-Locked, Non-Compensatory Selection Bounds LLM-Judge Failure in Reasoning Pipelines"
+    },
+    {
+     "rank": 46,
+     "arxiv_id": "2611.34068",
+     "title": "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
+    },
+    {
+     "rank": 47,
+     "arxiv_id": "2307.01135",
+     "title": "ChatGPT vs. Google: A Comparative Study of Search Performance and User Experience"
+    },
+    {
+     "rank": 48,
+     "arxiv_id": "2609.15530",
+     "title": "Option-Aware Retrieval and Task-Specific VLM Adaptation for Medical VQA"
+    },
+    {
+     "rank": 49,
+     "arxiv_id": "2607.07961",
+     "title": "The Behavioural Reflection Test: A time-efficient measure of reflective reasoning in morally and epistemically charged decisions"
+    },
+    {
+     "rank": 50,
+     "arxiv_id": "2410.22315",
+     "title": "Natural Language Inference Improves Compositionality in Vision-Language Models"
+    },
+    {
+     "rank": 51,
+     "arxiv_id": "2512.12500",
+     "title": "Explainable AI as a Double-Edged Sword in Dermatology: The Impact on Clinicians versus The Public"
+    },
+    {
+     "rank": 52,
+     "arxiv_id": "2608.03691",
+     "title": "Pattern over Pixels: Measuring Pattern Completion Bias in Multimodal Code Generation"
+    },
+    {
+     "rank": 53,
+     "arxiv_id": "2511.01363",
+     "title": "Automatic Minds: Cognitive Parallels Between Hypnotic States and Large Language Model Processing"
+    },
+    {
+     "rank": 54,
+     "arxiv_id": "2608.18106",
+     "title": "Different Facets of Verbalised Overconfidence: an Interpretability Study"
+    },
+    {
+     "rank": 55,
+     "arxiv_id": "2605.04070",
+     "title": "Toward Human-AI Complementarity Across Diverse Tasks"
+    },
+    {
+     "rank": 56,
+     "arxiv_id": "2501.16627",
+     "title": "Engaging with AI: How Interface Design Shapes Human-AI Collaboration in High-Stakes Decision-Making"
+    },
+    {
+     "rank": 57,
+     "arxiv_id": "2611.24330",
+     "title": "Can Weight-Space Programming Alter Learned Ethical Priorities?"
+    },
+    {
+     "rank": 58,
+     "arxiv_id": "2403.06710",
+     "title": "HILL: A Hallucination Identifier for Large Language Models"
+    },
+    {
+     "rank": 59,
+     "arxiv_id": "2609.03586",
+     "title": "The Attention Triangle in Audio-Video Models"
+    },
+    {
+     "rank": 60,
+     "arxiv_id": "2604.13418",
+     "title": "MERRIN: A Benchmark for Multimodal Evidence Retrieval and Reasoning in Noisy Web Environments"
+    },
+    {
+     "rank": 61,
+     "arxiv_id": "2603.06253",
+     "title": "Skill-Adaptive Ghost Instructors: Enhancing Retention and Reducing Over-Reliance in VR Piano Learning"
+    },
+    {
+     "rank": 62,
+     "arxiv_id": "2608.17809",
+     "title": "Whether LLMs Can Navigate Beliefs and Facts Depends on How You Phrase It"
+    },
+    {
+     "rank": 63,
+     "arxiv_id": "2607.29240",
+     "title": "When Model Priors Conflict with Visual Evidence: Mitigating Commonsense-Driven Hallucinations by Selective Prior Calibration"
+    },
+    {
+     "rank": 64,
+     "arxiv_id": "2608.08254",
+     "title": "Your Prompt Is Not the Only Prompt: How Much Do LLMs Weight Structured-Output Schema Descriptions?"
+    },
+    {
+     "rank": 65,
+     "arxiv_id": "2510.03884",
+     "title": "Teaching with AI: A Systematic Review of Chatbots, Generative Tools, and Tutoring Systems in Programming Education"
+    },
+    {
+     "rank": 66,
+     "arxiv_id": "2512.23835",
+     "title": "Explaining News Bias Detection: A Comparative SHAP Analysis of Transformer Model Decision Mechanisms"
+    },
+    {
+     "rank": 67,
+     "arxiv_id": "2606.06941",
+     "title": "Quantum-Inspired Trace-Augmented Evidence Selection for Reasoning over Structured Hypothesis Spaces"
+    },
+    {
+     "rank": 68,
+     "arxiv_id": "2610.00024",
+     "title": "Encoded but Disconnected: Decomposing Vision-Language Model Failures under a Patching Null"
+    },
+    {
+     "rank": 69,
+     "arxiv_id": "2604.14169",
+     "title": "Chronological Knowledge Retrieval: A Retrieval-Augmented Generation Approach to Construction Project Documentation"
+    },
+    {
+     "rank": 70,
+     "arxiv_id": "2402.14903",
+     "title": "Tokenization counts: the impact of tokenization on arithmetic in frontier LLMs"
+    },
+    {
+     "rank": 71,
+     "arxiv_id": "2606.21620",
+     "title": "Voluntary Triggering of Shared-Autonomous Prosthetic Control via IMU-Based Motion Gestures"
+    },
+    {
+     "rank": 72,
+     "arxiv_id": "2609.22942",
+     "title": "An Evolutionary Agentic Approach for Open-ended Image Quality Perception"
+    },
+    {
+     "rank": 73,
+     "arxiv_id": "2609.02246",
+     "title": "LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails"
+    },
+    {
+     "rank": 74,
+     "arxiv_id": "2611.38120",
+     "title": "Seeing or Guessing? An Empirical Study of Spatial Bias in Vision-Language Models via Counterfactuals"
+    },
+    {
+     "rank": 75,
+     "arxiv_id": "2610.30491",
+     "title": "What the Trace Shows and What the Label Says: Auditing Behavioral Detectors in Agent Evaluation"
+    },
+    {
+     "rank": 76,
+     "arxiv_id": "2609.01352",
+     "title": "CHARM: Character Hallucination for Multicultural Role Play Benchmark"
+    },
+    {
+     "rank": 77,
+     "arxiv_id": "2607.01359",
+     "title": "Mitigating Confirmation Bias through Hand-Drawing Videos"
+    }
+   ],
+   "in_db_arxiv_ids": [
+    "2609.36855",
+    "2603.11821",
+    "2504.00374",
+    "2509.08010",
+    "2501.10316",
+    "2611.31165",
+    "2212.06823",
+    "2609.05587",
+    "2102.09692",
+    "2611.38980",
+    "2508.21380",
+    "2611.28017",
+    "1808.04096",
+    "2611.35203",
+    "2601.19202",
+    "2509.08514",
+    "2502.12964",
+    "2609.31342",
+    "2512.21422",
+    "2603.05229",
+    "2301.07255",
+    "2511.19940",
+    "2405.00623",
+    "2404.10198",
+    "2304.08804",
+    "2509.15575",
+    "2611.14833",
+    "2506.13845",
+    "2606.07783",
+    "2605.28498",
+    "2502.08554",
+    "2611.40251",
+    "2610.11183",
+    "2604.22764",
+    "2605.05686",
+    "2409.00113",
+    "2606.18656",
+    "2607.00420",
+    "2503.06709",
+    "2603.01190",
+    "2604.01114",
+    "2604.03237",
+    "2308.04375",
+    "2608.07813",
+    "2611.34068",
+    "2307.01135",
+    "2609.15530",
+    "2607.07961",
+    "2410.22315",
+    "2512.12500",
+    "2608.03691",
+    "2511.01363",
+    "2608.18106",
+    "2605.04070",
+    "2501.16627",
+    "2611.24330",
+    "2403.06710",
+    "2609.03586",
+    "2604.13418",
+    "2603.06253",
+    "2608.17809",
+    "2607.29240",
+    "2608.08254",
+    "2510.03884",
+    "2512.23835",
+    "2606.06941",
+    "2610.00024",
+    "2604.14169",
+    "2402.14903",
+    "2606.21620",
+    "2609.22942",
+    "2609.02246",
+    "2611.38120",
+    "2610.30491",
+    "2609.01352",
+    "2607.01359"
+   ]
+  },
+  {
+   "name": "h3_self_check_metacognition",
+   "hypothesis": "H3",
+   "query": "(all:\"metacognition\" OR all:\"self-check\" OR all:\"verification\" OR all:\"calibration\") AND (all:\"large language model\" OR all:\"LLM\" OR all:\"chatbot\" OR all:\"AI assistant\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+   "reported_total": 7051,
+   "sample_size": 100,
+   "results": [
+    {
+     "rank": 1,
+     "arxiv_id": "2508.16889",
+     "title": "ObjexMT: Objective Extraction and Metacognitive Calibration for LLM-as-a-Judge under Multi-Turn Jailbreaks"
+    },
+    {
+     "rank": 2,
+     "arxiv_id": "2608.15400",
+     "title": "Implementation of a Metacognition Framework for Self-Awareness and Self-Regulation in Ensembles of LLMs"
+    },
+    {
+     "rank": 3,
+     "arxiv_id": "2504.14045",
+     "title": "Metacognition and Uncertainty Communication in Humans and Large Language Models"
+    },
+    {
+     "rank": 4,
+     "arxiv_id": "2606.27409",
+     "title": "Delayed Verification Destabilizes Multi-Agent LLM Belief: Instability Thresholds and Optimal Corrector Placement"
+    },
+    {
+     "rank": 5,
+     "arxiv_id": "2606.14502",
+     "title": "From Chatbot to Digital Colleague: The Paradigm Shift Toward Persistent Autonomous AI"
+    },
+    {
+     "rank": 6,
+     "arxiv_id": "2605.09844",
+     "title": "The Metacognitive Probe: Five Behavioural Calibration Diagnostics for LLMs"
+    },
+    {
+     "rank": 7,
+     "arxiv_id": "2408.05568",
+     "title": "Metacognitive Myopia in Large Language Models"
+    },
+    {
+     "rank": 8,
+     "arxiv_id": "2604.19809",
+     "title": "MIRROR: A Hierarchical Benchmark for Metacognitive Calibration in Large Language Models"
+    },
+    {
+     "rank": 9,
+     "arxiv_id": "2607.05391",
+     "title": "LLM-as-a-Verifier: A General-Purpose Verification Framework"
+    },
+    {
+     "rank": 10,
+     "arxiv_id": "2410.03129",
+     "title": "ARB-LLM: Alternating Refined Binarizations for Large Language Models"
+    },
+    {
+     "rank": 11,
+     "arxiv_id": "2603.25112",
+     "title": "Do LLMs Know What They Know? Measuring Metacognitive Efficiency with Signal Detection Theory"
+    },
+    {
+     "rank": 12,
+     "arxiv_id": "2507.04410",
+     "title": "Multimedia Verification Through Multi-Agent Deep Research Multimodal Large Language Models"
+    },
+    {
+     "rank": 13,
+     "arxiv_id": "2606.11211",
+     "title": "Calibration Drift Under Reasoning: How Chain-of-Thought Budgets Induce Overconfidence in Large Language Models"
+    },
+    {
+     "rank": 14,
+     "arxiv_id": "2509.21545",
+     "title": "Evidence for Limited Metacognition in LLMs"
+    },
+    {
+     "rank": 15,
+     "arxiv_id": "2605.08942",
+     "title": "Decomposing and Steering Functional Metacognition in Large Language Models"
+    },
+    {
+     "rank": 16,
+     "arxiv_id": "2603.24579",
+     "title": "MARCH: Multi-Agent Reinforced Self-Check for LLM Hallucination"
+    },
+    {
+     "rank": 17,
+     "arxiv_id": "2510.05126",
+     "title": "Generalization of Fine-Tuned Uncertainty Communication and Metacognition in Large Language Models"
+    },
+    {
+     "rank": 18,
+     "arxiv_id": "2607.11881",
+     "title": "Metacognition in LLMs: Foundations, Progress, and Opportunities"
+    },
+    {
+     "rank": 19,
+     "arxiv_id": "2606.32032",
+     "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs"
+    },
+    {
+     "rank": 20,
+     "arxiv_id": "2605.30675",
+     "title": "Human-Alignment, Calibration, and Activation Patterns in Large Language Model Uncertainty"
+    },
+    {
+     "rank": 21,
+     "arxiv_id": "2611.02253",
+     "title": "Calibration-Constrained Diagnostics for Evaluating LLM Self-Evaluation"
+    },
+    {
+     "rank": 22,
+     "arxiv_id": "2609.22246",
+     "title": "The Corroboration Illusion: When More News Makes LLM Forecasts Less True"
+    },
+    {
+     "rank": 23,
+     "arxiv_id": "2602.18806",
+     "title": "Think$^{2}$: Grounded Metacognitive Reasoning in Large Language Models"
+    },
+    {
+     "rank": 24,
+     "arxiv_id": "2610.30945",
+     "title": "Metacognitive Scaffolds Create Productive Friction for AI-Assisted Knowledge Work"
+    },
+    {
+     "rank": 25,
+     "arxiv_id": "2604.10585",
+     "title": "Calibration Collapse Under Sycophancy Fine-Tuning: How Reward Hacking Breaks Uncertainty Quantification in LLMs"
+    },
+    {
+     "rank": 26,
+     "arxiv_id": "2504.10045",
+     "title": "CHARM: Calibrating Reward Models With Chatbot Arena Scores"
+    },
+    {
+     "rank": 27,
+     "arxiv_id": "2506.01266",
+     "title": "Detoxification of Large Language Models through Output-layer Fusion with a Calibration Model"
+    },
+    {
+     "rank": 28,
+     "arxiv_id": "2408.14317",
+     "title": "Claim Verification in the Age of Large Language Models: A Survey"
+    },
+    {
+     "rank": 29,
+     "arxiv_id": "2512.18841",
+     "title": "MDToC: Metacognitive Dynamic Tree of Concepts for Boosting Mathematical Problem-Solving of Large Language Models"
+    },
+    {
+     "rank": 30,
+     "arxiv_id": "2311.13240",
+     "title": "On the Calibration of Large Language Models and Alignment"
+    },
+    {
+     "rank": 31,
+     "arxiv_id": "2609.33886",
+     "title": "LLMs learn different forms of metacognition when trained to predict their own accuracy"
+    },
+    {
+     "rank": 32,
+     "arxiv_id": "2509.17995",
+     "title": "Variation in Verification: Understanding Verification Dynamics in Large Language Models"
+    },
+    {
+     "rank": 33,
+     "arxiv_id": "2507.20541",
+     "title": "MeLA: A Metacognitive LLM-Driven Architecture for Automatic Heuristic Design"
+    },
+    {
+     "rank": 34,
+     "arxiv_id": "2403.08819",
+     "title": "Thermometer: Towards Universal Calibration for Large Language Models"
+    },
+    {
+     "rank": 35,
+     "arxiv_id": "2406.01633",
+     "title": "On Overcoming Miscalibrated Conversational Priors in LLM-based Chatbots"
+    },
+    {
+     "rank": 36,
+     "arxiv_id": "2510.25015",
+     "title": "VeriStruct: AI-assisted Automated Verification of Data-Structure Modules in Verus"
+    },
+    {
+     "rank": 37,
+     "arxiv_id": "2608.19009",
+     "title": "Grading the Graders: Verification Autonomy Levels (L0-L5) for LLM Reasoning"
+    },
+    {
+     "rank": 38,
+     "arxiv_id": "2505.14899",
+     "title": "REFLEX: Metacognitive Reasoning for Reflective Zero-Shot Robotic Planning with Large Language Models"
+    },
+    {
+     "rank": 39,
+     "arxiv_id": "2406.11345",
+     "title": "Full-ECE: A Metric For Token-level Calibration on Large Language Models"
+    },
+    {
+     "rank": 40,
+     "arxiv_id": "2411.13343",
+     "title": "Fact-Level Confidence Calibration and Self-Correction"
+    },
+    {
+     "rank": 41,
+     "arxiv_id": "2602.13540",
+     "title": "On Calibration of Large Language Models: From Response To Capability"
+    },
+    {
+     "rank": 42,
+     "arxiv_id": "2605.14495",
+     "title": "Contestable Multi-Agent Debate with Arena-based Argumentative Computation for Multimedia Verification"
+    },
+    {
+     "rank": 43,
+     "arxiv_id": "2605.17292",
+     "title": "MetaCogAgent: A Metacognitive Multi-Agent LLM Framework with Self-Aware Task Delegation"
+    },
+    {
+     "rank": 44,
+     "arxiv_id": "2612.12036",
+     "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations"
+    },
+    {
+     "rank": 45,
+     "arxiv_id": "2502.19954",
+     "title": "Collaborative Stance Detection via Small-Large Language Model Consistency Verification"
+    },
+    {
+     "rank": 46,
+     "arxiv_id": "2603.09309",
+     "title": "Rescaling confidence: What scale design reveals about LLM metacognition"
+    },
+    {
+     "rank": 47,
+     "arxiv_id": "2507.22365",
+     "title": "Beyond Accuracy: How AI Metacognitive Sensitivity improves AI-assisted Decision Making"
+    },
+    {
+     "rank": 48,
+     "arxiv_id": "2402.11809",
+     "title": "Generation Meets Verification: Accelerating Large Language Model Inference with Smart Parallel Auto-Correct Decoding"
+    },
+    {
+     "rank": 49,
+     "arxiv_id": "2410.06707",
+     "title": "Calibrating Verbalized Probabilities for Large Language Models"
+    },
+    {
+     "rank": 50,
+     "arxiv_id": "2410.18764",
+     "title": "Task Calibration: Calibrating Large Language Models on Inference Tasks"
+    },
+    {
+     "rank": 51,
+     "arxiv_id": "2410.17711",
+     "title": "Beware of Calibration Data for Pruning Large Language Models"
+    },
+    {
+     "rank": 52,
+     "arxiv_id": "2608.14552",
+     "title": "Large Language Models Show Metacognitive Sensitivity in Medical Reasoning"
+    },
+    {
+     "rank": 53,
+     "arxiv_id": "2411.02454",
+     "title": "Graph-based Confidence Calibration for Large Language Models"
+    },
+    {
+     "rank": 54,
+     "arxiv_id": "2402.06544",
+     "title": "Calibrating Long-form Generations from Large Language Models"
+    },
+    {
+     "rank": 55,
+     "arxiv_id": "2402.13904",
+     "title": "Calibrating Large Language Models with Sample Consistency"
+    },
+    {
+     "rank": 56,
+     "arxiv_id": "2311.08298",
+     "title": "A Survey of Confidence Estimation and Calibration in Large Language Models"
+    },
+    {
+     "rank": 57,
+     "arxiv_id": "2406.02120",
+     "title": "Diver: Large Language Model Decoding with Span-Level Mutual Information Verification"
+    },
+    {
+     "rank": 58,
+     "arxiv_id": "2606.16368",
+     "title": "Evaluating LLM Personalization via Semantic Constraint Verification"
+    },
+    {
+     "rank": 59,
+     "arxiv_id": "2605.23909",
+     "title": "Confidence Calibration in Large Language Models"
+    },
+    {
+     "rank": 60,
+     "arxiv_id": "2511.08905",
+     "title": "iSeal: Encrypted Fingerprinting for Reliable LLM Ownership Verification"
+    },
+    {
+     "rank": 61,
+     "arxiv_id": "2512.03278",
+     "title": "Thucy: An LLM-based Multi-Agent System for Claim Verification across Relational Databases"
+    },
+    {
+     "rank": 62,
+     "arxiv_id": "2608.03626",
+     "title": "A Security-Oriented Lifecycle Model for Large Language Model Systems"
+    },
+    {
+     "rank": 63,
+     "arxiv_id": "2506.20415",
+     "title": "SV-LLM: An Agentic Approach for SoC Security Verification using Large Language Models"
+    },
+    {
+     "rank": 64,
+     "arxiv_id": "2305.09781",
+     "title": "SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification"
+    },
+    {
+     "rank": 65,
+     "arxiv_id": "2402.11626",
+     "title": "Metacognitive Retrieval-Augmented Large Language Models"
+    },
+    {
+     "rank": 66,
+     "arxiv_id": "2407.01122",
+     "title": "Calibrated Large Language Models for Binary Question Answering"
+    },
+    {
+     "rank": 67,
+     "arxiv_id": "2308.05342",
+     "title": "Metacognitive Prompting Improves Understanding in Large Language Models"
+    },
+    {
+     "rank": 68,
+     "arxiv_id": "2411.11247",
+     "title": "ZeFaV: Boosting Large Language Models for Zero-shot Fact Verification"
+    },
+    {
+     "rank": 69,
+     "arxiv_id": "2509.19557",
+     "title": "Confidence Calibration in Large Language Model-Based Entity Matching"
+    },
+    {
+     "rank": 70,
+     "arxiv_id": "2604.09529",
+     "title": "VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning"
+    },
+    {
+     "rank": 71,
+     "arxiv_id": "2406.04373",
+     "title": "VerilogReader: LLM-Aided Hardware Test Generation"
+    },
+    {
+     "rank": 72,
+     "arxiv_id": "2311.09180",
+     "title": "Pearl: Personalizing Large Language Model Writing Assistants with Generation-Calibrated Retrievers"
+    },
+    {
+     "rank": 73,
+     "arxiv_id": "2412.04509",
+     "title": "Pragmatic Metacognitive Prompting Improves LLM Performance on Sarcasm Detection"
+    },
+    {
+     "rank": 74,
+     "arxiv_id": "2411.01343",
+     "title": "AMREx: AMR for Explainable Fact Verification"
+    },
+    {
+     "rank": 75,
+     "arxiv_id": "2407.12021",
+     "title": "Adaptive Draft-Verification for Efficient Large Language Model Decoding"
+    },
+    {
+     "rank": 76,
+     "arxiv_id": "2410.09245",
+     "title": "Sui Generis: Large Language Models for Authorship Attribution and Verification in Latin"
+    },
+    {
+     "rank": 77,
+     "arxiv_id": "2510.10618",
+     "title": "Preserving LLM Capabilities through Calibration Data Curation: From Analysis to Optimization"
+    },
+    {
+     "rank": 78,
+     "arxiv_id": "2604.16009",
+     "title": "MEDLEY-BENCH: Benchmarking Behavioural Metacognition and Belief Revision Under Social Pressure in Large Language Models"
+    },
+    {
+     "rank": 79,
+     "arxiv_id": "2312.08642",
+     "title": "Metacognition-Enhanced Few-Shot Prompting With Positive Reinforcement"
+    },
+    {
+     "rank": 80,
+     "arxiv_id": "2502.14276",
+     "title": "STeCa: Step-level Trajectory Calibration for LLM Agent Learning"
+    },
+    {
+     "rank": 81,
+     "arxiv_id": "2504.02902",
+     "title": "Beyond Accuracy: The Role of Calibration in Self-Improving Large Language Models"
+    },
+    {
+     "rank": 82,
+     "arxiv_id": "2607.24761",
+     "title": "Verification Without Distrust: Reframing User-Side Oversight as Routine Epistemic Governance in Everyday Human-Chatbot Interaction"
+    },
+    {
+     "rank": 83,
+     "arxiv_id": "2603.11011",
+     "title": "Task-Aware Delegation Cues for LLM Agents"
+    },
+    {
+     "rank": 84,
+     "arxiv_id": "2604.15702",
+     "title": "The Metacognitive Monitoring Battery: A Cross-Domain Benchmark for LLM Self-Monitoring"
+    },
+    {
+     "rank": 85,
+     "arxiv_id": "2605.23384",
+     "title": "Metacognition as Reward: Reinforcing LLM Reasoning via Knowledge and Regulation Signals"
+    },
+    {
+     "rank": 86,
+     "arxiv_id": "2509.15826",
+     "title": "Campus AI vs. Commercial AI: Comparing How Students and Employees Perceive their University's LLM Chatbot vs. ChatGPT"
+    },
+    {
+     "rank": 87,
+     "arxiv_id": "2610.02695",
+     "title": "Test-time Calibration Learning for Large Language Model Reasoning"
+    },
+    {
+     "rank": 88,
+     "arxiv_id": "2508.09288",
+     "title": "Can AI Keep a Secret? Contextual Integrity Verification: A Provable Security Architecture for LLMs"
+    },
+    {
+     "rank": 89,
+     "arxiv_id": "2212.09561",
+     "title": "Large Language Models are Better Reasoners with Self-Verification"
+    },
+    {
+     "rank": 90,
+     "arxiv_id": "2612.02065",
+     "title": "Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models"
+    },
+    {
+     "rank": 91,
+     "arxiv_id": "2507.10124",
+     "title": "Could you be wrong: Debiasing LLMs using a metacognitive prompt for improving human decision making"
+    },
+    {
+     "rank": 92,
+     "arxiv_id": "2607.20047",
+     "title": "Experiential Versus Instructional Approaches for Eliciting Metacognitive Awareness in AI-Assisted Learning: A Short-Term Longitudinal Study"
+    },
+    {
+     "rank": 93,
+     "arxiv_id": "2606.05799",
+     "title": "CaliDist: Calibrating Large Language Models via Behavioral Robustness to Distraction"
+    },
+    {
+     "rank": 94,
+     "arxiv_id": "2508.18267",
+     "title": "From Checking to Sensemaking: A Caregiver-in-the-Loop Framework for AI-Assisted Task Verification in Dementia Care"
+    },
+    {
+     "rank": 95,
+     "arxiv_id": "2407.12882",
+     "title": "InstructAV: Instruction Fine-tuning Large Language Models for Authorship Verification"
+    },
+    {
+     "rank": 96,
+     "arxiv_id": "2608.22483",
+     "title": "Claim-Level Confidence Calibration for Reliable Decision Making with Large Language Models"
+    },
+    {
+     "rank": 97,
+     "arxiv_id": "2604.17399",
+     "title": "Beyond Meta-Reasoning: Metacognitive Consolidation for Self-Improving LLM Reasoning"
+    },
+    {
+     "rank": 98,
+     "arxiv_id": "2505.13763",
+     "title": "Language Models Are Capable of Metacognitive Monitoring and Control of Their Internal Activations"
+    },
+    {
+     "rank": 99,
+     "arxiv_id": "2603.03752",
+     "title": "Confidence-Calibrated Small-Large Language Model Collaboration for Cost-Efficient Reasoning"
+    },
+    {
+     "rank": 100,
+     "arxiv_id": "2605.29586",
+     "title": "FinVerBench: Benchmark Validity and Calibration in Large Language Model Financial Statement Verification"
+    }
+   ],
+   "in_db_arxiv_ids": [
+    "2508.16889",
+    "2608.15400",
+    "2504.14045",
+    "2606.27409",
+    "2606.14502",
+    "2605.09844",
+    "2408.05568",
+    "2604.19809",
+    "2607.05391",
+    "2410.03129",
+    "2603.25112",
+    "2507.04410",
+    "2606.11211",
+    "2509.21545",
+    "2605.08942",
+    "2603.24579",
+    "2510.05126",
+    "2607.11881",
+    "2606.32032",
+    "2605.30675",
+    "2611.02253",
+    "2609.22246",
+    "2602.18806",
+    "2610.30945",
+    "2604.10585",
+    "2504.10045",
+    "2506.01266",
+    "2408.14317",
+    "2512.18841",
+    "2311.13240",
+    "2609.33886",
+    "2509.17995",
+    "2507.20541",
+    "2403.08819",
+    "2406.01633",
+    "2510.25015",
+    "2608.19009",
+    "2505.14899",
+    "2406.11345",
+    "2411.13343",
+    "2602.13540",
+    "2605.14495",
+    "2605.17292",
+    "2612.12036",
+    "2502.19954",
+    "2603.09309",
+    "2507.22365",
+    "2402.11809",
+    "2410.06707",
+    "2410.18764",
+    "2410.17711",
+    "2608.14552",
+    "2411.02454",
+    "2402.06544",
+    "2402.13904",
+    "2311.08298",
+    "2406.02120",
+    "2606.16368",
+    "2605.23909",
+    "2511.08905",
+    "2512.03278",
+    "2608.03626",
+    "2506.20415",
+    "2305.09781",
+    "2402.11626",
+    "2407.01122",
+    "2308.05342",
+    "2411.11247",
+    "2509.19557",
+    "2604.09529",
+    "2406.04373",
+    "2311.09180",
+    "2412.04509",
+    "2411.01343",
+    "2407.12021",
+    "2410.09245",
+    "2510.10618",
+    "2604.16009",
+    "2312.08642",
+    "2502.14276",
+    "2504.02902",
+    "2607.24761",
+    "2603.11011",
+    "2604.15702",
+    "2605.23384",
+    "2509.15826",
+    "2610.02695",
+    "2508.09288",
+    "2212.09561",
+    "2612.02065",
+    "2507.10124",
+    "2607.20047",
+    "2606.05799",
+    "2508.18267",
+    "2407.12882",
+    "2608.22483",
+    "2604.17399",
+    "2505.13763",
+    "2603.03752",
+    "2605.29586"
+   ]
+  },
+  {
+   "name": "general_cognitive_surrender",
+   "hypothesis": "auxiliary",
+   "query": "(all:\"cognitive surrender\" OR all:\"cognitive offloading\" OR all:\"de-skilling\") AND (all:\"AI\" OR all:\"chatbot\" OR all:\"large language model\") AND (cat:cs.HC OR cat:cs.AI OR cat:cs.CL)",
+   "reported_total": 65,
+   "sample_size": 65,
+   "results": [
+    {
+     "rank": 1,
+     "arxiv_id": "2503.03924",
+     "title": "De-skilling, Cognitive Offloading, and Misplaced Responsibilities: Potential Ironies of AI-Assisted Design"
+    },
+    {
+     "rank": 2,
+     "arxiv_id": "2609.13155",
+     "title": "PAUSE: A Privacy-Preserving Self-Reflection Tool for AI-Associated Cognitive Offloading"
+    },
+    {
+     "rank": 3,
+     "arxiv_id": "2601.02410",
+     "title": "The Vibe-Check Protocol: Quantifying Cognitive Offloading in AI Programming"
+    },
+    {
+     "rank": 4,
+     "arxiv_id": "2604.22356",
+     "title": "Large Language Model Counterarguments in Older Adults: Cognitive Offloading or Susceptibility to Moral Persuasion?"
+    },
+    {
+     "rank": 5,
+     "arxiv_id": "2607.02723",
+     "title": "Doom Researching: A Conceptual Framework for Repetitive AI-Assisted Information Seeking, Cognitive Offloading, and the Illusion of Knowing"
+    },
+    {
+     "rank": 6,
+     "arxiv_id": "2609.20143",
+     "title": "Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants"
+    },
+    {
+     "rank": 7,
+     "arxiv_id": "2604.03022",
+     "title": "Comparing the Impact of Pedagogy-Informed Custom and General-Purpose GAI Chatbots on Students' Science Problem-Solving Processes and Performance Using Heterogeneous Interaction Network Analysis"
+    },
+    {
+     "rank": 8,
+     "arxiv_id": "2608.17451",
+     "title": "From Substitution to Scaffolding: Breaking the Self-Reinforcing Harm Cycle of AI in Education (and Beyond)"
+    },
+    {
+     "rank": 9,
+     "arxiv_id": "2601.07085",
+     "title": "The AI Cognitive Trojan Horse: How Large Language Models May Bypass Human Epistemic Vigilance"
+    },
+    {
+     "rank": 10,
+     "arxiv_id": "2604.13814",
+     "title": "Cognitive Offloading in Agile Teams: How Artificial Intelligence Reshapes Risk Assessment and Planning Quality"
+    },
+    {
+     "rank": 11,
+     "arxiv_id": "2610.31481",
+     "title": "Supporting or Replacing Students' Reasoning? Cognitive Offloading in AI-Assisted Proof Learning"
+    },
+    {
+     "rank": 12,
+     "arxiv_id": "2604.02360",
+     "title": "Fighting AI with AI: AI-Agent Augmented DNS Blocking of LLM Services during Student Evaluations"
+    },
+    {
+     "rank": 13,
+     "arxiv_id": "2610.12878",
+     "title": "Beyond the Monolithic Interface: A Research Agenda for Plural Conversational AI"
+    },
+    {
+     "rank": 14,
+     "arxiv_id": "2602.08754",
+     "title": "Belief Offloading in Human-AI Interaction"
+    },
+    {
+     "rank": 15,
+     "arxiv_id": "2508.05116",
+     "title": "Beyond Automation: Socratic AI, Epistemic Agency, and the Implications of the Emergence of Orchestrated Multi-Agent Learning Architectures"
+    },
+    {
+     "rank": 16,
+     "arxiv_id": "2310.17143",
+     "title": "Techniques for supercharging academic writing with generative AI"
+    },
+    {
+     "rank": 17,
+     "arxiv_id": "2605.23177",
+     "title": "Cognitive offloading and the speedup illusion in human-AI interaction"
+    },
+    {
+     "rank": 18,
+     "arxiv_id": "2604.10730",
+     "title": "Perceived Importance of Cognitive Skills Among Computing Students in the Era of AI"
+    },
+    {
+     "rank": 19,
+     "arxiv_id": "2604.03501",
+     "title": "The Augmentation Trap: AI Productivity and the Cost of Cognitive Offloading"
+    },
+    {
+     "rank": 20,
+     "arxiv_id": "2605.25505",
+     "title": "Generative AI impacts on intra-urban inequality and skill premium in Beijing"
+    },
+    {
+     "rank": 21,
+     "arxiv_id": "2601.17024",
+     "title": "Ensuring Computer Science Learning in the AI Era: Open Generative AI Policies and Assignment-Driven Written Quizzes"
+    },
+    {
+     "rank": 22,
+     "arxiv_id": "2505.13953",
+     "title": "Human Authenticity and Flourishing in an AI-Driven World: Edmund's Journey and the Call for Mindfulness"
+    },
+    {
+     "rank": 23,
+     "arxiv_id": "2503.22151",
+     "title": "When Autonomy Breaks: The Hidden Existential Risk of AI"
+    },
+    {
+     "rank": 24,
+     "arxiv_id": "2604.14807",
+     "title": "The LLM Fallacy: Misattribution in AI-Assisted Cognitive Workflows"
+    },
+    {
+     "rank": 25,
+     "arxiv_id": "2608.07482",
+     "title": "From Human-Centered Design to Human-AI Collaboration: Why the Future of HCI Still Starts With People"
+    },
+    {
+     "rank": 26,
+     "arxiv_id": "2606.05532",
+     "title": "Individual Gain, Collective Loss: Metacognitive Adaptation in AI-Assisted Creativity"
+    },
+    {
+     "rank": 27,
+     "arxiv_id": "2512.16701",
+     "title": "Cyber Humanism in Education: Reclaiming Agency through AI and Learning Sciences"
+    },
+    {
+     "rank": 28,
+     "arxiv_id": "2608.28373",
+     "title": "AI as Teammate: Rethinking Task Distribution in Medical Training"
+    },
+    {
+     "rank": 29,
+     "arxiv_id": "2604.04721",
+     "title": "AI Assistance Reduces Persistence and Hurts Independent Performance"
+    },
+    {
+     "rank": 30,
+     "arxiv_id": "2605.06347",
+     "title": "Human-AI Co-Evolution and Epistemic Collapse: A Dynamical Systems Perspective"
+    },
+    {
+     "rank": 31,
+     "arxiv_id": "2602.20206",
+     "title": "Mitigating \"Epistemic Debt\" in Generative AI-Scaffolded Novice Programming using Metacognitive Scripts"
+    },
+    {
+     "rank": 32,
+     "arxiv_id": "2603.07834",
+     "title": "AI Misuse in Education Is a Measurement Problem: Toward a Learning Visibility Framework"
+    },
+    {
+     "rank": 33,
+     "arxiv_id": "2602.04598",
+     "title": "AI in Education Beyond Learning Outcomes: Cognition, Agency, Emotion, and Ethics"
+    },
+    {
+     "rank": 34,
+     "arxiv_id": "2612.14610",
+     "title": "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?"
+    },
+    {
+     "rank": 35,
+     "arxiv_id": "2506.12879",
+     "title": "Exploring the Potential of Metacognitive Support Agents for Human-AI Co-Creation"
+    },
+    {
+     "rank": 36,
+     "arxiv_id": "2603.19634",
+     "title": "MetaCues: Enabling Critical Engagement with Generative AI for Information Seeking and Sensemaking"
+    },
+    {
+     "rank": 37,
+     "arxiv_id": "2605.03512",
+     "title": "Brainrot: Deskilling and Addiction are Overlooked AI Risks"
+    },
+    {
+     "rank": 38,
+     "arxiv_id": "2606.15601",
+     "title": "SCAN: A Decision-Making Framework for Effective Task Allocation with Generative AI"
+    },
+    {
+     "rank": 39,
+     "arxiv_id": "2510.17753",
+     "title": "Human-AI Interactions and the Psychological Triad: A Multi-Domain Survey of Cognitive, Behavioral, and Emotional Impacts"
+    },
+    {
+     "rank": 40,
+     "arxiv_id": "2606.05983",
+     "title": "Framing, Judging, Steering: An Assessable Competency Model for Teach-ing Students to Reason With Generative AI"
+    },
+    {
+     "rank": 41,
+     "arxiv_id": "2603.21735",
+     "title": "Cognitive Agency Surrender: Defending Epistemic Sovereignty via Scaffolded AI Friction"
+    },
+    {
+     "rank": 42,
+     "arxiv_id": "2609.23958",
+     "title": "When AI Tutors Speak: Evidence from a Randomized Field Experiment"
+    },
+    {
+     "rank": 43,
+     "arxiv_id": "2611.06928",
+     "title": "A minimal dynamical model of human-AI cognitive coevolution"
+    },
+    {
+     "rank": 44,
+     "arxiv_id": "2605.05353",
+     "title": "Counterargument for Critical Thinking as Judged by AI and Humans"
+    },
+    {
+     "rank": 45,
+     "arxiv_id": "2605.21629",
+     "title": "Faster Completion, Less Learning: Generative AI Reduced Study Time on Math Problems and the Knowledge They Build"
+    },
+    {
+     "rank": 46,
+     "arxiv_id": "2604.16935",
+     "title": "LLMs can persuade only psychologically susceptible humans on societal issues, via trust in AI and emotional appeals, amid logical fallacies"
+    },
+    {
+     "rank": 47,
+     "arxiv_id": "2604.23251",
+     "title": "AI-Assisted Code Review as a Scaffold for Code Quality and Self-Regulated Learning: An Experience Report"
+    },
+    {
+     "rank": 48,
+     "arxiv_id": "2607.24751",
+     "title": "Stop Writing for Me: Generative Refusal in AI Tools for Thought"
+    },
+    {
+     "rank": 49,
+     "arxiv_id": "2610.01518",
+     "title": "Who Thinks First? Designing Productive Friction with Engage-to-Unlock GenAI"
+    },
+    {
+     "rank": 50,
+     "arxiv_id": "2610.09593",
+     "title": "Structured pre-generation elicitation versus single-shot prompting in AI-assisted enterprise decision-making: a randomised online experiment"
+    },
+    {
+     "rank": 51,
+     "arxiv_id": "2507.00181",
+     "title": "ChatGPT produces more \"lazy\" thinkers: Evidence of cognitive engagement decline"
+    },
+    {
+     "rank": 52,
+     "arxiv_id": "2602.20014",
+     "title": "Protecting and Promoting Human Agency in Education in the Age of Artificial Intelligence"
+    },
+    {
+     "rank": 53,
+     "arxiv_id": "2607.17643",
+     "title": "Informal Learning Emerges in Everyday Human-LLM Interaction"
+    },
+    {
+     "rank": 54,
+     "arxiv_id": "2508.16628",
+     "title": "The Impact of Artificial Intelligence on Human Thought"
+    },
+    {
+     "rank": 55,
+     "arxiv_id": "2606.12441",
+     "title": "Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence"
+    },
+    {
+     "rank": 56,
+     "arxiv_id": "2607.08698",
+     "title": "How YouTube Frames ChatGPT Use in Education: An Epistemic Network Analysis with Supporting Multimodal Metadata"
+    },
+    {
+     "rank": 57,
+     "arxiv_id": "2602.02598",
+     "title": "Social Catalysts, Not Moral Agents: The Illusion of Alignment in LLM Societies"
+    },
+    {
+     "rank": 58,
+     "arxiv_id": "2507.01872",
+     "title": "DIY-MKG: An LLM-Based Polyglot Language Learning System"
+    },
+    {
+     "rank": 59,
+     "arxiv_id": "2604.18590",
+     "title": "Critical Thinking in the Age of Artificial Intelligence: A Survey-Based Study with Machine Learning Insights"
+    },
+    {
+     "rank": 60,
+     "arxiv_id": "2601.14696",
+     "title": "AdaTIR: Adaptive Tool-Integrated Reasoning via Difficulty-Aware Policy Optimization"
+    },
+    {
+     "rank": 61,
+     "arxiv_id": "2507.03156",
+     "title": "The Impact of LLM-Assistants on Software Developer Productivity: A Systematic Review and Mapping Study"
+    },
+    {
+     "rank": 62,
+     "arxiv_id": "2601.22430",
+     "title": "Thinking Less, Trusting More: GenAI's Impacts on Students' Cognitive Habits"
+    },
+    {
+     "rank": 63,
+     "arxiv_id": "2610.06446",
+     "title": "The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning"
+    },
+    {
+     "rank": 64,
+     "arxiv_id": "2602.00947",
+     "title": "The Keyhole Effect: Why Chat Interfaces Fail at Data Analysis"
+    },
+    {
+     "rank": 65,
+     "arxiv_id": "2504.14870",
+     "title": "Acting Less is Reasoning More! Teaching Model to Act Efficiently"
+    }
+   ],
+   "in_db_arxiv_ids": [
+    "2503.03924",
+    "2609.13155",
+    "2601.02410",
+    "2604.22356",
+    "2607.02723",
+    "2609.20143",
+    "2604.03022",
+    "2608.17451",
+    "2601.07085",
+    "2604.13814",
+    "2610.31481",
+    "2604.02360",
+    "2610.12878",
+    "2602.08754",
+    "2508.05116",
+    "2310.17143",
+    "2605.23177",
+    "2604.10730",
+    "2604.03501",
+    "2605.25505",
+    "2601.17024",
+    "2505.13953",
+    "2503.22151",
+    "2604.14807",
+    "2608.07482",
+    "2606.05532",
+    "2512.16701",
+    "2608.28373",
+    "2604.04721",
+    "2605.06347",
+    "2602.20206",
+    "2603.07834",
+    "2602.04598",
+    "2506.12879",
+    "2603.19634",
+    "2605.03512",
+    "2606.15601",
+    "2510.17753",
+    "2606.05983",
+    "2603.21735",
+    "2609.23958",
+    "2611.06928",
+    "2605.05353",
+    "2605.21629",
+    "2604.16935",
+    "2604.23251",
+    "2607.24751",
+    "2610.01518",
+    "2610.09593",
+    "2507.00181",
+    "2602.20014",
+    "2607.17643",
+    "2508.16628",
+    "2606.12441",
+    "2607.08698",
+    "2602.02598",
+    "2507.01872",
+    "2604.18590",
+    "2601.14696",
+    "2507.03156",
+    "2601.22430",
+    "2610.06446",
+    "2602.00947",
+    "2504.14870"
+   ]
+  }
+ ]
+}

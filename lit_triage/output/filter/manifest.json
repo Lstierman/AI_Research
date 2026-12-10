@@ -1,0 +1,23 @@
+{
+ "total": 538,
+ "shards": [
+  {
+   "file": "input_1.json",
+   "count": 180,
+   "id_min": 1,
+   "id_max": 180
+  },
+  {
+   "file": "input_2.json",
+   "count": 179,
+   "id_min": 181,
+   "id_max": 359
+  },
+  {
+   "file": "input_3.json",
+   "count": 179,
+   "id_min": 360,
+   "id_max": 538
+  }
+ ]
+}

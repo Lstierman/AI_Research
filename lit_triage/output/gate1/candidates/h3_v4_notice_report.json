@@ -1,0 +1,389 @@
+{
+ "name": "h3_v4_notice_report",
+ "query": "(all:\"error\" OR all:\"incorrect\" OR all:\"hallucination\") AND (all:\"detect\" OR all:\"notice\" OR all:\"report\" OR all:\"override\") AND (all:\"AI advice\" OR all:\"AI assistant\" OR all:\"decision aid\" OR all:\"chatbot\") AND (cat:cs.HC)",
+ "reported_total": 47,
+ "sample_size": 47,
+ "relevant": 17,
+ "precision": 0.362,
+ "directional": 0,
+ "requests": 9,
+ "generated_at": "2026-12-10T05:32:36",
+ "papers": [
+  {
+   "rank": 1,
+   "arxiv_id": "2603.08425",
+   "title": "IronEngine: Towards General AI Assistant",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "System architecture paper; no human-factors study."
+  },
+  {
+   "rank": 2,
+   "arxiv_id": "2611.28017",
+   "title": "When Modalities (Dis)Agree: How Decomposing Multi-Modal AI Advice Shapes Appropriate Reliance",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Tests reliance on multi-modal advice, not delivery modality."
+  },
+  {
+   "rank": 3,
+   "arxiv_id": "2604.01741",
+   "title": "Eyes Can't Always Tell: Fusing Eye Tracking and User Priors for User Modeling under AI Advice Conditions",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Models users under AI advice; no delivery comparison."
+  },
+  {
+   "rank": 4,
+   "arxiv_id": "2412.12042",
+   "title": "The Impact of AI Assistance on Radiology Reporting: A Pilot Study Using Simulated AI Draft Reports",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI draft reports affect reporting; no modality comparison."
+  },
+  {
+   "rank": 5,
+   "arxiv_id": "2603.29866",
+   "title": "Beyond AI advice -- independent aggregation boosts human-AI accuracy",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Compares aggregation strategies; no delivery modality."
+  },
+  {
+   "rank": 6,
+   "arxiv_id": "2504.13924",
+   "title": "Evaluation and Incident Prevention in an Enterprise AI Assistant",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Framework for monitoring; no human study."
+  },
+  {
+   "rank": 7,
+   "arxiv_id": "2403.12737",
+   "title": "Navigating Compiler Errors with AI Assistance -- A Study of GPT Hints in an Introductory Programming Course",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "AI hints affect learning affect; no trust or reliance."
+  },
+  {
+   "rank": 8,
+   "arxiv_id": "2311.11701",
+   "title": "Control in Hybrid Chatbots",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Technical integration report; no human study."
+  },
+  {
+   "rank": 9,
+   "arxiv_id": "2509.15826",
+   "title": "Campus AI vs. Commercial AI: Comparing How Students and Employees Perceive their University's LLM Chatbot vs. ChatGPT",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Compares chatbot perceptions; no delivery modality."
+  },
+  {
+   "rank": 10,
+   "arxiv_id": "2112.08261",
+   "title": "One System to Rule them All: a Universal Intent Recognition System for Customer Service Chatbots",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Intent recognition system; no human factors."
+  },
+  {
+   "rank": 11,
+   "arxiv_id": "2604.16345",
+   "title": "Bridging the Experimental Last Mile: Digitizing Laboratory Know-How for Safe AI-Assisted Support",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 12,
+   "arxiv_id": "2604.03237",
+   "title": "Supporting Calibrated Reliance in AI-Assisted Decision-Making: Different Strategies for Different Tasks",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 13,
+   "arxiv_id": "2509.13234",
+   "title": "Simulating Clinical AI Assistance using Multimodal LLMs: A Case Study in Diabetic Retinopathy",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 14,
+   "arxiv_id": "2605.23676",
+   "title": "AI at the Front Lines of Platform Governance: Using LLMs to Support Illegal Content Reporting under the Digital Services Act",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 15,
+   "arxiv_id": "2310.13074",
+   "title": "Gender Biases in Error Mitigation by Voice Assistants",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 16,
+   "arxiv_id": "2606.23491",
+   "title": "Hallucinations in Organization-backed AI advisors: Evidence about Skepticism, Verification, and Reliance in Goal-Directed Use",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 17,
+   "arxiv_id": "2610.07800",
+   "title": "Novice Reliance Calibration in AI-Assisted Decision Making: The Role of Explanations and Self-Assessment",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 18,
+   "arxiv_id": "2605.25120",
+   "title": "Evidence-Linked Radiology Reporting: A Human-Supervised Reference Architecture for Structured Imaging Intelligence",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 19,
+   "arxiv_id": "2604.05360",
+   "title": "OGA-AID: Clinician-in-the-loop AI Report Drafting Assistant for Multimodal Observational Gait Analysis in Post-Stroke Rehabilitation",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 20,
+   "arxiv_id": "2610.09593",
+   "title": "Structured pre-generation elicitation versus single-shot prompting in AI-assisted enterprise decision-making: a randomised online experiment",
+   "relevant": "unknown",
+   "direction": null,
+   "reason": "unparsed after retries"
+  },
+  {
+   "rank": 21,
+   "arxiv_id": "2510.03884",
+   "title": "Teaching with AI: A Systematic Review of Chatbots, Generative Tools, and Tutoring Systems in Programming Education",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Programming education review; no delivery or trust variable."
+  },
+  {
+   "rank": 22,
+   "arxiv_id": "2609.26865",
+   "title": "Safety Nudges: User-Facing Interventions for Real-Time AI Risk Awareness",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Safety nudges raise AI risk awareness; no modality."
+  },
+  {
+   "rank": 23,
+   "arxiv_id": "2503.16464",
+   "title": "Human-Centered AI in Multidisciplinary Medical Discussions: Evaluating the Feasibility of a Chat-Based Approach to Case Assessment",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Medical chat feasibility; no trust or reliance variable."
+  },
+  {
+   "rank": 24,
+   "arxiv_id": "2310.19204",
+   "title": "Can ChatGPT advance software testing intelligence? An experience report on metamorphic testing",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Software testing with ChatGPT; no human interaction variable."
+  },
+  {
+   "rank": 25,
+   "arxiv_id": "2605.04070",
+   "title": "Toward Human-AI Complementarity Across Diverse Tasks",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Human-AI complementarity study; no delivery modality evidence."
+  },
+  {
+   "rank": 26,
+   "arxiv_id": "2209.11812",
+   "title": "Explanations, Fairness, and Appropriate Reliance in Human-AI Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Explanations affect reliance; no delivery modality evidence."
+  },
+  {
+   "rank": 27,
+   "arxiv_id": "2501.11782",
+   "title": "Human-AI Collaborative Game Testing with Vision Language Models",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "AI-assisted game testing; no trust or reliance variable."
+  },
+  {
+   "rank": 28,
+   "arxiv_id": "2511.02246",
+   "title": "Demo: Statistically Significant Results On Biases and Errors of LLMs Do Not Guarantee Generalizable Results",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "LLM bias probing; no human interaction or delivery."
+  },
+  {
+   "rank": 29,
+   "arxiv_id": "2611.02490",
+   "title": "How Contextual Information in Physical Environments Shapes Decisions with AI",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AR decisions with AI; no delivery modality evidence."
+  },
+  {
+   "rank": 30,
+   "arxiv_id": "2405.08447",
+   "title": "AI-Resilient Interfaces",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI-resilient interfaces; no delivery modality evidence."
+  },
+  {
+   "rank": 31,
+   "arxiv_id": "2603.05229",
+   "title": "Not All Trust is the Same: Effects of Decision Workflow and Explanations in Human-AI Decision Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Empirical trust/reliance study, but no delivery-modality evidence."
+  },
+  {
+   "rank": 32,
+   "arxiv_id": "2601.11526",
+   "title": "Chatsparent: An Interactive System for Detecting and Mitigating Cognitive Fatigue in LLMs",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "LLM fatigue demo; no human interaction variable."
+  },
+  {
+   "rank": 33,
+   "arxiv_id": "2404.07005",
+   "title": "WordDecipher: Enhancing Digital Workspace Communication with Explainable AI for Non-native English Speakers",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Writing support system; no human-AI trust/reliance study."
+  },
+  {
+   "rank": 34,
+   "arxiv_id": "2608.28907",
+   "title": "Structured State Reconciliation for Human-AI Task Handover",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Task handover pipeline; no human factors variable."
+  },
+  {
+   "rank": 35,
+   "arxiv_id": "2607.28869",
+   "title": "From Process to Evidence: How Computing Can Ground Appropriate Reliance on Legal AI",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Legal AI reliance analysis; no human interaction study."
+  },
+  {
+   "rank": 36,
+   "arxiv_id": "2611.36197",
+   "title": "Waypoint: Collaborative Planning and Authorising with Coding Agents",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Coding-agent planning oversight; no modality comparison."
+  },
+  {
+   "rank": 37,
+   "arxiv_id": "2512.08995",
+   "title": "PoultryTalk: A Multi-modal Retrieval-Augmented Generation (RAG) System for Intelligent Poultry Management and Decision Support",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Poultry RAG system; no human factors study."
+  },
+  {
+   "rank": 38,
+   "arxiv_id": "2610.32118",
+   "title": "Beyond Correctness: How Novice Software Engineering Students Exercise Oversight of Generative AI",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Student oversight of GenAI; no delivery modality."
+  },
+  {
+   "rank": 39,
+   "arxiv_id": "2605.10804",
+   "title": "New AI-Driven Tools for Enhancing Campus Well-being: A Prevention and Intervention Approach",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Campus well-being chatbots; no trust/reliance variable."
+  },
+  {
+   "rank": 40,
+   "arxiv_id": "2512.08934",
+   "title": "Motion2Meaning: A Clinician-Centered Framework for Contestable LLM in Parkinson's Disease Gait Interpretation",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Contestable clinical LLM framework; no modality test."
+  },
+  {
+   "rank": 41,
+   "arxiv_id": "2602.13745",
+   "title": "Human Oversight-by-Design for Accessible Generative IUIs",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Framework on accessible oversight and trustworthiness risks."
+  },
+  {
+   "rank": 42,
+   "arxiv_id": "2606.13854",
+   "title": "SpheriCity: Designing Trustworthy Conversational AI for Sustainability Decision Support",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Conversational sustainability assistant emphasizing trust and verification."
+  },
+  {
+   "rank": 43,
+   "arxiv_id": "2603.11413",
+   "title": "Evaluation format, not only model capability, shapes measured triage failure in consumer health AI",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Model evaluation of triage formats, no human interaction."
+  },
+  {
+   "rank": 44,
+   "arxiv_id": "2607.22598",
+   "title": "A didactical-driven teacher assistant for a dimensional modeling course",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Pedagogical chatbot architecture, no trust or reliance."
+  },
+  {
+   "rank": 45,
+   "arxiv_id": "2609.05432",
+   "title": "Companion AI and Ethical Design: Learning from System Failures and User Desires",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Companion AI ethics and human-like interaction."
+  },
+  {
+   "rank": 46,
+   "arxiv_id": "2403.15013",
+   "title": "Extracting Human Attention through Crowdsourced Patch Labeling",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Image-classification bias, unrelated to AI interaction."
+  },
+  {
+   "rank": 47,
+   "arxiv_id": "2511.10853",
+   "title": "Advanced Assistance for Traffic Crash Analysis: An AI-Driven Multi-Agent Approach to Pre-Crash Reconstruction",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Traffic crash reconstruction system, no human-AI interaction."
+  }
+ ]
+}

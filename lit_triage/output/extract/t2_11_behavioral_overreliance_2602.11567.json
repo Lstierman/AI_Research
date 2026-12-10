@@ -1,0 +1,20 @@
+{
+ "file": "t2_11_behavioral_overreliance_2602.11567.pdf",
+ "source": "beam:beam-contributor",
+ "chars": 60000,
+ "fields": {
+  "Modality": "Text",
+  "Anthropomorphism_level": "none",
+  "Content_accuracy": "incorrect",
+  "Planted_error": "yes",
+  "Design": "controlled laboratory experiment",
+  "N": "77",
+  "DV_list": "normalized overreliance score; retained misinformation count; NASA deviation score difference",
+  "H1_direction": "no-direction",
+  "H2_direction": "no-direction",
+  "H3_direction": "no-direction",
+  "Key_numbers": "N=77; age 22.40 (SD=9.22); LLM familiarity 3.0 (SD=1.2); LLM usage 3.8 (SD=1.8); 154 distinct clusters; 54 core valid clusters; 18 salient clusters; 36 non-significant clusters; copy-paste N=32; focused comprehension N=22 and N=13; referring to LLM N=25; coarse/fine locating N=34; pausing/hesitation N=9; time points 17.4 ± 8.66 s, 167.41 ± 18.62 s, 16.03 ± 11.11 s; p>0.05"
+ },
+ "non_empty": 11,
+ "total_fields": 11
+}

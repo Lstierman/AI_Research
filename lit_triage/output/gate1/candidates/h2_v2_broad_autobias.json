@@ -1,0 +1,813 @@
+{
+ "name": "h2_v2_broad_autobias",
+ "query": "(all:\"automation bias\" OR all:\"overreliance\" OR all:\"over-reliance\" OR all:\"complacency\") AND (all:\"AI\" OR all:\"LLM\" OR all:\"automation\" OR all:\"algorithm\")",
+ "reported_total": 572,
+ "sample_size": 100,
+ "relevant": 55,
+ "precision": 0.55,
+ "directional": 4,
+ "requests": 13,
+ "generated_at": "2026-12-10T05:37:35",
+ "papers": [
+  {
+   "rank": 1,
+   "arxiv_id": "2204.08859",
+   "title": "On the Influence of Explainable AI on Automation Bias",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Automation bias experiment; no delivery modality manipulation."
+  },
+  {
+   "rank": 2,
+   "arxiv_id": "2411.00998",
+   "title": "Automation Bias in AI-Assisted Medical Decision-Making under Time Pressure in Computational Pathology",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Medical automation bias study; no delivery modality comparison."
+  },
+  {
+   "rank": 3,
+   "arxiv_id": "2604.04333",
+   "title": "What is Human in Judgment? Comparing Automation Bias and Algorithm Aversion Between the United States Military Academy and the General Public",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Military/public automation bias comparison; no delivery modality."
+  },
+  {
+   "rank": 4,
+   "arxiv_id": "2306.16507",
+   "title": "Bending the Automation Bias Curve: A Study of Human and AI-based Decision Making in National Security Contexts",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "National security automation bias experiment; no delivery modality."
+  },
+  {
+   "rank": 5,
+   "arxiv_id": "2502.10036",
+   "title": "Automation Bias in the AI Act: On the Legal Implications of Attempting to De-Bias Human Oversight of AI",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Legal analysis of automation bias; no human interaction study."
+  },
+  {
+   "rank": 6,
+   "arxiv_id": "2103.02381",
+   "title": "Human-AI Interactions in Public Sector Decision-Making: \"Automation Bias\" and \"Selective Adherence\" to Algorithmic Advice",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Public sector automation bias experiments; no delivery modality."
+  },
+  {
+   "rank": 7,
+   "arxiv_id": "2603.15937",
+   "title": "Why Avoid Generative Legal AI Systems? Hallucination, Overreliance, and their Impact on Explainability",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Conceptual legal AI risks; no empirical human interaction."
+  },
+  {
+   "rank": 8,
+   "arxiv_id": "2508.07617",
+   "title": "Selective Prediction Reduces the Negative Effects of Automation Bias Overall but Increases False Negatives",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Selective prediction and automation bias; no delivery modality."
+  },
+  {
+   "rank": 9,
+   "arxiv_id": "2605.14544",
+   "title": "Complacent, Not Sycophantic: Reframing Large Language Models and Designing AI Literacy for Complacent Machines",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Conceptual LLM complacency; no human interaction study."
+  },
+  {
+   "rank": 10,
+   "arxiv_id": "2603.11821",
+   "title": "Stuck on Suggestions: Automation Bias, the Anchoring Effect, and the Factors That Shape Them in Computational Pathology",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Pathology automation and anchoring bias; no delivery modality."
+  },
+  {
+   "rank": 11,
+   "arxiv_id": "1911.08657",
+   "title": "On the Side Effects of Automation in IoT: Complacency and Comfort vs. Relapse and Distrust",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "IoT automation complacency and distrust; no delivery modality evidence."
+  },
+  {
+   "rank": 12,
+   "arxiv_id": "2212.06823",
+   "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Explanations reduce overreliance; not delivery modality."
+  },
+  {
+   "rank": 13,
+   "arxiv_id": "2608.19616",
+   "title": "Modeling AI Overreliance as a Complex Adaptive System",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Models population overreliance; no delivery evidence."
+  },
+  {
+   "rank": 14,
+   "arxiv_id": "2507.08804",
+   "title": "Cognitive Dissonance Artificial Intelligence (CD-AI): The Mind at War with Itself. Harnessing Discomfort to Sharpen Critical Thinking",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Conceptual CD-AI framework; no delivery evidence."
+  },
+  {
+   "rank": 15,
+   "arxiv_id": "2601.06172",
+   "title": "The Psychology of Learning from Machines: Anthropomorphic AI and the Paradox of Automation in Education",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Anthropomorphic AI review; no delivery comparison."
+  },
+  {
+   "rank": 16,
+   "arxiv_id": "2102.09692",
+   "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Cognitive forcing reduces overreliance; not delivery."
+  },
+  {
+   "rank": 17,
+   "arxiv_id": "2509.08010",
+   "title": "Measuring and mitigating overreliance to build human-compatible AI",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Overreliance risks and mitigation; no delivery evidence."
+  },
+  {
+   "rank": 18,
+   "arxiv_id": "2501.10316",
+   "title": "Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented Conversational AI Through Accountability Modeling",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Accountability friction for overreliance; not delivery."
+  },
+  {
+   "rank": 19,
+   "arxiv_id": "2602.11567",
+   "title": "Behavioral Indicators of Overreliance During Interaction with Conversational Language Models",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Behavioral overreliance indicators; no delivery evidence."
+  },
+  {
+   "rank": 20,
+   "arxiv_id": "2601.18033",
+   "title": "An Experimental Comparison of Cognitive Forcing Functions for Execution Plans in AI-Assisted Writing: Effects On Trust, Overreliance, and Perceived Critical Thinking",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "CFFs for AI plans; not delivery."
+  },
+  {
+   "rank": 21,
+   "arxiv_id": "2507.21062",
+   "title": "Automated but Atrophied? Student Over-Reliance vs Expert Augmentation of AI in Learning and Cybersecurity",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Proposal contrasting novice overreliance with expert AI augmentation; no modality evidence."
+  },
+  {
+   "rank": 22,
+   "arxiv_id": "2503.10556",
+   "title": "A Brief AI Literacy Intervention Does Not Significantly Reduce Over-Reliance and Increases Under-Reliance on ChatGPT: A Randomized Study",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Faulty ChatGPT advice causes overreliance; no delivery modality comparison."
+  },
+  {
+   "rank": 23,
+   "arxiv_id": "2504.12424",
+   "title": "Don't Just Translate, Agitate: Using Large Language Models as Devil's Advocates for AI Explanations",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Position paper: human-like XAI explanations may increase overreliance."
+  },
+  {
+   "rank": 24,
+   "arxiv_id": "2604.10530",
+   "title": "Towards an Appropriate Level of Reliance on AI: A Preliminary Reliance-Control Framework for AI in Software Engineering",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Interview-based reliance-control framework; no modality or error-adoption evidence."
+  },
+  {
+   "rank": 25,
+   "arxiv_id": "2506.06576",
+   "title": "Future of Work with AI Agents: Auditing Automation and Augmentation Potential across the U.S. Workforce",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Audits worker automation desires; not delivery or reliance behavior."
+  },
+  {
+   "rank": 26,
+   "arxiv_id": "2509.16128",
+   "title": "AnchoredAI: Contextual Anchoring of AI Comments Improves Writer Agency and Ownership",
+   "relevant": "yes",
+   "direction": "for",
+   "reason": "Chat-based interface shows more automation bias than anchored feedback."
+  },
+  {
+   "rank": 27,
+   "arxiv_id": "2302.09487",
+   "title": "Understanding how the use of AI decision support tools affect critical thinking and over-reliance on technology by drug dispensers in Tanzania",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI decision support and overreliance among dispensers; no modality."
+  },
+  {
+   "rank": 28,
+   "arxiv_id": "2511.04921",
+   "title": "AgentExpt: Automating AI Experiment Design with LLM-based Resource Retrieval Agent",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Agent automates experiment design; no human interaction or modality."
+  },
+  {
+   "rank": 29,
+   "arxiv_id": "2505.12718",
+   "title": "Automated Bias Assessment in AI-Generated Educational Content Using CEAT Framework",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Automated bias assessment of AI content; no human interaction."
+  },
+  {
+   "rank": 30,
+   "arxiv_id": "2604.01114",
+   "title": "Trust and Reliance on AI in Education: AI Literacy and Need for Cognition as Moderators",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust and reliance moderators in AI-assisted programming; no modality."
+  },
+  {
+   "rank": 31,
+   "arxiv_id": "2605.15322",
+   "title": "Overreliance in Writing Tasks: Exploring Similarity-Based Measures of AI Influence on Writing and Proposing a Reflective Writing Interface Intervention",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Studies AI overreliance in writing; no delivery-modality comparison."
+  },
+  {
+   "rank": 32,
+   "arxiv_id": "2604.14807",
+   "title": "The LLM Fallacy: Misattribution in AI-Assisted Cognitive Workflows",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Misattribution of AI-assisted competence; no modality comparison."
+  },
+  {
+   "rank": 33,
+   "arxiv_id": "2403.19506",
+   "title": "LLMs as Academic Reading Companions: Extending HCI Through Synthetic Personae",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "AI reading companion outcomes; no trust/reliance/delivery focus."
+  },
+  {
+   "rank": 34,
+   "arxiv_id": "2612.01969",
+   "title": "When Automation Acts: Accountability Gaps in AI-Enabled SIEM/SOAR",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Governance/accountability of security automation; not human-AI trust."
+  },
+  {
+   "rank": 35,
+   "arxiv_id": "2611.25734",
+   "title": "From Reliance to Overreliance: Taxonomizing and Detecting Relational Risks in AI Companionship",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Taxonomizes emotional overreliance; no delivery-modality test."
+  },
+  {
+   "rank": 36,
+   "arxiv_id": "2610.07311",
+   "title": "Understanding and Mitigating Inference-Time Overreliance Using Agentic Memory",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Memory overreliance in agents; no delivery modality."
+  },
+  {
+   "rank": 37,
+   "arxiv_id": "2409.13588",
+   "title": "ChainBuddy: An AI Agent System for Generating LLM Pipelines",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Workflow generation tool; no human-AI trust/reliance."
+  },
+  {
+   "rank": 38,
+   "arxiv_id": "2608.30311",
+   "title": "One AI Signal, Many Human Judgments: A Bayesian Cascade Analysis of AI-based Credibility Indicators in Online Information Spread",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI credibility indicators shape judgments; no delivery comparison."
+  },
+  {
+   "rank": 39,
+   "arxiv_id": "2507.06878",
+   "title": "Do AI tutors empower or enslave learners? Toward a critical use of AI in education",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Argues AI overreliance harms learning; no modality evidence."
+  },
+  {
+   "rank": 40,
+   "arxiv_id": "2503.07044",
+   "title": "DatawiseAgent: A Notebook-Centric LLM Agent Framework for Adaptive and Robust Data Science Automation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Agent framework; overreliance only as limitation."
+  },
+  {
+   "rank": 41,
+   "arxiv_id": "2311.00177",
+   "title": "Students' Perspective on AI Code Completion: Benefits and Challenges",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Student perspectives on code completion; no modality, trust, or reliance variable."
+  },
+  {
+   "rank": 42,
+   "arxiv_id": "2204.06916",
+   "title": "Should I Follow AI-based Advice? Measuring Appropriate Reliance in Human-AI Decision-Making",
+   "relevant": "yes",
+   "direction": "for",
+   "reason": "AI advice overreliance; supports faulty-content adoption."
+  },
+  {
+   "rank": 43,
+   "arxiv_id": "2512.12500",
+   "title": "Explainable AI as a Double-Edged Sword in Dermatology: The Impact on Clinicians versus The Public",
+   "relevant": "yes",
+   "direction": "for",
+   "reason": "XAI can induce overreliance in diagnostic decisions."
+  },
+  {
+   "rank": 44,
+   "arxiv_id": "2604.01449",
+   "title": "When AI Gets it Wrong: Reliability and Risk in AI-Assisted Medication Decision Systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "System reliability and failures; no human adoption evidence."
+  },
+  {
+   "rank": 45,
+   "arxiv_id": "2202.06123",
+   "title": "Models of human behavior for human-robot interaction and automated driving: How accurate do the models of human behavior need to be?",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Human behavior modeling for HRI; not trust or modality."
+  },
+  {
+   "rank": 46,
+   "arxiv_id": "2506.12437",
+   "title": "Feeling Machines: Ethics, Culture, and the Rise of Emotional AI",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Emotional AI ethics overview; no empirical interaction variable."
+  },
+  {
+   "rank": 47,
+   "arxiv_id": "2509.06595",
+   "title": "LLMs in Cybersecurity: Friend or Foe in the Human Decision Loop?",
+   "relevant": "yes",
+   "direction": "for",
+   "reason": "LLMs increase automation bias in security decisions."
+  },
+  {
+   "rank": 48,
+   "arxiv_id": "2507.03020",
+   "title": "AI Literacy and LLM Engagement in Higher Education: A Cross-National Quantitative Study",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Survey links LLM use and literacy; no causal delivery test."
+  },
+  {
+   "rank": 49,
+   "arxiv_id": "2511.05025",
+   "title": "8bit-GPT: Exploring Human-AI Interaction on Obsolete Macintosh Operating Systems",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Reflective retro chatbot design; overreliance discussion, no outcome."
+  },
+  {
+   "rank": 50,
+   "arxiv_id": "2608.05561",
+   "title": "Exploring Dependence, Overreliance, and Addiction Related Behaviors Associated with Large Language Model Use Among Software Engineers",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Exploratory survey of LLM dependence among engineers."
+  },
+  {
+   "rank": 51,
+   "arxiv_id": "2603.08903",
+   "title": "Design Guidance Towards Addressing Over-Reliance on AI in Sensemaking",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Overreliance in sensemaking, not delivery modality."
+  },
+  {
+   "rank": 52,
+   "arxiv_id": "1712.09923",
+   "title": "What do we need to build explainable AI systems for the medical domain?",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Perspective on medical XAI, no human interaction study."
+  },
+  {
+   "rank": 53,
+   "arxiv_id": "2501.17546",
+   "title": "Is Conversational XAI All You Need? Human-AI Decision Making With a Conversational XAI Assistant",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Conversational vs dashboard trust, not text/voice/face."
+  },
+  {
+   "rank": 54,
+   "arxiv_id": "2307.07636",
+   "title": "Dissenting Explanations: Leveraging Disagreement to Reduce Model Overreliance",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Dissenting explanations reduce overreliance, not delivery."
+  },
+  {
+   "rank": 55,
+   "arxiv_id": "2609.05587",
+   "title": "Agents' Overreliance on Unreliable Tools",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "LLM agent tool overreliance, not human factors."
+  },
+  {
+   "rank": 56,
+   "arxiv_id": "2505.02198",
+   "title": "Student Perspectives on the Benefits and Risks of AI in Education",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Student perceptions survey, no interaction modality."
+  },
+  {
+   "rank": 57,
+   "arxiv_id": "2609.07715",
+   "title": "An emancipatory vision for designing (generative) AI for learner flourishing",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Design vision, no empirical human interaction."
+  },
+  {
+   "rank": 58,
+   "arxiv_id": "2512.20714",
+   "title": "From Pilots to Practices: A Scoping Review of GenAI-Enabled Personalization in Computer Science Education",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Scoping review, not primary interaction study."
+  },
+  {
+   "rank": 59,
+   "arxiv_id": "2607.19292",
+   "title": "The safety failures we are not instrumenting: a perspective on hidden safety-critical challenges in modern AI systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Perspective on hidden safety failures."
+  },
+  {
+   "rank": 60,
+   "arxiv_id": "2603.25932",
+   "title": "To Use or Not to Use: Investigating Student Perceptions of Faculty Generative AI Usage in Higher Education",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Student attitudes survey, no delivery modality."
+  },
+  {
+   "rank": 61,
+   "arxiv_id": "2407.06798",
+   "title": "It Cannot Be Right If It Was Written by AI: On Lawyers' Preferences of Documents Perceived as Authored by an LLM vs a Human",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Perceived AI authorship affects preferences; not delivery modality."
+  },
+  {
+   "rank": 62,
+   "arxiv_id": "2503.06195",
+   "title": "Human-AI Experience in Integrated Development Environments: A Systematic Literature Review",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Systematic review; not primary interaction study."
+  },
+  {
+   "rank": 63,
+   "arxiv_id": "2109.13827",
+   "title": "Intelligent Decision Assistance Versus Automated Decision-Making: Enhancing Knowledge Work Through Explainable Artificial Intelligence",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Conceptual DSS; no empirical interaction study."
+  },
+  {
+   "rank": 64,
+   "arxiv_id": "2311.16521",
+   "title": "Inspo: Writing with Crowds Alongside AI",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI versus crowd suggestion usage; no delivery modality."
+  },
+  {
+   "rank": 65,
+   "arxiv_id": "2402.18498",
+   "title": "Take It, Leave It, or Fix It: Measuring Productivity and Trust in Human-AI Collaboration",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust and productivity with conversational AI; no delivery comparison."
+  },
+  {
+   "rank": 66,
+   "arxiv_id": "2308.04375",
+   "title": "Understanding the Effect of Counterfactual Explanations on Trust and Reliance on AI for Human-AI Collaborative Clinical Decision Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Explanations affect trust and reliance; no delivery comparison."
+  },
+  {
+   "rank": 67,
+   "arxiv_id": "2504.12830",
+   "title": "A Taxonomy of Questions for Critical Reflection in Machine-Assisted Decision-Making",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Taxonomy only; no empirical interaction study."
+  },
+  {
+   "rank": 68,
+   "arxiv_id": "2607.17927",
+   "title": "(Over)Reliance on Test Agents in AI-Assisted Software Testing",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Theoretical overreliance argument; no empirical interaction."
+  },
+  {
+   "rank": 69,
+   "arxiv_id": "2603.19843",
+   "title": "Overreliance on AI in Information-seeking from Video Content",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Overreliance in video information-seeking; no delivery comparison."
+  },
+  {
+   "rank": 70,
+   "arxiv_id": "2511.19940",
+   "title": "Editing with AI: How Doctors Refine LLM-Generated Answers to Patient Queries",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Automation bias in editing AI drafts; no delivery comparison."
+  },
+  {
+   "rank": 71,
+   "arxiv_id": "2306.10052",
+   "title": "Assigning AI: Seven Approaches for Students, with Prompts",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Conceptual educational framework; no human-interaction experiment."
+  },
+  {
+   "rank": 72,
+   "arxiv_id": "2605.11963",
+   "title": "What Does It Mean for a Medical AI System to Be Right?",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Philosophical analysis of medical AI correctness; no human interaction."
+  },
+  {
+   "rank": 73,
+   "arxiv_id": "2506.11141",
+   "title": "From over-reliance to smart integration: using Large-Language Models as translators between specialized modeling and simulation tools",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Systems integration proposal; no human-subjects interaction study."
+  },
+  {
+   "rank": 74,
+   "arxiv_id": "2502.16291",
+   "title": "The Design Space of Recent AI-assisted Research Tools for Ideation, Sensemaking, and Scientific Creativity",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Literature survey of tools; no empirical human interaction."
+  },
+  {
+   "rank": 75,
+   "arxiv_id": "2503.03924",
+   "title": "De-skilling, Cognitive Offloading, and Misplaced Responsibilities: Potential Ironies of AI-Assisted Design",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Reddit discourse analysis; not an interaction experiment."
+  },
+  {
+   "rank": 76,
+   "arxiv_id": "2609.38459",
+   "title": "Maintaining Human Verification Capacity under Automation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Theoretical verification-capacity model; no delivery comparison."
+  },
+  {
+   "rank": 77,
+   "arxiv_id": "2602.18415",
+   "title": "AI-Wrapped: Participatory, Privacy-Preserving Measurement of Longitudinal LLM Use In-the-Wild",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Usage telemetry study; no trust or reliance variable."
+  },
+  {
+   "rank": 78,
+   "arxiv_id": "2506.13845",
+   "title": "Students' Reliance on AI in Higher Education: Identifying Contributing Factors",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Empirical study of student AI reliance factors."
+  },
+  {
+   "rank": 79,
+   "arxiv_id": "2306.07458",
+   "title": "Accuracy-Time Tradeoffs in AI-Assisted Decision Making under Time Pressure",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Empirical AI-assistance accuracy-time tradeoffs."
+  },
+  {
+   "rank": 80,
+   "arxiv_id": "2512.21422",
+   "title": "Teaching People LLM's Errors and Getting it Right",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Empirical study of teaching LLM failure patterns."
+  },
+  {
+   "rank": 81,
+   "arxiv_id": "2608.08601",
+   "title": "Unaccountable Delegation, Fading Skills: Mapping the Risks of Workplace AI Agents",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Risk taxonomy, no human interaction experiment."
+  },
+  {
+   "rank": 82,
+   "arxiv_id": "2509.08514",
+   "title": "Bias in the Loop: How Humans Evaluate AI-Generated Suggestions",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Human-AI suggestion experiment; no delivery modality."
+  },
+  {
+   "rank": 83,
+   "arxiv_id": "2409.09218",
+   "title": "AI as Extraherics: Fostering Higher-order Thinking Skills in Human-AI Interaction",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Conceptual framework; no empirical modality evidence."
+  },
+  {
+   "rank": 84,
+   "arxiv_id": "2501.16627",
+   "title": "Engaging with AI: How Interface Design Shapes Human-AI Collaboration in High-Stakes Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Interface design and automation bias; modality unclear."
+  },
+  {
+   "rank": 85,
+   "arxiv_id": "2501.10371",
+   "title": "What we learned while automating bias detection in AI hiring systems for compliance with NYC Local Law 144",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Hiring bias audit, not human-AI interaction."
+  },
+  {
+   "rank": 86,
+   "arxiv_id": "2503.11733",
+   "title": "LLM Agents for Education: Advances and Applications",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Survey of educational agents; no interaction study."
+  },
+  {
+   "rank": 87,
+   "arxiv_id": "2605.20512",
+   "title": "Framing an AI with Values Reduces AI Reliance in AI-supported Writing Tasks",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Framing reduces reliance; no delivery modality."
+  },
+  {
+   "rank": 88,
+   "arxiv_id": "2406.01538",
+   "title": "What Are Large Language Models Mapping to in the Brain? A Case Against Over-Reliance on Brain Scores",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Neuroscience mapping, not human-AI interaction."
+  },
+  {
+   "rank": 89,
+   "arxiv_id": "2602.10122",
+   "title": "A Practical Guide to Agentic AI Transition in Organizations",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Organizational guide, no empirical interaction."
+  },
+  {
+   "rank": 90,
+   "arxiv_id": "2506.11255",
+   "title": "Social Scientists on the Role of AI in Research",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Survey of researcher perceptions; no interaction."
+  },
+  {
+   "rank": 91,
+   "arxiv_id": "2505.18779",
+   "title": "Evaluating Intra-firm LLM Alignment Strategies in Business Contexts",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Firm-level LLM alignment; no human interaction or modality variable."
+  },
+  {
+   "rank": 92,
+   "arxiv_id": "2406.12419",
+   "title": "AI-Assisted Human Evaluation of Machine Translation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "AI-assisted annotation efficiency; no trust, reliance, or modality focus."
+  },
+  {
+   "rank": 93,
+   "arxiv_id": "2609.17883",
+   "title": "Does AI Assistance Leave a Temporal Fingerprint? Detecting Overreliance in AI-Assisted Writing and Programming",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Detects overreliance via process data; no delivery modality comparison."
+  },
+  {
+   "rank": 94,
+   "arxiv_id": "2511.09612",
+   "title": "When Thinking Pays Off: Incentive Alignment for Human-AI Collaboration",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Incentives reduce overreliance; no text, voice, or face comparison."
+  },
+  {
+   "rank": 95,
+   "arxiv_id": "2312.12559",
+   "title": "Beyond Fairness: Alternative Moral Dimensions for Assessing Algorithms and Designing Systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Moral dimensions of algorithms; not human-AI interaction study."
+  },
+  {
+   "rank": 96,
+   "arxiv_id": "2607.29610",
+   "title": "Educating the Agentic Engineer: Curricula, Collaboration, and Continuous Learning in the AI Era",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Conceptual education synthesis; no empirical modality or reliance variable."
+  },
+  {
+   "rank": 97,
+   "arxiv_id": "2502.15357",
+   "title": "Integrating Generative AI in Cybersecurity Education: Case Study Insights on Pedagogical Strategies, Critical Thinking, and Responsible AI Use",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Educational GenAI integration; no trust, reliance, or modality study."
+  },
+  {
+   "rank": 98,
+   "arxiv_id": "2605.16197",
+   "title": "Position: AI as Part of Self -- Extending the Mind Requires Cognitive Co-Regulation",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Position paper on co-regulation; no empirical delivery comparison."
+  },
+  {
+   "rank": 99,
+   "arxiv_id": "2611.14833",
+   "title": "Do People Trust AI Assistants Even When They Are Consistently Wrong?",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Measures reliance on wrong LLMs; no delivery modality comparison."
+  },
+  {
+   "rank": 100,
+   "arxiv_id": "2510.00793",
+   "title": "AI in data science education: experiences from the classroom",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Educator perceptions of student overreliance; no interaction experiment."
+  }
+ ]
+}

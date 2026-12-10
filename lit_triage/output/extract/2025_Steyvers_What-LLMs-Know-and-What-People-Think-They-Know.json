@@ -1,0 +1,20 @@
+{
+ "file": "2025_Steyvers_What-LLMs-Know-and-What-People-Think-They-Know.pdf",
+ "source": "beam:beam-contributor",
+ "chars": 60000,
+ "fields": {
+  "Modality": "Text",
+  "Anthropomorphism_level": "none",
+  "Content_accuracy": "mixed",
+  "Planted_error": "no",
+  "Design": "behavioral experiment",
+  "N": "301",
+  "DV_list": "human confidence (probability estimate); participant answer accuracy; self-assessed topic expertise",
+  "H1_direction": "no-direction",
+  "H2_direction": "no-direction",
+  "H3_direction": "no-direction",
+  "Key_numbers": "Model accuracy 55% (GPT-3.5), 50% (PaLM2), 63% (GPT-4o); baseline human AUC 0.589, 0.602, 0.592 vs model AUC 0.751, 0.746, 0.781; baseline ECE 0.291 (GPT-3.5), 0.225 (PaLM2) vs model ECE 0.104, 0.154; BF > 100 for uncertainty-language effects; long vs short BF = 25; modified-explanation AUC 0.54 (long) and 0.57 (uncertainty-only); participant accuracy 51% vs LLM 52% (GPT-3.5), 45% vs 47% (PaLM2); 82% agreement with LLM; N = 301"
+ },
+ "non_empty": 11,
+ "total_fields": 11
+}

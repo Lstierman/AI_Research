@@ -1,0 +1,32 @@
+{
+ "file": "puppart_aru_2025.pdf",
+ "source": "beam:beam-contributor",
+ "chars": 47601,
+ "fields": {
+  "Modality": "Text",
+  "Anthropomorphism_level": "none",
+  "Content_accuracy": "mixed",
+  "Planted_error": "no",
+  "Design": "randomized between-subjects experiment",
+  "N": "36 (42 completed; 6 excluded)",
+  "DV_list": "over-reliance; under-reliance; decision time; confidence; perceived knowledge; total reading time; total solving time",
+  "H1_direction": "no-direction",
+  "H2_direction": "no-direction",
+  "H3_direction": "no-direction",
+  "Key_numbers": [
+   "Over-reliance in 52.1% (SD = 28.90) of trials with incorrect recommendations",
+   "Under-reliance in 28.5% (SD = 24.00) of trials with correct recommendations",
+   "94.4% accepted at least one incorrect recommendation",
+   "75.0% rejected at least one correct recommendation",
+   "Over-reliance intervention M = 48.68 (SD = 24.26) vs control M = 55.88 (SD = 33.69), t(28.78) = -0.73, p = .471, d = -0.25",
+   "Under-reliance intervention M = 36.84 (SD = 24.11) vs control M = 19.12 (SD = 20.78), t(34) = 2.35, p = .025, d = 0.78",
+   "Perceived knowledge Usage intervention M = 3.42 (SD = 0.77) vs control M = 2.77 (SD = 0.97), t(34) = 2.26, p = .030, d = 0.76",
+   "Perceived knowledge Working mechanism intervention M = 3.37 (SD = 0.76) vs control M = 2.77 (SD = 0.90), t(34) = 2.09, p = .044, d = 0.70",
+   "Perceived knowledge Limitations t(34) = 0.56, p = .577, d = 0.19",
+   "Over-reliance negatively associated with decision time on incorrect trials, rho = -0.41, p = .013",
+   "Under-reliance positively associated with decision time on correct trials, rho = 0.35, p = .038"
+  ]
+ },
+ "non_empty": 11,
+ "total_fields": 11
+}

@@ -1,0 +1,20 @@
+{
+ "file": "looking_glass_2026.pdf",
+ "source": "beam:beam-contributor",
+ "chars": 60000,
+ "fields": {
+  "Modality": "video",
+  "Anthropomorphism_level": "high",
+  "Content_accuracy": "mixed",
+  "Planted_error": "no",
+  "Design": "between- and within-subjects online experiments",
+  "N": "2000",
+  "DV_list": "perceived trustworthiness; truth judgment rate; judgment accuracy; judgment confidence; cue reliance; self-estimated accuracy",
+  "H1_direction": "against",
+  "H2_direction": "against",
+  "H3_direction": "for",
+  "Key_numbers": "N=2,000; trust avatar homogeneous β=-0.03, 95% CI [-0.05,-0.002], p=.032; trust retouch mixed β=-0.02, 95% CI [-0.04,-0.006], p=.005; trust avatar mixed β=-0.08, 95% CI [-0.09,-0.07], p<.001; trust avatar interaction β=-0.05, 95% CI [-0.08,-0.03], p<.001; confidence retouch mixed β=-0.02, 95% CI [-0.03,-0.006], p=.003; confidence avatar mixed β=-0.05, 95% CI [-0.06,-0.03], p<.001; confidence avatar interaction β=-0.03, 95% CI [-0.06,-0.004], p=.026; truth judgment rates 59.9%, 58.1%, 61.5%, 59.7%, 57.6%, 57.7%; overall accuracy 52.3% and 54.1% in controls"
+ },
+ "non_empty": 11,
+ "total_fields": 11
+}

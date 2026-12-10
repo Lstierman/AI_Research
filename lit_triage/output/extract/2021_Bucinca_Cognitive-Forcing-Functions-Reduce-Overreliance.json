@@ -1,0 +1,20 @@
+{
+ "file": "2021_Bucinca_Cognitive-Forcing-Functions-Reduce-Overreliance.pdf",
+ "source": "beam:beam-contributor",
+ "chars": 60000,
+ "fields": {
+  "Modality": "Text",
+  "Anthropomorphism_level": "none",
+  "Content_accuracy": "mixed",
+  "Planted_error": "yes",
+  "Design": "mixed between- and within-subjects experiment",
+  "N": "199",
+  "DV_list": "Overall performance; Carb source detection performance; Carb reduction; Flavor similarity; Overreliance; Human error; Preference; Trust; Mental demand; System complexity",
+  "H1_direction": "no-direction",
+  "H2_direction": "no-direction",
+  "H3_direction": "no-direction",
+  "Key_numbers": "N=199; simulated AI accuracy 75%; 6 incorrect model predictions; incorrect AI predictions overall performance CFF 0.09 vs SXAI 0.03, F2,261.7=12.59, p≪.0001; carb source detection CFF 0.27 vs SXAI 0.08, F2,242.6=35.59, p≪.0001; overreliance carb source detection CFF 0.48 vs SXAI 0.64, F1,145.8=9.24, p=.003; high-NFC overall incorrect CFF 0.11 vs SXAI 0.02, F1,100.6=10.55, p=.002"
+ },
+ "non_empty": 11,
+ "total_fields": 11
+}

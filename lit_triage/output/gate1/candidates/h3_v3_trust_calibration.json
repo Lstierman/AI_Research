@@ -1,0 +1,813 @@
+{
+ "name": "h3_v3_trust_calibration",
+ "query": "(all:\"appropriate reliance\" OR all:\"overreliance\" OR all:\"underreliance\" OR all:\"trust calibration\") AND (all:\"AI\" OR all:\"LLM\" OR all:\"algorithm\") AND (cat:cs.HC)",
+ "reported_total": 164,
+ "sample_size": 100,
+ "relevant": 86,
+ "precision": 0.86,
+ "directional": 1,
+ "requests": 16,
+ "generated_at": "2026-12-10T05:28:17",
+ "papers": [
+  {
+   "rank": 1,
+   "arxiv_id": "2204.06916",
+   "title": "Should I Follow AI-based Advice? Measuring Appropriate Reliance in Human-AI Decision-Making",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Studies AI advice reliance without delivery modality."
+  },
+  {
+   "rank": 2,
+   "arxiv_id": "2606.06081",
+   "title": "A Framework for Measuring Appropriate Reliance on Set-Valued AI Advice",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Framework for set-valued AI advice reliance."
+  },
+  {
+   "rank": 3,
+   "arxiv_id": "2604.23896",
+   "title": "From Trust to Appropriate Reliance: Measurement Constructs in Human-AI Decision-Making",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Review of trust and reliance constructs."
+  },
+  {
+   "rank": 4,
+   "arxiv_id": "2301.11333",
+   "title": "Knowing About Knowing: An Illusion of Human Competence Can Hinder Appropriate Reliance on AI Systems",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Dunning-Kruger effect on AI reliance."
+  },
+  {
+   "rank": 5,
+   "arxiv_id": "2310.02108",
+   "title": "Towards Effective Human-AI Decision-Making: The Role of Human Learning in Appropriate Reliance on AI Advice",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Human learning and AI reliance."
+  },
+  {
+   "rank": 6,
+   "arxiv_id": "2510.11954",
+   "title": "VizCopilot: Fostering Appropriate Reliance on Enterprise Chatbots with Context Visualization",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Context visualization for chatbot reliance."
+  },
+  {
+   "rank": 7,
+   "arxiv_id": "2604.10530",
+   "title": "Towards an Appropriate Level of Reliance on AI: A Preliminary Reliance-Control Framework for AI in Software Engineering",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Reliance-control framework for developers."
+  },
+  {
+   "rank": 8,
+   "arxiv_id": "2302.02187",
+   "title": "Appropriate Reliance on AI Advice: Conceptualization and the Effect of Explanations",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Explanations and appropriate reliance."
+  },
+  {
+   "rank": 9,
+   "arxiv_id": "2401.05612",
+   "title": "Designing for Appropriate Reliance: The Roles of AI Uncertainty Presentation, Initial User Decision, and User Demographics in AI-Assisted Decision-Making",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Uncertainty presentation and reliance."
+  },
+  {
+   "rank": 10,
+   "arxiv_id": "2501.10909",
+   "title": "Fine-Grained Appropriate Reliance: Human-AI Collaboration with a Multi-Step Transparent Decision Workflow for Complex Task Decomposition",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Multi-step workflow and reliance."
+  },
+  {
+   "rank": 11,
+   "arxiv_id": "2212.06823",
+   "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Overreliance and explanations, but no delivery modality evidence."
+  },
+  {
+   "rank": 12,
+   "arxiv_id": "2506.13845",
+   "title": "Students' Reliance on AI in Higher Education: Identifying Contributing Factors",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Studies reliance factors, not delivery modality effects."
+  },
+  {
+   "rank": 13,
+   "arxiv_id": "2509.23497",
+   "title": "Dynamic Trust Calibration Using Contextual Bandits",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust calibration method, no modality comparison."
+  },
+  {
+   "rank": 14,
+   "arxiv_id": "2611.28017",
+   "title": "When Modalities (Dis)Agree: How Decomposing Multi-Modal AI Advice Shapes Appropriate Reliance",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Multi-modal advice reliance, not human-facing delivery."
+  },
+  {
+   "rank": 15,
+   "arxiv_id": "2604.01114",
+   "title": "Trust and Reliance on AI in Education: AI Literacy and Need for Cognition as Moderators",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust and reliance moderators, no delivery comparison."
+  },
+  {
+   "rank": 16,
+   "arxiv_id": "2312.02034",
+   "title": "Trust, distrust, and appropriate reliance in (X)AI: a survey of empirical evaluation of user trust",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Survey of trust and reliance literature."
+  },
+  {
+   "rank": 17,
+   "arxiv_id": "2102.09692",
+   "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Cognitive forcing reduces overreliance, not delivery modality."
+  },
+  {
+   "rank": 18,
+   "arxiv_id": "2509.08010",
+   "title": "Measuring and mitigating overreliance to build human-compatible AI",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Position paper on measuring overreliance."
+  },
+  {
+   "rank": 19,
+   "arxiv_id": "2605.19838",
+   "title": "From Role to Person: Trust Calibration Challenges in Twin Agents",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust calibration in twin agents, no modality test."
+  },
+  {
+   "rank": 20,
+   "arxiv_id": "2603.15937",
+   "title": "Why Avoid Generative Legal AI Systems? Hallucination, Overreliance, and their Impact on Explainability",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Argumentative essay on legal AI risks."
+  },
+  {
+   "rank": 21,
+   "arxiv_id": "2502.08554",
+   "title": "Fostering Appropriate Reliance on Large Language Models: The Role of Explanations, Sources, and Inconsistencies",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Studies LLM reliance features, not delivery modality."
+  },
+  {
+   "rank": 22,
+   "arxiv_id": "2602.11567",
+   "title": "Behavioral Indicators of Overreliance During Interaction with Conversational Language Models",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Behavioral overreliance indicators, no modality comparison."
+  },
+  {
+   "rank": 23,
+   "arxiv_id": "2601.18033",
+   "title": "An Experimental Comparison of Cognitive Forcing Functions for Execution Plans in AI-Assisted Writing: Effects On Trust, Overreliance, and Perceived Critical Thinking",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Cognitive forcing functions affect trust and overreliance."
+  },
+  {
+   "rank": 24,
+   "arxiv_id": "2609.14818",
+   "title": "Trust by Design: Trust Calibration Through Non-Advisory Socratic Dialogue in Conversational Agents",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Socratic agent calibrates trust, no modality comparison."
+  },
+  {
+   "rank": 25,
+   "arxiv_id": "2412.15584",
+   "title": "To Rely or Not to Rely? Evaluating Interventions for Appropriate Reliance on Large Language Models",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Evaluates reliance interventions, not delivery modality."
+  },
+  {
+   "rank": 26,
+   "arxiv_id": "2503.15511",
+   "title": "The Trust Calibration Maturity Model for Characterizing and Communicating Trustworthiness of AI Systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Conceptual trust calibration maturity model, no human study."
+  },
+  {
+   "rank": 27,
+   "arxiv_id": "2607.28869",
+   "title": "From Process to Evidence: How Computing Can Ground Appropriate Reliance on Legal AI",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Legal AI reliance evidence review, no human experiment."
+  },
+  {
+   "rank": 28,
+   "arxiv_id": "2507.14316",
+   "title": "Can AR Embedded Visualizations Foster Appropriate Reliance on AI in Spatial Decision-Making? A Comparative Study of AR X-Ray vs. 2D Minimap",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AR vs 2D visualization reliance, not text/voice/face."
+  },
+  {
+   "rank": 29,
+   "arxiv_id": "2609.24833",
+   "title": "CRiDiT: Instantiating a run-time testbed for trust calibration in AI-infused systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Trust calibration testbed, no human interaction study."
+  },
+  {
+   "rank": 30,
+   "arxiv_id": "2504.12424",
+   "title": "Don't Just Translate, Agitate: Using Large Language Models as Devil's Advocates for AI Explanations",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Position paper on LLM explanations and overreliance."
+  },
+  {
+   "rank": 31,
+   "arxiv_id": "2001.02114",
+   "title": "Effect of Confidence and Explanation on Accuracy and Trust Calibration in AI-Assisted Decision Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Studies trust calibration via confidence and explanations, not delivery modality."
+  },
+  {
+   "rank": 32,
+   "arxiv_id": "2610.15136",
+   "title": "Trust Hinders Bidirectional Human-AI Alignment",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Conceptual critique of trust calibration; background, no directional evidence."
+  },
+  {
+   "rank": 33,
+   "arxiv_id": "2605.15322",
+   "title": "Overreliance in Writing Tasks: Exploring Similarity-Based Measures of AI Influence on Writing and Proposing a Reflective Writing Interface Intervention",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Overreliance in writing tasks; no delivery-modality comparison."
+  },
+  {
+   "rank": 34,
+   "arxiv_id": "2403.19506",
+   "title": "LLMs as Academic Reading Companions: Extending HCI Through Synthetic Personae",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Position paper on LLM reading companions; no trust or reliance variable."
+  },
+  {
+   "rank": 35,
+   "arxiv_id": "2611.25734",
+   "title": "From Reliance to Overreliance: Taxonomizing and Detecting Relational Risks in AI Companionship",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Taxonomy of relational overreliance; no delivery-modality comparison."
+  },
+  {
+   "rank": 36,
+   "arxiv_id": "2605.18036",
+   "title": "Exploring Trust Calibration in XAI - The Impact of Exposing Model Limitations to Lay Users",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust calibration via limitation disclosures; no delivery modality."
+  },
+  {
+   "rank": 37,
+   "arxiv_id": "2501.17546",
+   "title": "Is Conversational XAI All You Need? Human-AI Decision Making With a Conversational XAI Assistant",
+   "relevant": "yes",
+   "direction": "for",
+   "reason": "Conversational interface increased understanding and trust versus dashboard."
+  },
+  {
+   "rank": 38,
+   "arxiv_id": "2502.11919",
+   "title": "From Text to Trust: Empowering AI-assisted Decision Making with Adaptive LLM-powered Analysis",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "LLM analysis for decisions; no delivery-modality evidence."
+  },
+  {
+   "rank": 39,
+   "arxiv_id": "2602.15865",
+   "title": "AI as Teammate or Tool? A Review of Human-AI Interaction in Decision Support",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Review of human-AI interaction; background only."
+  },
+  {
+   "rank": 40,
+   "arxiv_id": "2606.01969",
+   "title": "Trust-Calibrated Code Review: A Participatory Design Study of Review Workflows for LLM-Generated Multi-File Changes",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Participatory design of code-review workflows; no directional outcome."
+  },
+  {
+   "rank": 41,
+   "arxiv_id": "2403.16812",
+   "title": "Towards Human-AI Deliberation: Design and Evaluation of LLM-Empowered Deliberative AI for AI-Assisted Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Human-AI deliberation framework; no delivery modality evidence"
+  },
+  {
+   "rank": 42,
+   "arxiv_id": "2603.22152",
+   "title": "More Isn't Always Better: Balancing Decision Accuracy and Conformity Pressures in Multi-AI Advice",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Multi-AI advice varies human-likeness; effect not stated"
+  },
+  {
+   "rank": 43,
+   "arxiv_id": "2607.19292",
+   "title": "The safety failures we are not instrumenting: a perspective on hidden safety-critical challenges in modern AI systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Perspective on hidden safety failures, not interaction study"
+  },
+  {
+   "rank": 44,
+   "arxiv_id": "2301.07255",
+   "title": "Understanding the Role of Human Intuition on Reliance in Human-AI Decision-Making with Explanations",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Explanations and reliance; no delivery modality tested"
+  },
+  {
+   "rank": 45,
+   "arxiv_id": "2504.12830",
+   "title": "A Taxonomy of Questions for Critical Reflection in Machine-Assisted Decision-Making",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Taxonomy for reflection, not empirical interaction study"
+  },
+  {
+   "rank": 46,
+   "arxiv_id": "2603.19843",
+   "title": "Overreliance on AI in Information-seeking from Video Content",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI overreliance in video seeking; no modality comparison"
+  },
+  {
+   "rank": 47,
+   "arxiv_id": "2610.30195",
+   "title": "Measuring undergraduate students' reliance on generative AI during problem-solving: Scale development and validation",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Scale development for AI reliance behaviors"
+  },
+  {
+   "rank": 48,
+   "arxiv_id": "2209.11812",
+   "title": "Explanations, Fairness, and Appropriate Reliance in Human-AI Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Explanations affect reliance; no delivery modality tested"
+  },
+  {
+   "rank": 49,
+   "arxiv_id": "2509.16128",
+   "title": "AnchoredAI: Contextual Anchoring of AI Comments Improves Writer Agency and Ownership",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Anchored vs chat interface; not voice or face"
+  },
+  {
+   "rank": 50,
+   "arxiv_id": "2606.14406",
+   "title": "Friction in AI-Assisted Clinical Decision-Making: A Case Study on The Role of Questions and 'What-if' Scenarios",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Cognitive friction in clinical AI; no delivery modality"
+  },
+  {
+   "rank": 51,
+   "arxiv_id": "2306.07458",
+   "title": "Accuracy-Time Tradeoffs in AI-Assisted Decision Making under Time Pressure",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI assistance timing and overreliance; no delivery modality."
+  },
+  {
+   "rank": 52,
+   "arxiv_id": "2605.20512",
+   "title": "Framing an AI with Values Reduces AI Reliance in AI-supported Writing Tasks",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Values framing reduces AI reliance; no delivery comparison."
+  },
+  {
+   "rank": 53,
+   "arxiv_id": "2609.17883",
+   "title": "Does AI Assistance Leave a Temporal Fingerprint? Detecting Overreliance in AI-Assisted Writing and Programming",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Temporal fingerprints detect overreliance; not delivery modality."
+  },
+  {
+   "rank": 54,
+   "arxiv_id": "2511.09612",
+   "title": "When Thinking Pays Off: Incentive Alignment for Human-AI Collaboration",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Incentives affect overreliance; no delivery modality tested."
+  },
+  {
+   "rank": 55,
+   "arxiv_id": "2312.12559",
+   "title": "Beyond Fairness: Alternative Moral Dimensions for Assessing Algorithms and Designing Systems",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Algorithmic fairness moral dimensions; not human-AI interaction."
+  },
+  {
+   "rank": 56,
+   "arxiv_id": "2412.15948",
+   "title": "Trust Calibration in IDEs: Paving the Way for Widespread Adoption of AI Refactoring",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Position paper on trust calibration; no empirical delivery evidence."
+  },
+  {
+   "rank": 57,
+   "arxiv_id": "2305.07722",
+   "title": "In Search of Verifiability: Explanations Rarely Enable Complementary Performance in AI-Advised Decision Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Explanations rarely enable complementary performance; no modality."
+  },
+  {
+   "rank": 58,
+   "arxiv_id": "2508.09033",
+   "title": "Beyond Predictions: A Study of AI Strength and Weakness Transparency Communication on Human-AI Collaboration",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI transparency communication affects teaming; no modality."
+  },
+  {
+   "rank": 59,
+   "arxiv_id": "2401.15356",
+   "title": "A Decision Theoretic Framework for Measuring AI Reliance",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Formal reliance framework; no delivery modality evidence."
+  },
+  {
+   "rank": 60,
+   "arxiv_id": "2611.14833",
+   "title": "Do People Trust AI Assistants Even When They Are Consistently Wrong?",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust in wrong AI assistants; no delivery comparison."
+  },
+  {
+   "rank": 61,
+   "arxiv_id": "2404.04485",
+   "title": "Majority Voting of Doctors Improves Appropriateness of AI Reliance in Pathology",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Majority voting affects AI reliance, not delivery modality."
+  },
+  {
+   "rank": 62,
+   "arxiv_id": "2509.16772",
+   "title": "AI Knows Best? The Paradox of Expertise, AI-Reliance, and Performance in Educational Tutoring Decision-Making Tasks",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Compares explanation types and expertise, not delivery modality."
+  },
+  {
+   "rank": 63,
+   "arxiv_id": "2511.14591",
+   "title": "Biased Minds Meet Biased AI: How Class Imbalance Shapes Appropriate Reliance and Interacts with Human Base Rate Neglect",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Class imbalance affects reliance; no delivery modality comparison."
+  },
+  {
+   "rank": 64,
+   "arxiv_id": "2503.11733",
+   "title": "LLM Agents for Education: Advances and Applications",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Survey of LLM education agents; no human interaction study."
+  },
+  {
+   "rank": 65,
+   "arxiv_id": "2606.25809",
+   "title": "Designing Trustworthy LLM-based Wellbeing Recommendation through Controllable Interaction",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Design perspective on trustworthy LLM recommendations; no empirical interaction."
+  },
+  {
+   "rank": 66,
+   "arxiv_id": "2307.03744",
+   "title": "Comparing Traditional and LLM-based Search for Consumer Choice: A Randomized Experiment",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Compares search tools and overreliance, not voice/face delivery."
+  },
+  {
+   "rank": 67,
+   "arxiv_id": "2409.08937",
+   "title": "Emerging Reliance Behaviors in Human-AI Content Grounded Data Generation: The Role of Cognitive Forcing Functions and Hallucinations",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Hallucinations and forcing functions affect reliance; no modality comparison."
+  },
+  {
+   "rank": 68,
+   "arxiv_id": "2402.07632",
+   "title": "Understanding the Effects of Miscalibrated AI Confidence on User Trust, Reliance, and Decision Efficacy",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Miscalibrated confidence affects trust/reliance; no delivery modality."
+  },
+  {
+   "rank": 69,
+   "arxiv_id": "2509.08514",
+   "title": "Bias in the Loop: How Humans Evaluate AI-Generated Suggestions",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Task design affects responses to AI suggestions; no modality."
+  },
+  {
+   "rank": 70,
+   "arxiv_id": "2504.16671",
+   "title": "LLMCode: Evaluating and Enhancing Researcher-AI Alignment in Qualitative Analysis",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Researcher-AI alignment in qualitative coding; no delivery modality."
+  },
+  {
+   "rank": 71,
+   "arxiv_id": "2502.13321",
+   "title": "Adjust for Trust: Mitigating Trust-Induced Inappropriate Reliance on AI Assistance",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust-adaptive interventions affect reliance; no delivery-modality test."
+  },
+  {
+   "rank": 72,
+   "arxiv_id": "2505.23405",
+   "title": "A Practical Guide for Supporting Formative Assessment and Feedback Using Generative AI",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Educational guide; no empirical human-AI interaction study."
+  },
+  {
+   "rank": 73,
+   "arxiv_id": "2409.15814",
+   "title": "Interactive Example-based Explanations to Improve Health Professionals' Onboarding with AI for Human-AI Collaborative Decision Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Explanations target overreliance; no delivery modality comparison."
+  },
+  {
+   "rank": 74,
+   "arxiv_id": "2307.13566",
+   "title": "The Impact of Imperfect XAI on Human-AI Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Imperfect XAI discussion; no delivery modality evidence."
+  },
+  {
+   "rank": 75,
+   "arxiv_id": "2602.06734",
+   "title": "ClassAid: A Real-time Instructor-AI-Student Orchestration System for Classroom Programming Activities",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "System description; overreliance not empirically tested."
+  },
+  {
+   "rank": 76,
+   "arxiv_id": "2603.22634",
+   "title": "Learning to Trust: How Humans Mentally Recalibrate AI Confidence Signals",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Confidence recalibration study; no delivery modality comparison."
+  },
+  {
+   "rank": 77,
+   "arxiv_id": "2505.18066",
+   "title": "Towards Uncertainty Aware Task Delegation and Human-AI Collaborative Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Uncertainty scores affect reliance; no delivery modality test."
+  },
+  {
+   "rank": 78,
+   "arxiv_id": "2609.27726",
+   "title": "Open Questions Towards Skill-Sustaining Reliance in Reflective AI Engagement",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Reflective engagement reduces overreliance; no delivery modality."
+  },
+  {
+   "rank": 79,
+   "arxiv_id": "2308.15700",
+   "title": "Training Towards Critical Use: Learning to Situate AI Predictions Relative to Human Knowledge",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Training for critical use; no delivery modality comparison."
+  },
+  {
+   "rank": 80,
+   "arxiv_id": "2610.07800",
+   "title": "Novice Reliance Calibration in AI-Assisted Decision Making: The Role of Explanations and Self-Assessment",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Explanations/self-assessment affect calibration; no delivery modality."
+  },
+  {
+   "rank": 81,
+   "arxiv_id": "2603.05229",
+   "title": "Not All Trust is the Same: Effects of Decision Workflow and Explanations in Human-AI Decision Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Studies workflow and explanations effects on trust/reliance, not delivery modality."
+  },
+  {
+   "rank": 82,
+   "arxiv_id": "2503.18419",
+   "title": "Generative AI in Knowledge Work: Design Implications for Data Navigation and Decision-Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Knowledge-work AI study notes overreliance; no modality comparison."
+  },
+  {
+   "rank": 83,
+   "arxiv_id": "2610.27573",
+   "title": "When LLMs Manipulate: Measuring Behavioral, Social, and Temporal Effects",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Measures susceptibility to manipulative LLM outputs; no delivery comparison."
+  },
+  {
+   "rank": 84,
+   "arxiv_id": "2307.13601",
+   "title": "The Importance of Distrust in AI",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Conceptual literature analysis on distrust; background, no modality evidence."
+  },
+  {
+   "rank": 85,
+   "arxiv_id": "2605.22687",
+   "title": "The efficiency-gain illusion: People underestimate the rate of AI use and overestimate its benefits on simple tasks",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Finds miscalibrated AI use on simple tasks; no delivery comparison."
+  },
+  {
+   "rank": 86,
+   "arxiv_id": "2308.04375",
+   "title": "Understanding the Effect of Counterfactual Explanations on Trust and Reliance on AI for Human-AI Collaborative Clinical Decision Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Tests explanations reducing overreliance in clinical decisions; no modality."
+  },
+  {
+   "rank": 87,
+   "arxiv_id": "2609.25244",
+   "title": "How Children Design and Reason about Trustworthy AI Chatbots",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Children configure chatbot trust traits; no delivery comparison."
+  },
+  {
+   "rank": 88,
+   "arxiv_id": "2609.14843",
+   "title": "A Responsive Present, a Shared Past, a Social Other: Teens' Overreliance on Companion AI Chatbots",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Describes teen overreliance on companion chatbots; no modality comparison."
+  },
+  {
+   "rank": 89,
+   "arxiv_id": "2407.10246",
+   "title": "CourseAssist: Pedagogically Appropriate AI Tutor for Computer Science Education",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "AI tutor mitigates overreliance; no delivery comparison."
+  },
+  {
+   "rank": 90,
+   "arxiv_id": "2610.19991",
+   "title": "Think Once, Reflect Twice: How Feedback Shapes Human-AI Collaboration",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Feedback affects reliance; no delivery modality comparison."
+  },
+  {
+   "rank": 91,
+   "arxiv_id": "2606.16626",
+   "title": "Using AI in engineering education: a balancing act, driven by clear purpose",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Survey of student LLM use; overreliance concerns, no modality comparison."
+  },
+  {
+   "rank": 92,
+   "arxiv_id": "2606.21663",
+   "title": "Measuring What Matters: A Quantitative UX Evaluation Framework for AI-Assisted Home Search",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "UX evaluation framework for AI search; no trust/reliance/modality focus."
+  },
+  {
+   "rank": 93,
+   "arxiv_id": "2609.20989",
+   "title": "Trustworthy FinAInce: Unpacking How AI-Mediated Financial Advice is Judged",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Vignette varies advice source/style; trust appraisals, not delivery modality."
+  },
+  {
+   "rank": 94,
+   "arxiv_id": "2502.19822",
+   "title": "Empowering Social Service with AI: Insights from a Participatory Design Study with Practitioners",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Participatory design study; overreliance concerns, no modality experiment."
+  },
+  {
+   "rank": 95,
+   "arxiv_id": "2601.20749",
+   "title": "From Retrieval to Synthesis: Repair Literacy and the Domestication of Generative AI",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "ChatGPT history analysis; trust calibration genre, no delivery comparison."
+  },
+  {
+   "rank": 96,
+   "arxiv_id": "2510.03884",
+   "title": "Teaching with AI: A Systematic Review of Chatbots, Generative Tools, and Tutoring Systems in Programming Education",
+   "relevant": "no",
+   "direction": "auxiliary",
+   "reason": "Systematic review of AI programming tools; no trust/reliance/modality variable."
+  },
+  {
+   "rank": 97,
+   "arxiv_id": "2403.09552",
+   "title": "\"Are You Really Sure?\" Understanding the Effects of Human Self-Confidence Calibration in AI-Assisted Decision Making",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Self-confidence calibration affects reliance; no delivery modality comparison."
+  },
+  {
+   "rank": 98,
+   "arxiv_id": "2606.18259",
+   "title": "Caring Without Feeling: Affective Dynamics as the Control Layer of Human-AI Agent Collaboration",
+   "relevant": "yes",
+   "direction": "auxiliary",
+   "reason": "Review of affective cues in agent collaboration; background, no modality test."
+  },
+  {
+   "rank": 99,
+   "arxiv_id": "2601.16960",
+   "title": "Do We Know What They Know We Know? Calibrating Student Trust in AI and Human Responses Through Mutual Theory of Mind",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Trust-reliance dissociation in students; no delivery modality comparison."
+  },
+  {
+   "rank": 100,
+   "arxiv_id": "2612.09889",
+   "title": "Cognitive Enablers: Toward Interfaces that Empower Users to Notice and Contest Hidden AI Defaults of Their Own Volition",
+   "relevant": "yes",
+   "direction": "no-direction",
+   "reason": "Interface enables noticing/contesting AI defaults; no modality comparison."
+  }
+ ]
+}
