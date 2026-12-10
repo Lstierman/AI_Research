@@ -76,6 +76,9 @@
 | output 目录 | ✅ `lit_triage/output/`(含 extract/ 样例) |
 | arXiv / COCI / Crossref 网络 | ✅ 本环境实测均 200(原"沙箱不通"备注已过时) |
 
-## 剩余阻塞(唯一)
+## 剩余事项(无阻塞)
 
-**P0-1 beam 凭据**:提供 `OPENCODE_CONSOLE_TOKEN` + beam 端点 URL 后,即可依次完成 P2-8 压测 → P1-4 beam 端到端 → P2-9 对照 → 执行器真实调用。模板:`lit_triage/.env.example`。
+- P2-8 完整压测至 429(可选;初测 80 请求未触及上限)
+- P2-9 V5 人工对照(需人工编码 3-5 篇)
+- 把关点 1-3 需人参与
+- 分支合并回 main 待用户决定

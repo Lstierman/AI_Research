@@ -26,6 +26,20 @@ Usage:
 """
 import argparse, os, re, subprocess, sqlite3, sys, json
 
+try:
+    import openai  # noqa: F401
+except ImportError:
+    # beam lives in the lit_triage venv; re-exec there when started with system python.
+    # (venv python may symlink the same base interpreter, so compare import success, not paths.)
+    if not os.environ.get("LIT_VENV_REEXEC") and os.path.exists(
+            os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "lit_triage", "venv", "bin", "python")):
+        os.environ["LIT_VENV_REEXEC"] = "1"
+        os.execv(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                              "lit_triage", "venv", "bin", "python"),
+                 [os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                               "lit_triage", "venv", "bin", "python")] + sys.argv)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DB = os.path.join(HERE, "pipeline_state.db")
@@ -74,6 +88,8 @@ def run_preflight():
 
 def parse_decision(text):
     """Parse the decision block; returns dict or None."""
+    if not text:
+        return None
     d = {}
     for key in ("DECISION", "LAYER", "PAYLOAD", "REASON", "HUMAN_REQUEST"):
         m = re.search(rf"^{key}:\s*(.+)$", text, re.M)
@@ -147,12 +163,19 @@ def beam_round(snapshot_text):
     if hdr:
         headers["x-opencode-session"] = hdr
     client = OpenAI(api_key=api_key, base_url=base_url, default_headers=headers or None)
-    resp = client.chat.completions.create(
-        model=model,
-        messages=[{"role": "system", "content": system_prompt()},
-                  {"role": "user", "content": snapshot_text}],
-        temperature=0.1, max_tokens=1024)
-    return resp.choices[0].message.content
+    out = None
+    for mt in (2048, 4096, 8192):  # retry: beam reasoning can eat tokens on long prompts
+        resp = client.chat.completions.create(
+            model=model,
+            messages=[{"role": "system", "content": system_prompt()},
+                      {"role": "user", "content": snapshot_text}],
+            temperature=0.1, max_tokens=mt)
+        out = resp.choices[0].message.content
+        if out is not None:
+            break
+    if out is None:
+        raise ValueError("beam returned no content after retries (reasoning token exhaustion)")
+    return out
 
 def mock_round(con, round_no):
     """Canned decisions for offline validation: dispatch -> verify -> advance -> stop.
